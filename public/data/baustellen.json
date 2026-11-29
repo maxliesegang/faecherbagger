@@ -1280,26 +1280,6 @@
     "lastModified": "2026-11-19T23:00:00Z"
   },
   {
-    "id": "2025V3261",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Im Säuterich, Kremnitzer Straße, Hauerlandstraße, Preßburgerstraße Ostmarkstraße",
-    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Abwicklung in mehreren Bauabschnitten, Straßenquerungen = lokale Engstelle wechselseitig",
-    "cause": "Telekommunikation",
-    "startDate": "2026-10-05",
-    "endDate": "2026-11-28",
-    "point": [
-      8.450479,
-      48.989476
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-26T23:00:00Z"
-  },
-  {
     "id": "2025V3508",
     "phase": "active",
     "category": "special-use",
@@ -7308,26 +7288,6 @@
     "lastModified": "2026-11-04T23:00:00Z"
   },
   {
-    "id": "2026V6757",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Klauprechtstraße zw. Karlstraße und Hirschstraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-28",
-    "point": [
-      8.391393,
-      49.000847
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-02T23:00:00Z"
-  },
-  {
     "id": "2026V6770",
     "phase": "upcoming",
     "category": "special-use",
@@ -7486,26 +7446,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-09T23:00:00Z"
-  },
-  {
-    "id": "2026V6944",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Wasgaustraße zw. Tiroler Straße und Memeler Straße",
-    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale Engstelle wechselseitig, Abwicklung in mehreren Bauabschnitten",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-28",
-    "point": [
-      8.455252,
-      48.988942
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-19T23:00:00Z"
   },
   {
     "id": "2026V6968",
@@ -8274,6 +8214,26 @@
     "lastModified": "2026-11-12T23:00:00Z"
   },
   {
+    "id": "2026V7249",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Amalienbadstraße zw. Pfinztalstraße und Kanzlerstraße",
+    "notes": "Bauzeit vs. 5 Wochen",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-11-29",
+    "endDate": "2028-01-02",
+    "point": [
+      8.466856,
+      48.999001
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-12T23:00:00Z"
+  },
+  {
     "id": "2026V7250",
     "phase": "upcoming",
     "category": "district-heating",
@@ -8369,26 +8329,6 @@
     "point": [
       8.460569,
       49.00096
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-12T23:00:00Z"
-  },
-  {
-    "id": "2026V7277",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Fiduciastraße zw. Ottostraße und Wachhausstraße",
-    "notes": "Arbeitsstelle im Gehweg, Umleitung Fuß- und Radverkehr über gegenübliegende Straßenseite",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-28",
-    "point": [
-      8.449363,
-      48.994522
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-12T23:00:00Z"
@@ -9110,52 +9050,6 @@
       [
         8.44525,
         48.99668
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-19T23:00:00Z"
-  },
-  {
-    "id": "2026V7512",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Ebertstraße 1 - 41",
-    "notes": "Kabelzugarbeiten im Gehweg",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-28",
-    "point": [
-      8.390557,
-      48.994712
-    ],
-    "extentPoints": [
-      [
-        8.38373,
-        48.99525
-      ],
-      [
-        8.38612,
-        48.99499
-      ],
-      [
-        8.38876,
-        48.99477
-      ],
-      [
-        8.39088,
-        48.99471
-      ],
-      [
-        8.3932,
-        48.99453
-      ],
-      [
-        8.39848,
-        48.99415
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -11274,46 +11168,6 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2026-05-20T05:43:29Z"
-  },
-  {
-    "id": "40078",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Karlstraße 39 Ecke Albgaustraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-09-17",
-    "endDate": "2026-11-28",
-    "point": [
-      8.311387,
-      48.977082
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-20T07:00:13Z"
-  },
-  {
-    "id": "40079",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Römerstraße 10",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-10-21",
-    "endDate": "2026-11-28",
-    "point": [
-      8.290613,
-      48.961692
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-22T07:36:07Z"
   },
   {
     "id": "40081",
