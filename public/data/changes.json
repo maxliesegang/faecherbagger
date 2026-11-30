@@ -1,7 +1,75 @@
 {
-  "since": "2026-11-29T12:50:57.477Z",
-  "added": [],
-  "modified": [],
-  "removed": [],
-  "relevantModifications": []
+  "since": "2026-11-29T22:18:45.253Z",
+  "added": [
+    "2026V2436",
+    "2026V6791",
+    "2026V7066",
+    "2026V7067",
+    "2026V7165",
+    "2026V7467",
+    "2026V7579",
+    "2026V7734",
+    "2026V7735",
+    "2026V7740",
+    "30122",
+    "30291",
+    "40165",
+    "40213",
+    "40248",
+    "40328",
+    "40337"
+  ],
+  "modified": [
+    "2025V5291",
+    "2026V7063",
+    "2026V7516",
+    "40086"
+  ],
+  "removed": [
+    "2024V5788",
+    "2024V7321",
+    "2025V6511",
+    "2026V4321",
+    "2026V6340",
+    "2026V6809"
+  ],
+  "relevantModifications": [
+    {
+      "id": "2025V5291",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "full",
+      "previousStartDate": "2026-11-03",
+      "previousEndDate": "2026-12-08"
+    },
+    {
+      "id": "2026V7063",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "one-direction",
+      "previousStartDate": "2026-11-09",
+      "previousEndDate": "2026-12-23"
+    },
+    {
+      "id": "2026V7516",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-01-11",
+      "previousEndDate": "2027-03-31"
+    },
+    {
+      "id": "40086",
+      "changedFields": [
+        "period",
+        "closure"
+      ],
+      "previousClosure": "none",
+      "previousStartDate": "2026-06-01",
+      "previousEndDate": "2026-12-31"
+    }
+  ]
 }
