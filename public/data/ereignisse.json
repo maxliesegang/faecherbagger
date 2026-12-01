@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:14:49.959Z",
+  "generatedAt": "2026-12-01T22:07:24.731Z",
   "events": [
     {
       "kind": "changed",
@@ -152,6 +152,65 @@
       "location": "L 623 zw. Wolfartsweier u. Grünwettersbach",
       "previousClosure": "full",
       "previousStartDate": "2027-02-01"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2024V7469:2026-11-30T23:00:00Z",
+      "announcedOn": "2026-12-01",
+      "siteId": "2024V7469",
+      "point": [
+        8.384451,
+        49.034708
+      ],
+      "extentPoints": [
+        [
+          8.38228,
+          49.03453
+        ],
+        [
+          8.38041,
+          49.03598
+        ],
+        [
+          8.38213,
+          49.03702
+        ],
+        [
+          8.38434,
+          49.03306
+        ],
+        [
+          8.38627,
+          49.0322
+        ],
+        [
+          8.38366,
+          49.03801
+        ],
+        [
+          8.38745,
+          49.03429
+        ],
+        [
+          8.38883,
+          49.03305
+        ],
+        [
+          8.38463,
+          49.03481
+        ],
+        [
+          8.38422,
+          49.0365
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-01-19",
+      "endDate": "2027-07-31",
+      "municipality": "Karlsruhe",
+      "location": "Gebietsausbau: Schehenweg, Rosmarinweg, Heideweg, Alter Postweg, Salbeiweg, Flughafenstraße, Weißdornweg, Am Wald, Klammweg",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-01-19"
     },
     {
       "kind": "changed",
@@ -854,8 +913,8 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V7046:2026-11-22T23:00:00Z",
-      "announcedOn": "2026-11-23",
+      "signature": "changed:2026V7046:2026-11-30T23:00:00Z",
+      "announcedOn": "2026-12-01",
       "siteId": "2026V7046",
       "point": [
         8.475842,
@@ -863,7 +922,7 @@
       ],
       "closure": "one-direction",
       "startDate": "2026-11-23",
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-18",
       "municipality": "Karlsruhe",
       "location": "Badener Straße zw. Pfinztalstraße und Karl-Weyser-Straße",
       "previousClosure": "one-direction",
@@ -970,6 +1029,23 @@
       "location": "Honsellstraße zw. B36/ Starckstraße und Kurzheckweg",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-12-05"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7453:2026-11-30T23:00:00Z",
+      "announcedOn": "2026-12-01",
+      "siteId": "2026V7453",
+      "point": [
+        8.468602,
+        48.956829
+      ],
+      "closure": "none",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-12",
+      "municipality": "Karlsruhe",
+      "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
+      "previousClosure": "none",
+      "previousStartDate": "2026-12-23"
     },
     {
       "kind": "changed",
@@ -1265,6 +1341,21 @@
       "endDate": "2026-12-04",
       "municipality": "Karlsruhe",
       "location": "Waldenburger Straße bis Ende Hirschberger Straße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V4846",
+      "announcedOn": "2026-12-01",
+      "siteId": "2026V4846",
+      "point": [
+        8.401678,
+        49.004005
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-10-22",
+      "endDate": "2026-12-09",
+      "municipality": "Karlsruhe",
+      "location": "Hermann-Billing-Straße zw. Ettlinger Straße u. Beiertheimer Allee (Zufahrt Landratsamt)"
     },
     {
       "kind": "new",
@@ -1803,6 +1894,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7688",
+      "announcedOn": "2026-12-01",
+      "siteId": "2026V7688",
+      "point": [
+        8.468442,
+        48.95675
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-15",
+      "municipality": "Karlsruhe",
+      "location": "Am Wetterbach"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V7702",
       "announcedOn": "2026-11-27",
       "siteId": "2026V7702",
@@ -1903,6 +2009,36 @@
       "endDate": "2026-12-11",
       "municipality": "Karlsruhe",
       "location": "Tiefentalstraße/ Rehbuckel zw. Straße des Roten Kreuzes und Zweibrücker Straße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7777",
+      "announcedOn": "2026-12-01",
+      "siteId": "2026V7777",
+      "point": [
+        8.412572,
+        49.003035
+      ],
+      "closure": "full",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "municipality": "Karlsruhe",
+      "location": "Wielandtstr. 25 - 29"
+    },
+    {
+      "kind": "new",
+      "signature": "new:30116",
+      "announcedOn": "2026-12-01",
+      "siteId": "30116",
+      "point": [
+        8.304199,
+        48.965326
+      ],
+      "closure": "full",
+      "startDate": "2026-11-02",
+      "endDate": "2026-12-11",
+      "municipality": "Rheinstetten",
+      "location": "Begonienstraße 1"
     },
     {
       "kind": "new",
@@ -2033,6 +2169,36 @@
       "endDate": "2026-12-08",
       "municipality": "Bruchsal",
       "location": "Durlacher Straße 30"
+    },
+    {
+      "kind": "new",
+      "signature": "new:40087",
+      "announcedOn": "2026-12-01",
+      "siteId": "40087",
+      "point": [
+        8.302956,
+        48.958588
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-01",
+      "endDate": "2027-05-31",
+      "municipality": "Rheinstetten",
+      "location": "Pfeiferäcker 10"
+    },
+    {
+      "kind": "new",
+      "signature": "new:40164",
+      "announcedOn": "2026-12-01",
+      "siteId": "40164",
+      "point": [
+        8.512578,
+        49.111535
+      ],
+      "closure": "none",
+      "startDate": "2026-10-05",
+      "endDate": "2026-12-30",
+      "municipality": "Stutensee",
+      "location": "76297 Stutensee, Kronenstraße 2"
     },
     {
       "kind": "new",

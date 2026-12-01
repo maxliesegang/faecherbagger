@@ -847,7 +847,7 @@
     "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Abwicklung in mehreren Bauabschnitten, Straßenquerungen = lokale Engstelle wechselseitig",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-01-19",
-    "endDate": "2026-12-22",
+    "endDate": "2027-07-31",
     "point": [
       8.384451,
       49.034708
@@ -895,7 +895,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-01-29T23:00:00Z"
+    "lastModified": "2026-11-30T23:00:00Z"
   },
   {
     "id": "2025V0239",
@@ -5472,6 +5472,26 @@
     "lastModified": "2026-11-01T23:00:00Z"
   },
   {
+    "id": "2026V4846",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Hermann-Billing-Straße zw. Ettlinger Straße u. Beiertheimer Allee (Zufahrt Landratsamt)",
+    "notes": "Arbeitsstelle im Gehweg, Notweg auf der Fahrbahn",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-10-22",
+    "endDate": "2026-12-09",
+    "point": [
+      8.401678,
+      49.004005
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-30T23:00:00Z"
+  },
+  {
     "id": "2026V4881",
     "phase": "upcoming",
     "category": "bridge",
@@ -7153,13 +7173,13 @@
     "notes": "Richtung Hengsplatz frei",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-11-23",
-    "endDate": "2026-12-04",
+    "endDate": "2026-12-18",
     "point": [
       8.475842,
       48.99922
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-22T23:00:00Z"
+    "lastModified": "2026-11-30T23:00:00Z"
   },
   {
     "id": "2026V7059",
@@ -8144,14 +8164,14 @@
     "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
     "notes": null,
     "cause": "Gartenbauamt",
-    "startDate": "2026-12-23",
+    "startDate": "2027-01-16",
     "endDate": "2027-02-12",
     "point": [
       8.468602,
       48.956829
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
+    "lastModified": "2026-11-30T23:00:00Z"
   },
   {
     "id": "2026V7460",
@@ -8271,220 +8291,6 @@
     "point": [
       8.393371,
       48.99376
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
-  },
-  {
-    "id": "2026V7483",
-    "phase": "upcoming",
-    "category": "tunnel",
-    "artRaw": "Tunnelwartung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "U-Strab Tunnel Kaiserstraße/ Karl-Friedrich-Straße",
-    "notes": null,
-    "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-07-01",
-    "endDate": "2027-08-31",
-    "point": [
-      8.404611,
-      49.009561
-    ],
-    "extentPoints": [
-      [
-        8.38546,
-        49.01048
-      ],
-      [
-        8.38847,
-        49.01034
-      ],
-      [
-        8.39185,
-        49.01016
-      ],
-      [
-        8.39484,
-        49.01
-      ],
-      [
-        8.39785,
-        49.00985
-      ],
-      [
-        8.40125,
-        49.00967
-      ],
-      [
-        8.40383,
-        49.00926
-      ],
-      [
-        8.4036,
-        49.00703
-      ],
-      [
-        8.40336,
-        49.00479
-      ],
-      [
-        8.40313,
-        49.00255
-      ],
-      [
-        8.40295,
-        49.00065
-      ],
-      [
-        8.40646,
-        49.00944
-      ],
-      [
-        8.40971,
-        49.00931
-      ],
-      [
-        8.41296,
-        49.00917
-      ],
-      [
-        8.4162,
-        49.00904
-      ],
-      [
-        8.41904,
-        49.00857
-      ],
-      [
-        8.42209,
-        49.008
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
-  },
-  {
-    "id": "2026V7485",
-    "phase": "upcoming",
-    "category": "tunnel",
-    "artRaw": "Tunnelwartung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße",
-    "notes": "Sperrungen täglich ab 9:00 Uhr - 18:00 Uhr",
-    "cause": "Tiefbauamt",
-    "startDate": "2027-03-15",
-    "endDate": "2027-03-18",
-    "point": [
-      8.40422,
-      49.005484
-    ],
-    "extentPoints": [
-      [
-        8.39148,
-        49.00544
-      ],
-      [
-        8.39387,
-        49.0054
-      ],
-      [
-        8.39652,
-        49.00543
-      ],
-      [
-        8.39923,
-        49.00545
-      ],
-      [
-        8.40193,
-        49.00545
-      ],
-      [
-        8.40443,
-        49.00544
-      ],
-      [
-        8.40684,
-        49.00557
-      ],
-      [
-        8.40935,
-        49.00585
-      ],
-      [
-        8.41192,
-        49.00594
-      ],
-      [
-        8.41437,
-        49.00541
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
-  },
-  {
-    "id": "2026V7486",
-    "phase": "upcoming",
-    "category": "tunnel",
-    "artRaw": "Tunnelwartung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)",
-    "notes": "Sperrungen täglich 9:00 bis 18:00 Uhr",
-    "cause": "Tiefbauamt",
-    "startDate": "2027-10-04",
-    "endDate": "2027-10-07",
-    "point": [
-      8.403394,
-      49.005516
-    ],
-    "extentPoints": [
-      [
-        8.41503,
-        49.00541
-      ],
-      [
-        8.41287,
-        49.00588
-      ],
-      [
-        8.41076,
-        49.00613
-      ],
-      [
-        8.40824,
-        49.00587
-      ],
-      [
-        8.40571,
-        49.0056
-      ],
-      [
-        8.40302,
-        49.00559
-      ],
-      [
-        8.40039,
-        49.00559
-      ],
-      [
-        8.39793,
-        49.00559
-      ],
-      [
-        8.39548,
-        49.00559
-      ],
-      [
-        8.39277,
-        49.00558
-      ]
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-18T23:00:00Z"
@@ -9024,6 +8830,26 @@
     "lastModified": "2026-11-24T23:00:00Z"
   },
   {
+    "id": "2026V7688",
+    "phase": "upcoming",
+    "category": "sewer",
+    "artRaw": "Kanalbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Am Wetterbach",
+    "notes": "Lokale Engstelle mit Lichtsignal Höhe Nr. 79",
+    "cause": "Privat",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-15",
+    "point": [
+      8.468442,
+      48.95675
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-30T23:00:00Z"
+  },
+  {
     "id": "2026V7702",
     "phase": "upcoming",
     "category": "crane",
@@ -9150,6 +8976,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-29T23:00:00Z"
+  },
+  {
+    "id": "2026V7777",
+    "phase": "upcoming",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Wielandtstr. 25 - 29",
+    "notes": "Elisabeth-Großwendt-Str. in Fahrtrichtung Süden gesperrt",
+    "cause": "Privat",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-07",
+    "point": [
+      8.412572,
+      49.003035
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-30T23:00:00Z"
   },
   {
     "id": "30015",
@@ -9492,18 +9338,6 @@
     ],
     "extentPoints": [
       [
-        8.28573,
-        48.95973
-      ],
-      [
-        8.28394,
-        48.96043
-      ],
-      [
-        8.28251,
-        48.95944
-      ],
-      [
         8.29028,
         48.95964
       ],
@@ -9522,6 +9356,18 @@
       [
         8.3029,
         48.96693
+      ],
+      [
+        8.28573,
+        48.95973
+      ],
+      [
+        8.28394,
+        48.96043
+      ],
+      [
+        8.28251,
+        48.95944
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -10032,6 +9878,26 @@
     "lastModified": "2026-10-27T09:05:17Z"
   },
   {
+    "id": "30116",
+    "phase": "active",
+    "category": "sewer",
+    "artRaw": "Kanalbau",
+    "closure": "full",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Begonienstraße 1",
+    "notes": null,
+    "cause": "Stadtbauamt",
+    "startDate": "2026-11-02",
+    "endDate": "2026-12-11",
+    "point": [
+      8.304199,
+      48.965326
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-10-28T07:55:12Z"
+  },
+  {
     "id": "30121",
     "phase": "active",
     "category": "gas-water",
@@ -10080,10 +9946,10 @@
     "siteType": null,
     "municipality": "Bruchsal",
     "location": "Bahnhofsplatz am Bahnhof",
-    "notes": "Sperrung Bahnhofsvorplatz und einiger Gehwege beiderseits der Straße Bahnhofsplatz im Rahmen des Straßenumbaus am Bahnhof.",
+    "notes": "Sperrung des Bahnhofsvorplatzes, des ehemaligen Busbahnhofes und des Viktoriaparks im Rahmen des Straßenumbaus am Bahnhof.\nIm Anschluss folgt im Frühjahr der Straßenbau am Bahnhofsplatz im Einmündungsbereich Amalienstraße.",
     "cause": "Fachgebiet Tiefbau",
     "startDate": "2025-03-31",
-    "endDate": "2026-12-23",
+    "endDate": "2027-03-12",
     "point": [
       8.590913,
       49.124362
@@ -10906,6 +10772,26 @@
     "lastModified": "2026-11-30T08:56:40Z"
   },
   {
+    "id": "40087",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Pfeiferäcker 10",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-01",
+    "endDate": "2027-05-31",
+    "point": [
+      8.302956,
+      48.958588
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-01T09:06:33Z"
+  },
+  {
     "id": "40096",
     "phase": "active",
     "category": "special-use",
@@ -11306,6 +11192,26 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2026-09-25T08:21:42Z"
+  },
+  {
+    "id": "40164",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "none",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Kronenstraße 2",
+    "notes": "Gehwegvollsperrung mit Halteverbot",
+    "cause": "Privat",
+    "startDate": "2026-10-05",
+    "endDate": "2026-12-30",
+    "point": [
+      8.512578,
+      49.111535
+    ],
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-10-02T06:11:02Z"
   },
   {
     "id": "40165",

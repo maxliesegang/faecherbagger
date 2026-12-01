@@ -1,97 +1,50 @@
 {
-  "since": "2026-11-30T14:46:42.704Z",
+  "since": "2026-12-01T06:14:49.959Z",
   "added": [
-    "2024V6922"
+    "2026V4846",
+    "2026V7688",
+    "2026V7777",
+    "30116",
+    "40087",
+    "40164"
   ],
   "modified": [
-    "2025V6085",
-    "2025V6086",
-    "2025V6087",
-    "2025V6088",
-    "40076",
-    "40242"
+    "2024V7469",
+    "2026V7046",
+    "2026V7453"
   ],
   "removed": [
-    "2022V6173",
-    "2022V6190",
-    "2023V0606",
-    "2025V3514",
-    "2025V5291",
-    "2026V2436",
-    "2026V2881",
-    "2026V3192",
-    "2026V4127",
-    "2026V4484",
-    "2026V4844",
-    "2026V5329",
-    "2026V6638",
-    "2026V6643",
-    "2026V6779",
-    "2026V6802",
-    "30044",
-    "30282",
-    "40067",
-    "40163",
-    "40164",
-    "40221",
-    "40247"
+    "2026V7483",
+    "2026V7485",
+    "2026V7486"
   ],
   "relevantModifications": [
     {
-      "id": "2025V6085",
+      "id": "2024V7469",
       "changedFields": [
         "period"
       ],
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-30",
-      "previousEndDate": "2026-12-17"
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-01-19",
+      "previousEndDate": "2026-12-22"
     },
     {
-      "id": "2025V6086",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-30",
-      "previousEndDate": "2026-12-17"
-    },
-    {
-      "id": "2025V6087",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-09",
-      "previousEndDate": "2026-11-30"
-    },
-    {
-      "id": "2025V6088",
+      "id": "2026V7046",
       "changedFields": [
         "period"
       ],
       "previousClosure": "one-direction",
-      "previousStartDate": "2026-11-30",
-      "previousEndDate": "2026-12-17"
+      "previousStartDate": "2026-11-23",
+      "previousEndDate": "2026-12-04"
     },
     {
-      "id": "40076",
+      "id": "2026V7453",
       "changedFields": [
-        "period",
-        "closure"
+        "period"
       ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-26",
-      "previousEndDate": "2026-11-30"
-    },
-    {
-      "id": "40242",
-      "changedFields": [
-        "period",
-        "closure"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-17",
-      "previousEndDate": "2026-11-30"
+      "previousClosure": "none",
+      "previousStartDate": "2026-12-23",
+      "previousEndDate": "2027-02-12"
     }
   ]
 }
