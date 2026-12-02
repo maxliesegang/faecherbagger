@@ -48,7 +48,7 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Wolfartsweierer Straße zwischen Durlacher Allee und Gottesauer Straße",
-    "notes": "Aufteilung nicht vorgenommen",
+    "notes": "Aufteilung nicht vorgenommen, Bauzeit vs. 9 Wochen",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2027-03-08",
     "endDate": "2027-06-13",
@@ -847,7 +847,7 @@
     "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Abwicklung in mehreren Bauabschnitten, Straßenquerungen = lokale Engstelle wechselseitig",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-01-19",
-    "endDate": "2027-07-31",
+    "endDate": "2027-06-30",
     "point": [
       8.384451,
       49.034708
@@ -895,7 +895,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-30T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2025V0239",
@@ -1114,26 +1114,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-19T23:00:00Z"
-  },
-  {
-    "id": "2025V3508",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Zähringerstraße 78",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2025-07-01",
-    "endDate": "2026-12-01",
-    "point": [
-      8.407163,
-      49.008861
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-22T22:00:00Z"
   },
   {
     "id": "2025V3649",
@@ -1751,7 +1731,7 @@
       49.00553
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2025V6908",
@@ -1771,7 +1751,7 @@
       49.005536
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2025V6909",
@@ -2058,7 +2038,7 @@
     "phase": "upcoming",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
-    "closure": "one-direction",
+    "closure": "full",
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz",
@@ -2071,7 +2051,7 @@
       49.004983
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-10T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V0071",
@@ -2465,7 +2445,7 @@
       49.005427
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V0274",
@@ -2637,7 +2617,7 @@
       49.005494
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V0387",
@@ -2677,7 +2657,7 @@
       49.005451
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V0419",
@@ -4783,13 +4763,13 @@
     "notes": "Höhe Haus Nr 6",
     "cause": "Privat",
     "startDate": "2026-09-07",
-    "endDate": "2026-12-07",
+    "endDate": "2027-01-29",
     "point": [
       8.388868,
       49.008769
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-24T22:00:00Z"
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V4250",
@@ -7183,7 +7163,7 @@
   },
   {
     "id": "2026V7059",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "sewer",
     "artRaw": "Kanalbau",
     "closure": "full",
@@ -7383,7 +7363,7 @@
   },
   {
     "id": "2026V7140",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "crane",
     "artRaw": "Kraneinsatz",
     "closure": "full",
@@ -7403,7 +7383,7 @@
   },
   {
     "id": "2026V7141",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "crane",
     "artRaw": "Kraneinsatz",
     "closure": "obstruction",
@@ -7892,6 +7872,26 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
+    "id": "2026V7350",
+    "phase": "upcoming",
+    "category": "crane",
+    "artRaw": "Kraneinsatz",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Hirschstraße zw. Vorholzstraße und Südendstraße",
+    "notes": "genauer Termin steht noch nicht fest in KW 7",
+    "cause": "Privat",
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-21",
+    "point": [
+      8.390624,
+      48.999012
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-01T23:00:00Z"
+  },
+  {
     "id": "2026V7361",
     "phase": "upcoming",
     "category": "tunnel",
@@ -8112,6 +8112,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-22T23:00:00Z"
+  },
+  {
+    "id": "2026V7403",
+    "phase": "upcoming",
+    "category": "green-maintenance",
+    "artRaw": "Grünpflegearbeiten",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Karlsruhe",
+    "location": "K9657/ Südtangente zw. AS 5 und AS 6",
+    "notes": "lokale 1-streifige Verkehrsführung in Fahrtrichtung Landau, vs. 1 Tag",
+    "cause": "Gartenbauamt",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-31",
+    "point": [
+      8.371741,
+      48.99838
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V7419",
@@ -8770,26 +8790,6 @@
     "lastModified": "2026-11-24T23:00:00Z"
   },
   {
-    "id": "2026V7615",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Glogauer Straße zw. Liegnitzer Straße und Im Eichbäumle",
-    "notes": "Gehweg parallel zur Glogauer Str.vom Radweg bis Bahnübergang Glogauer Str. gesperrt.",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-01",
-    "point": [
-      8.441586,
-      49.030965
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-23T23:00:00Z"
-  },
-  {
     "id": "2026V7616",
     "phase": "active",
     "category": "power-telecom",
@@ -8996,6 +8996,46 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-30T23:00:00Z"
+  },
+  {
+    "id": "2026V7788",
+    "phase": "active",
+    "category": "bridge",
+    "artRaw": "Brückenbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn",
+    "notes": "vs. 1 Tag",
+    "cause": "Tiefbauamt",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-19",
+    "point": [
+      8.33208,
+      49.029319
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-01T23:00:00Z"
+  },
+  {
+    "id": "2026V7790",
+    "phase": "active",
+    "category": "bridge",
+    "artRaw": "Brückenbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Durlacher Allee Brücke über die A5",
+    "notes": "vs. 1 Tag",
+    "cause": "Tiefbauamt",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-19",
+    "point": [
+      8.450342,
+      49.002839
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "30015",
@@ -9288,36 +9328,6 @@
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2026-05-20T06:56:31Z"
-  },
-  {
-    "id": "30055",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "John-Deere-Straße bei Haus 5",
-    "notes": "Zwischen der Firma John-Deere und dem Linkenheimer Weg wird eine Fernwärmeleitung verlegt.\nDazu wird der Geh- und Radweg bei Haus 5 auf ca. 100 m gesperrt und über den Parkstreifen umgeleitet.\n\nAm Ende der Bauzeit wird im Linkenheimer Weg eine halbseitige Straßensperrung für einige Tage nötig.\n\nDie übrige Leitungstrasse verläuft über Privatgelände.\n\nVom 04. bis 08.05.2026 muss die John-Deere-Straße ca. 80 m südlich der Heinrich-Hertz-Straße gesperrt werden.",
-    "cause": "Stadtwerke",
-    "startDate": "2026-02-16",
-    "endDate": "2026-12-01",
-    "point": [
-      8.565667,
-      49.126686
-    ],
-    "extentPoints": [
-      [
-        8.56888,
-        49.12536
-      ],
-      [
-        8.56257,
-        49.12804
-      ]
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-02-10T15:51:50Z"
   },
   {
     "id": "30058",
@@ -9898,6 +9908,26 @@
     "lastModified": "2026-10-28T07:55:12Z"
   },
   {
+    "id": "30118",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "none",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Guntherstraße",
+    "notes": "Gehwegsperrung",
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-11",
+    "point": [
+      8.469462,
+      49.072001
+    ],
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-12-01T13:41:11Z"
+  },
+  {
     "id": "30121",
     "phase": "active",
     "category": "gas-water",
@@ -10255,21 +10285,31 @@
     "startDate": "2026-10-26",
     "endDate": "2026-12-18",
     "point": [
-      8.488638,
-      49.041525
-    ],
-    "extentPoints": [
-      [
-        8.18966,
-        48.78596
-      ],
-      [
-        8.58553,
-        49.12727
-      ]
+      8.189392,
+      48.786009
     ],
     "source": "Stadt Baden-Baden",
     "lastModified": "2026-09-16T12:26:24Z"
+  },
+  {
+    "id": "30284",
+    "phase": "active",
+    "category": "sewer",
+    "artRaw": "Kanalbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Fritz-Erler-Straße in Höhe SEW-Parkhaus",
+    "notes": "Die Straße wird für Versorgungsanschlüsse gesperrt.\nEs kann nötig werden, am Parkkaus nur das abfahren nach rechts zu gestatten.",
+    "cause": "Privat",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-15",
+    "point": [
+      8.575393,
+      49.121948
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-11-23T12:50:19Z"
   },
   {
     "id": "30285",
@@ -10742,6 +10782,26 @@
     "lastModified": "2026-11-16T09:21:29Z"
   },
   {
+    "id": "40084",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Weinbrennerstraße 4",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-22",
+    "point": [
+      8.321862,
+      48.982676
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-11-23T15:03:57Z"
+  },
+  {
     "id": "40086",
     "phase": "active",
     "category": "special-use",
@@ -11002,26 +11062,6 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2025-08-22T05:39:24Z"
-  },
-  {
-    "id": "40138",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Stutenseer Allee Brückenbauwerk 119",
-    "notes": "Vollsperrung",
-    "cause": "Land Baden - Württemberg",
-    "startDate": "2026-08-03",
-    "endDate": "2026-12-01",
-    "point": [
-      8.447742,
-      49.051405
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-07-28T07:57:11Z"
   },
   {
     "id": "40143",
@@ -11930,6 +11970,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-11-17T08:52:50Z"
+  },
+  {
+    "id": "40259",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Robert-Koch-Straße",
+    "notes": "Fahrbahn verengt, Gehweg auf der Gebäudeseite gesperrt.",
+    "cause": "Privat",
+    "startDate": "2026-12-02",
+    "endDate": "2027-05-22",
+    "point": [
+      8.60444,
+      49.13312
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-12-02T07:18:31Z"
   },
   {
     "id": "40268",
