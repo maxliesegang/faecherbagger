@@ -80,6 +80,40 @@
     "lastModified": "2026-06-17T22:00:00Z"
   },
   {
+    "id": "2022V6173",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Essenweinstraße, Sternbergstraße,  Gerwigstraße, Veilchenstraße, Haizingerstraße",
+    "notes": "Baustelle im Gehwegbereich, Ausführung in mehreren Abschnitten",
+    "cause": "Telekommunikation",
+    "startDate": "2026-08-30",
+    "endDate": "2027-02-28",
+    "point": [
+      8.42701,
+      49.008832
+    ],
+    "extentPoints": [
+      [
+        8.4245,
+        49.01005
+      ],
+      [
+        8.42641,
+        49.00895
+      ],
+      [
+        8.42941,
+        49.00745
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
+  },
+  {
     "id": "2023V0127",
     "phase": "upcoming",
     "category": "power-telecom",
@@ -1995,7 +2029,7 @@
     "notes": "Arbeitsstellen im Gehweg",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-11-17",
-    "endDate": "2027-01-10",
+    "endDate": "2026-12-18",
     "point": [
       8.392973,
       49.011561
@@ -2011,7 +2045,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-16T23:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2025V7354",
@@ -3482,26 +3516,6 @@
     "lastModified": "2026-07-08T22:00:00Z"
   },
   {
-    "id": "2026V2004",
-    "phase": "upcoming",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Hirschstraße zw. Welfenstraße und Barbarossaplatz",
-    "notes": "zwei Bauabschnitte",
-    "cause": "Stadt Karlsruhe",
-    "startDate": "2027-04-12",
-    "endDate": "2027-06-05",
-    "point": [
-      8.390227,
-      48.995555
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-05T23:00:00Z"
-  },
-  {
     "id": "2026V2039",
     "phase": "upcoming",
     "category": "district-heating",
@@ -4512,12 +4526,12 @@
     ],
     "extentPoints": [
       [
-        8.39741,
-        49.02341
-      ],
-      [
         8.3959,
         49.02738
+      ],
+      [
+        8.39741,
+        49.02341
       ],
       [
         8.39768,
@@ -4625,7 +4639,7 @@
   },
   {
     "id": "2026V3911",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
     "closure": "obstruction",
@@ -4634,14 +4648,14 @@
     "location": "Parkstraße zw. Karl-Wilhem-Platz und Am Fasanengarten",
     "notes": "Bauzeit ca. 6 Wochen",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-01",
+    "startDate": "2027-01-11",
     "endDate": "2027-03-31",
     "point": [
       8.422751,
       49.013015
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-15T22:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V3932",
@@ -4710,6 +4724,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-22T23:00:00Z"
+  },
+  {
+    "id": "2026V4127",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Fritz-Haber-Weg",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-07-15",
+    "endDate": "2026-12-31",
+    "point": [
+      8.413283,
+      49.011928
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V4205",
@@ -5055,8 +5089,22 @@
     "startDate": "2027-06-01",
     "endDate": "2028-07-15",
     "point": [
-      8.390073,
-      49.010507
+      8.391076,
+      49.010219
+    ],
+    "extentPoints": [
+      [
+        8.38883,
+        49.01056
+      ],
+      [
+        8.39094,
+        49.01009
+      ],
+      [
+        8.39337,
+        49.00999
+      ]
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-07-12T22:00:00Z"
@@ -5387,7 +5435,7 @@
   },
   {
     "id": "2026V4792",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -5396,8 +5444,8 @@
     "location": "Karl-Wilhelm-Platz/Haid-und-Neu-Str./Georg-Friedrich-Straße/Rudolfstr./Bernhardstr./Melanchtonstr./Essenweinstr./Sternbergstr.",
     "notes": "Aufteilung nicht vorgenommen, Arbeitsstelle im Geh- und Radweg, Straßenquerungen = halbseitige lokale Engstelle",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-09",
-    "endDate": "2027-06-30",
+    "startDate": "2027-01-11",
+    "endDate": "2027-08-31",
     "point": [
       8.424194,
       49.010029
@@ -5429,7 +5477,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-01T23:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V4846",
@@ -5443,13 +5491,33 @@
     "notes": "Arbeitsstelle im Gehweg, Notweg auf der Fahrbahn",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-10-22",
-    "endDate": "2026-12-09",
+    "endDate": "2026-12-24",
     "point": [
       8.401678,
       49.004005
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-30T23:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
+  },
+  {
+    "id": "2026V4848",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Hermann-Billing-Straße zw. Badenwerkstraße u.Ritterstraße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-10-23",
+    "endDate": "2026-12-24",
+    "point": [
+      8.39976,
+      49.00405
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V4881",
@@ -6150,26 +6218,6 @@
     "lastModified": "2026-09-09T22:00:00Z"
   },
   {
-    "id": "2026V5757",
-    "phase": "upcoming",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Winterstraße zw. Wilhelmstraße und Marienstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-06-01",
-    "endDate": "2027-07-31",
-    "point": [
-      8.406121,
-      48.998327
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-09T22:00:00Z"
-  },
-  {
     "id": "2026V5759",
     "phase": "upcoming",
     "category": "district-heating",
@@ -6242,26 +6290,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-01T23:00:00Z"
-  },
-  {
-    "id": "2026V5874",
-    "phase": "upcoming",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Winterstraße zw. Ettlinger Straße und Marienstraße",
-    "notes": "lokale Engstelle",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-05-03",
-    "endDate": "2027-07-02",
-    "point": [
-      8.405263,
-      48.998302
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-15T22:00:00Z"
   },
   {
     "id": "2026V5943",
@@ -6444,16 +6472,16 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Scherrstraße Kreuzungsbereich Gerviniusstraße",
-    "notes": "Aufteilung nicht vorgenommen",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-04-01",
-    "endDate": "2027-05-31",
+    "startDate": "2027-02-15",
+    "endDate": "2027-04-02",
     "point": [
       8.414416,
-      48.999202
+      48.999206
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-11T22:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V6460",
@@ -7502,26 +7530,6 @@
     "lastModified": "2026-11-09T23:00:00Z"
   },
   {
-    "id": "2026V7209",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Honsellstraße zw. B36/ Starckstraße und Kurzheckweg",
-    "notes": "1-streifige Verkehrsführung, vs 1 Wochen, verkürzte Auffahrt Südtangente in Richtung Landau",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-26",
-    "endDate": "2026-12-03",
-    "point": [
-      8.350377,
-      49.014478
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-26T23:00:00Z"
-  },
-  {
     "id": "2026V7243",
     "phase": "upcoming",
     "category": "district-heating",
@@ -8055,7 +8063,7 @@
   },
   {
     "id": "2026V7419",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
     "closure": "obstruction",
@@ -8064,14 +8072,14 @@
     "location": "Honsellstraße zw. B36/ Starckstraße und Kurzheckweg",
     "notes": "vs 1 Woche, auf Höhe Abfahrt von der Südtangente in Richtung Rheinhafen, 1-streifige Verkehrsführung",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-12",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-09",
     "point": [
       8.348547,
       49.014985
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-26T23:00:00Z"
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V7422",
@@ -8092,26 +8100,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-17T23:00:00Z"
-  },
-  {
-    "id": "2026V7453",
-    "phase": "upcoming",
-    "category": "road-construction",
-    "artRaw": "Straßenbau",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
-    "notes": null,
-    "cause": "Gartenbauamt",
-    "startDate": "2027-01-16",
-    "endDate": "2027-02-12",
-    "point": [
-      8.468602,
-      48.956829
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-30T23:00:00Z"
   },
   {
     "id": "2026V7460",
@@ -8684,26 +8672,6 @@
     "lastModified": "2026-11-24T23:00:00Z"
   },
   {
-    "id": "2026V7688",
-    "phase": "upcoming",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Am Wetterbach",
-    "notes": "Lokale Engstelle mit Lichtsignal Höhe Nr. 79",
-    "cause": "Privat",
-    "startDate": "2026-12-23",
-    "endDate": "2027-01-15",
-    "point": [
-      8.468442,
-      48.95675
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-30T23:00:00Z"
-  },
-  {
     "id": "2026V7702",
     "phase": "upcoming",
     "category": "crane",
@@ -8928,6 +8896,66 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-01T23:00:00Z"
+  },
+  {
+    "id": "2026V7801",
+    "phase": "upcoming",
+    "category": "road-maintenance",
+    "artRaw": "Straßenunterhaltung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße",
+    "notes": null,
+    "cause": "Tiefbauamt",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-11",
+    "point": [
+      8.339766,
+      49.032282
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
+  },
+  {
+    "id": "2026V7841",
+    "phase": "upcoming",
+    "category": "traffic-reroute",
+    "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
+    "closure": "none",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
+    "notes": "Keine Bautätigkeit",
+    "cause": "Gartenbauamt",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-10",
+    "point": [
+      8.468602,
+      48.956829
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
+  },
+  {
+    "id": "2026V7842",
+    "phase": "upcoming",
+    "category": "traffic-reroute",
+    "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
+    "notes": "1-streifige Verkehrsführung mit Lichtsignal",
+    "cause": "Gartenbauamt",
+    "startDate": "2027-01-11",
+    "endDate": "2027-02-12",
+    "point": [
+      8.468556,
+      48.956817
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "30013",
@@ -10304,6 +10332,26 @@
     "lastModified": "2026-11-27T11:16:44Z"
   },
   {
+    "id": "30292",
+    "phase": "active",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Eschenweg 33 - 35",
+    "notes": "Wasserrohrbruch. Die halbe Fahrbahn und einseitig der Gehweg müssen gesperrt werden.",
+    "cause": "Stadtwerke",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-15",
+    "point": [
+      8.566806,
+      49.11199
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-12-03T09:10:12Z"
+  },
+  {
     "id": "40009",
     "phase": "active",
     "category": "special-use",
@@ -11460,6 +11508,26 @@
     "lastModified": "2026-11-18T07:05:44Z"
   },
   {
+    "id": "40198",
+    "phase": "upcoming",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Ringstraße 25",
+    "notes": "Vollsperrung",
+    "cause": "Privat",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "point": [
+      8.465578,
+      49.059145
+    ],
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-12-03T10:02:11Z"
+  },
+  {
     "id": "40206",
     "phase": "active",
     "category": "special-use",
@@ -11601,7 +11669,7 @@
     "notes": "Vollsperrung der Fahrbahn auf beiden Straßenseiten, Fußverkehr kommend von der Tullastraße nicht möglich, Fußverkehr von Neue Heimat zu den Gartengrundstücken möglich.",
     "cause": "Privat",
     "startDate": "2026-10-26",
-    "endDate": "2026-12-18",
+    "endDate": "2027-01-15",
     "point": [
       8.555785,
       49.093007
