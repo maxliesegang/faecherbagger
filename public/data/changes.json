@@ -1,15 +1,71 @@
 {
-  "since": "2026-12-03T17:34:29.848Z",
+  "since": "2026-12-04T04:55:15.395Z",
   "added": [
-    "40089"
+    "2025V3261",
+    "2025V5076",
+    "2026V4775",
+    "2026V5185",
+    "2026V7593",
+    "2026V7859",
+    "2026V7860",
+    "2026V7861",
+    "2026V7864",
+    "30282"
   ],
-  "modified": [],
-  "removed": [
-    "2026V4720",
-    "2026V6279",
-    "2026V7146",
-    "40192",
-    "40213"
+  "modified": [
+    "2025V3257",
+    "2026V0049",
+    "2026V4250",
+    "2026V7387",
+    "2026V7403"
   ],
-  "relevantModifications": []
+  "removed": [],
+  "relevantModifications": [
+    {
+      "id": "2025V3257",
+      "changedFields": [
+        "closure"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-01",
+      "previousEndDate": "2027-01-30"
+    },
+    {
+      "id": "2026V0049",
+      "changedFields": [
+        "period",
+        "closure"
+      ],
+      "previousClosure": "full",
+      "previousStartDate": "2027-02-01",
+      "previousEndDate": "2027-07-31"
+    },
+    {
+      "id": "2026V4250",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-11-05",
+      "previousEndDate": "2026-12-04"
+    },
+    {
+      "id": "2026V7387",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-04-05",
+      "previousEndDate": "2027-09-25"
+    },
+    {
+      "id": "2026V7403",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-03",
+      "previousEndDate": "2027-01-31"
+    }
+  ]
 }
