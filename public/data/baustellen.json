@@ -1635,7 +1635,7 @@
   },
   {
     "id": "2025V6088",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
     "closure": "one-direction",
@@ -4807,7 +4807,7 @@
   },
   {
     "id": "2026V4251",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -5332,26 +5332,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-23T23:00:00Z"
-  },
-  {
-    "id": "2026V4720",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Lammstraße zw. Ritterstraße u. Lammstraße",
-    "notes": "Fuß- und Radverkehr frei, Anlieger- und Baustellenverkehr als Einrichtungsverkehr frei",
-    "cause": "Privat",
-    "startDate": "2026-08-14",
-    "endDate": "2026-12-03",
-    "point": [
-      8.402333,
-      49.010352
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-10T22:00:00Z"
   },
   {
     "id": "2026V4766",
@@ -6406,26 +6386,6 @@
     "lastModified": "2026-10-01T22:00:00Z"
   },
   {
-    "id": "2026V6279",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Herrenalber Str. Nähe Nr. 34",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-03",
-    "point": [
-      8.406156,
-      48.977639
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-16T23:00:00Z"
-  },
-  {
     "id": "2026V6347",
     "phase": "active",
     "category": "power-telecom",
@@ -6785,7 +6745,7 @@
   },
   {
     "id": "2026V6770",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "obstruction",
@@ -7370,26 +7330,6 @@
     "lastModified": "2026-11-12T23:00:00Z"
   },
   {
-    "id": "2026V7146",
-    "phase": "active",
-    "category": "green-maintenance",
-    "artRaw": "Grünpflegearbeiten",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Jean-Ritzert-Straße zw. Sepp-Heberger-Weg und Rittnertstraße",
-    "notes": "1-streifige Verkehrsführung mit Lichtsignal",
-    "cause": "Forst BW",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-03",
-    "point": [
-      8.488156,
-      48.996404
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-25T23:00:00Z"
-  },
-  {
     "id": "2026V7152",
     "phase": "active",
     "category": "special-use",
@@ -7711,7 +7651,7 @@
   },
   {
     "id": "2026V7263",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "crane",
     "artRaw": "Kraneinsatz",
     "closure": "full",
@@ -8899,7 +8839,7 @@
   },
   {
     "id": "2026V7801",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "road-maintenance",
     "artRaw": "Straßenunterhaltung",
     "closure": "obstruction",
@@ -10822,6 +10762,92 @@
     "lastModified": "2026-12-01T09:06:33Z"
   },
   {
+    "id": "40089",
+    "phase": "active",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Rheinstetten",
+    "location": "Radweg entlang der B36",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-07",
+    "point": [
+      8.310482,
+      48.968553
+    ],
+    "extentPoints": [
+      [
+        8.33044,
+        48.98446
+      ],
+      [
+        8.32795,
+        48.98247
+      ],
+      [
+        8.32545,
+        48.98048
+      ],
+      [
+        8.32296,
+        48.9785
+      ],
+      [
+        8.32047,
+        48.97651
+      ],
+      [
+        8.31714,
+        48.97386
+      ],
+      [
+        8.31465,
+        48.97187
+      ],
+      [
+        8.31215,
+        48.96988
+      ],
+      [
+        8.30966,
+        48.96789
+      ],
+      [
+        8.30633,
+        48.96524
+      ],
+      [
+        8.30384,
+        48.96325
+      ],
+      [
+        8.30134,
+        48.96126
+      ],
+      [
+        8.29885,
+        48.95927
+      ],
+      [
+        8.29635,
+        48.95728
+      ],
+      [
+        8.29386,
+        48.95529
+      ],
+      [
+        8.29136,
+        48.9533
+      ]
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-03T16:36:47Z"
+  },
+  {
     "id": "40096",
     "phase": "active",
     "category": "special-use",
@@ -11468,46 +11494,6 @@
     "lastModified": "2026-11-16T07:04:36Z"
   },
   {
-    "id": "40192",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Hasenäckerweg",
-    "notes": "Vollsperrung",
-    "cause": "Bauunternehmen",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-03",
-    "point": [
-      8.485641,
-      49.076914
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-11-18T07:05:44Z"
-  },
-  {
-    "id": "40192",
-    "phase": "upcoming",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Hasenäckerweg",
-    "notes": "Vollsperrung",
-    "cause": "Bauunternehmen",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-03",
-    "point": [
-      8.485641,
-      49.076914
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-11-18T07:05:44Z"
-  },
-  {
     "id": "40198",
     "phase": "upcoming",
     "category": "special-use",
@@ -11616,26 +11602,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-10-02T07:52:12Z"
-  },
-  {
-    "id": "40213",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Franz-Bläsi-Straße vor der Kaiserstraße",
-    "notes": "Für Dacharbeiten am Gebäude Kaiserstraße 15 muss die Franz-Bläsi-Straße am 03.12.2026 von zwischen 07 und 18 Uhr gesperrt werden.\nBetroffen ist der Abschnitt zwischen Kaiserstraße und Wilderichstraße.",
-    "cause": "Privat",
-    "startDate": "2026-10-14",
-    "endDate": "2026-12-03",
-    "point": [
-      8.593611,
-      49.127355
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-10-02T08:42:50Z"
   },
   {
     "id": "40220",
