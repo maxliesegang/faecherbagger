@@ -4526,12 +4526,12 @@
     ],
     "extentPoints": [
       [
-        8.39741,
-        49.02341
-      ],
-      [
         8.3959,
         49.02738
+      ],
+      [
+        8.39741,
+        49.02341
       ],
       [
         8.39768,
@@ -5494,6 +5494,48 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-09-17T22:00:00Z"
+  },
+  {
+    "id": "2026V4937",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Ottostraße zwischen Wolfartsweierer Straße u. Höhe Geißenrainweg",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-12-06",
+    "endDate": "2028-11-17",
+    "point": [
+      8.43573,
+      48.996608
+    ],
+    "extentPoints": [
+      [
+        8.43156,
+        48.997
+      ],
+      [
+        8.43358,
+        48.99656
+      ],
+      [
+        8.43574,
+        48.99659
+      ],
+      [
+        8.43813,
+        48.99691
+      ],
+      [
+        8.44038,
+        48.99651
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-09-08T22:00:00Z"
   },
   {
     "id": "2026V4966",
@@ -8085,6 +8127,44 @@
     "point": [
       8.444183,
       49.016484
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-18T23:00:00Z"
+  },
+  {
+    "id": "2026V7492",
+    "phase": "upcoming",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Ottostraße zw. Wolfartweierer Straße u. BAB 5",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2027-12-06",
+    "endDate": "2028-11-17",
+    "point": [
+      8.437017,
+      48.996737
+    ],
+    "extentPoints": [
+      [
+        8.44072,
+        48.99639
+      ],
+      [
+        8.4387,
+        48.99704
+      ],
+      [
+        8.43647,
+        48.99675
+      ],
+      [
+        8.43402,
+        48.99662
+      ]
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-18T23:00:00Z"

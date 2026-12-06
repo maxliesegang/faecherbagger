@@ -1,68 +1,6 @@
 {
-  "generatedAt": "2026-12-05T22:30:21.615Z",
+  "generatedAt": "2026-12-06T12:47:57.257Z",
   "events": [
-    {
-      "kind": "changed",
-      "signature": "changed:2024V4257:2026-11-26T23:00:00Z",
-      "announcedOn": "2026-11-27",
-      "siteId": "2024V4257",
-      "point": [
-        8.455186,
-        48.990405
-      ],
-      "extentPoints": [
-        [
-          8.45492,
-          48.9901
-        ],
-        [
-          8.45331,
-          48.99099
-        ],
-        [
-          8.45547,
-          48.99143
-        ],
-        [
-          8.45699,
-          48.98978
-        ]
-      ],
-      "closure": "none",
-      "startDate": "2026-12-09",
-      "endDate": "2027-01-31",
-      "municipality": "Karlsruhe",
-      "location": "Ostmarkstraße, Grazer Straße, Tiroler Straße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-09"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2024V4910:2026-11-25T23:00:00Z",
-      "announcedOn": "2026-11-27",
-      "siteId": "2024V4910",
-      "point": [
-        8.45462,
-        48.989214
-      ],
-      "extentPoints": [
-        [
-          8.45398,
-          48.98946
-        ],
-        [
-          8.45671,
-          48.9885
-        ]
-      ],
-      "closure": "none",
-      "startDate": "2026-10-26",
-      "endDate": "2026-12-19",
-      "municipality": "Karlsruhe",
-      "location": "Tiroler Straße, Voralberger Straße, Wasgaustraße, Memeler Straße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-26"
-    },
     {
       "kind": "changed",
       "signature": "changed:2024V7469:2026-12-01T23:00:00Z",
@@ -744,6 +682,43 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V4937",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V4937",
+      "point": [
+        8.43573,
+        48.996608
+      ],
+      "extentPoints": [
+        [
+          8.43156,
+          48.997
+        ],
+        [
+          8.43358,
+          48.99656
+        ],
+        [
+          8.43574,
+          48.99659
+        ],
+        [
+          8.43813,
+          48.99691
+        ],
+        [
+          8.44038,
+          48.99651
+        ]
+      ],
+      "closure": "one-direction",
+      "startDate": "2027-12-06",
+      "endDate": "2028-11-17",
+      "municipality": "Karlsruhe",
+      "location": "Ottostraße zwischen Wolfartsweierer Straße u. Höhe Geißenrainweg"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V5185",
       "announcedOn": "2026-12-04",
       "siteId": "2026V5185",
@@ -920,6 +895,39 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7492",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7492",
+      "point": [
+        8.437017,
+        48.996737
+      ],
+      "extentPoints": [
+        [
+          8.44072,
+          48.99639
+        ],
+        [
+          8.4387,
+          48.99704
+        ],
+        [
+          8.43647,
+          48.99675
+        ],
+        [
+          8.43402,
+          48.99662
+        ]
+      ],
+      "closure": "one-direction",
+      "startDate": "2027-12-06",
+      "endDate": "2028-11-17",
+      "municipality": "Karlsruhe",
+      "location": "Ottostraße zw. Wolfartweierer Straße u. BAB 5"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V7593",
       "announcedOn": "2026-12-04",
       "siteId": "2026V7593",
@@ -947,21 +955,6 @@
       "endDate": "2027-03-05",
       "municipality": "Karlsruhe",
       "location": "Eibenweg zw. Fichtestraße und Danaustraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7702",
-      "announcedOn": "2026-11-27",
-      "siteId": "2026V7702",
-      "point": [
-        8.42061,
-        49.010045
-      ],
-      "closure": "full",
-      "startDate": "2027-01-19",
-      "endDate": "2027-01-19",
-      "municipality": "Karlsruhe",
-      "location": "Bernhardstraße zw. Karl-Wilhelm-Straße und Ludwig-Wilhem-Straße"
     },
     {
       "kind": "new",
@@ -1394,31 +1387,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:30289",
-      "announcedOn": "2026-11-27",
-      "siteId": "30289",
-      "point": [
-        8.610928,
-        49.122453
-      ],
-      "extentPoints": [
-        [
-          8.60909,
-          49.12291
-        ],
-        [
-          8.61342,
-          49.12176
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-11-26",
-      "endDate": "2027-01-29",
-      "municipality": "Bruchsal",
-      "location": "Auweg 7, 11, 13, 24"
-    },
-    {
-      "kind": "new",
       "signature": "new:30291",
       "announcedOn": "2026-11-30",
       "siteId": "30291",
@@ -1732,22 +1700,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2025V6455:2026-11-28:1",
-      "announcedOn": "2026-11-27",
-      "siteId": "2025V6455",
-      "point": [
-        8.400995,
-        49.004073
-      ],
-      "closure": "none",
-      "startDate": "2026-11-28",
-      "endDate": "2028-04-30",
-      "municipality": "Karlsruhe",
-      "location": "Hermann-Billing-Straße zw. Ettlinger Straße und Am Festplatz/ Badenwerkstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2025V7025:2026-11-30:1",
       "announcedOn": "2026-11-29",
       "siteId": "2025V7025",
@@ -1776,6 +1728,22 @@
       "endDate": "2027-01-10",
       "municipality": "Karlsruhe",
       "location": "Gänsbergstraße zw. Werrenstraße und Wiesentalstraße",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V3198:2026-12-20:14",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V3198",
+      "point": [
+        8.42408,
+        49.016155
+      ],
+      "closure": "full",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-24",
+      "municipality": "Karlsruhe",
+      "location": "Pastor-Felke-Straße zw. Werthmannstraße und Sebastian-Kneipp-Straße",
       "reminderLeadDays": 14
     },
     {
@@ -1841,22 +1809,6 @@
       "municipality": "Karlsruhe",
       "location": "Glogauer Straße zw. Lauenburger Straße und Kösliner Straße",
       "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V4683:2026-12-11:14",
-      "announcedOn": "2026-11-27",
-      "siteId": "2026V4683",
-      "point": [
-        8.366439,
-        49.016974
-      ],
-      "closure": "full",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-12",
-      "municipality": "Karlsruhe",
-      "location": "Isoldestraße zw. Stösserstraße und Niebelungenstraße",
-      "reminderLeadDays": 14
     },
     {
       "kind": "starts-soon",
@@ -1938,6 +1890,44 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V5717:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V5717",
+      "point": [
+        8.496501,
+        48.987577
+      ],
+      "extentPoints": [
+        [
+          8.50182,
+          48.98889
+        ],
+        [
+          8.49944,
+          48.9883
+        ],
+        [
+          8.49705,
+          48.98771
+        ],
+        [
+          8.49467,
+          48.98713
+        ],
+        [
+          8.49241,
+          48.98779
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-18",
+      "municipality": "Karlsruhe",
+      "location": "Rittnertstraße und Jean-Ritzert-Straße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V6248:2026-12-19:14",
       "announcedOn": "2026-12-05",
       "siteId": "2026V6248",
@@ -1984,6 +1974,22 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V6780:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V6780",
+      "point": [
+        8.396633,
+        49.008561
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-19",
+      "municipality": "Karlsruhe",
+      "location": "Bürgerstraße zw. Blumenstraße und Erbprinzenstraße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V7169:2026-12-14:14",
       "announcedOn": "2026-11-30",
       "siteId": "2026V7169",
@@ -2012,6 +2018,54 @@
       "endDate": "2026-12-18",
       "municipality": "Karlsruhe",
       "location": "Amalienstraße 32A",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7537:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7537",
+      "point": [
+        8.460082,
+        48.997416
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "Killisfeldstraße zw. Bleichstraße und Raiherwiesenstraße 15",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7539:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7539",
+      "point": [
+        8.462881,
+        48.9993
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "Cristofstraße zw. Ernst-Friedrich-Straße und Auer Straße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7541:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7541",
+      "point": [
+        8.462524,
+        48.998105
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "Ernst-Friedrich-Straße zw. Steinmetzstraße und Bleichstraße",
       "reminderLeadDays": 1
     },
     {
@@ -2045,6 +2099,52 @@
       "municipality": "Karlsruhe",
       "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
       "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7740:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7740",
+      "point": [
+        8.475597,
+        48.972345
+      ],
+      "extentPoints": [
+        [
+          8.47328,
+          48.97361
+        ],
+        [
+          8.47508,
+          48.97255
+        ],
+        [
+          8.47709,
+          48.97219
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-11",
+      "municipality": "Karlsruhe",
+      "location": "Tiefentalstraße/ Rehbuckel zw. Straße des Roten Kreuzes und Zweibrücker Straße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7777:2026-12-07:1",
+      "announcedOn": "2026-12-06",
+      "siteId": "2026V7777",
+      "point": [
+        8.412572,
+        49.003035
+      ],
+      "closure": "full",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "municipality": "Karlsruhe",
+      "location": "Wielandtstr. 25 - 29",
+      "reminderLeadDays": 1
     },
     {
       "kind": "starts-soon",

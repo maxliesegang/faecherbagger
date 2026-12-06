@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-05T22:30:21.615Z</updated>
+    <updated>2026-12-06T12:47:57.257Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -1688,6 +1688,17 @@ Zeitraum: 30.03.2027 – 15.05.2027
 Verantwortlich: Verkehrsbetriebe Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Ottostraße zw. Wolfartweierer Straße u. BAB 5 – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7492:2026-11-18T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7492"/>
+        <updated>2026-11-18T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Sperrung (1 Richtung)
+Zeitraum: 06.12.2027 – 17.11.2028
+Verantwortlich: Telekommunikation
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Albwanderweg – Ettlingen]]></title>
@@ -4434,6 +4445,17 @@ Hinweis: Fahrbahn verengt.
 Verantwortlich: Privat
 Quelle: Stadt Bruchsal]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Ottostraße zwischen Wolfartsweierer Straße u. Höhe Geißenrainweg – Karlsruhe]]></title>
+        <id>faecherbagger:2026V4937:2026-09-08T22:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4937"/>
+        <updated>2026-09-08T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Sperrung (1 Richtung)
+Zeitraum: 06.12.2027 – 17.11.2028
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: L623/ Talstraße zw. Im Brunnenfeld und Henri-Arnaud-Straße – Karlsruhe]]></title>
