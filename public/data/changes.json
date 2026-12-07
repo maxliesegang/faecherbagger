@@ -1,7 +1,43 @@
 {
-  "since": "2026-12-06T12:47:57.257Z",
-  "added": [],
-  "modified": [],
-  "removed": [],
-  "relevantModifications": []
+  "since": "2026-12-06T22:30:10.721Z",
+  "added": [
+    "2025V3904",
+    "2026V0053",
+    "2026V2438",
+    "2026V5449",
+    "2026V7379",
+    "2026V7879",
+    "2026V7898",
+    "2026V7907",
+    "40088"
+  ],
+  "modified": [
+    "2026V1676",
+    "2026V3478",
+    "2026V5515"
+  ],
+  "removed": [
+    "2026V5490",
+    "2026V7369"
+  ],
+  "relevantModifications": [
+    {
+      "id": "2026V1676",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "full",
+      "previousStartDate": "2027-02-01",
+      "previousEndDate": "2027-12-31"
+    },
+    {
+      "id": "2026V3478",
+      "changedFields": [
+        "period"
+      ],
+      "previousClosure": "full",
+      "previousStartDate": "2026-12-24",
+      "previousEndDate": "2027-02-26"
+    }
+  ]
 }

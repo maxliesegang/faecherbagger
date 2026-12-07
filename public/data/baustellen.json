@@ -1230,6 +1230,26 @@
     "lastModified": "2026-04-15T22:00:00Z"
   },
   {
+    "id": "2025V3904",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Tiefentalstraße zw. Rehbuckel u. Neuer Weg, Neuer Weg/Rehbuckel zw. Tiefentalstraße u. Hasensprung",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-02-01",
+    "endDate": "2027-02-01",
+    "point": [
+      8.47942,
+      48.967715
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
+  },
+  {
     "id": "2025V3991",
     "phase": "active",
     "category": "gas-water",
@@ -2086,6 +2106,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-03T23:00:00Z"
+  },
+  {
+    "id": "2026V0053",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Ettlinger Straße Kreuzung Baumeisterstr. / Hermann-Billing-Str.",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-07-26",
+    "endDate": "2027-09-12",
+    "point": [
+      8.40354,
+      49.003912
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V0071",
@@ -3036,9 +3076,9 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Jakob-Dörr-Straße zw. Bruchweg und Max-Dortu-Straße",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen, Baubegin nvs. Frühjahr 2027",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen, Baubeginn vs. Frühjahr 2027",
     "cause": "Tiefbauamt",
-    "startDate": "2027-02-01",
+    "startDate": "2027-01-04",
     "endDate": "2027-12-31",
     "point": [
       8.335507,
@@ -3059,7 +3099,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-27T22:00:00Z"
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V1695",
@@ -3634,6 +3674,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-10-19T22:00:00Z"
+  },
+  {
+    "id": "2026V2438",
+    "phase": "active",
+    "category": "stop-rebuild",
+    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Bahnhofsvorplatz",
+    "notes": null,
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2026-09-21",
+    "endDate": "2027-01-29",
+    "point": [
+      8.399314,
+      48.994379
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V2489",
@@ -4348,14 +4408,14 @@
     "location": "Neue-Anlage-Straße zw. Litzenhardtstraße und Bannwaldallee",
     "notes": "Baubeginn im Janunar 2027 witterungsabhängig",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-24",
+    "startDate": "2027-01-11",
     "endDate": "2027-02-26",
     "point": [
       8.38442,
       48.99031
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-15T23:00:00Z"
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V3481",
@@ -4526,12 +4586,12 @@
     ],
     "extentPoints": [
       [
-        8.3959,
-        49.02738
-      ],
-      [
         8.39741,
         49.02341
+      ],
+      [
+        8.3959,
+        49.02738
       ],
       [
         8.39768,
@@ -5368,7 +5428,7 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Edgar von Gierke Straße, Siegfried-Kühn-Straße",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen, Arbeitsstelle im Gehwegbereich, Straßenquerungen = lokale Engstelle wechselseitig",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Arbeitsstelle im Gehwegbereich, Straßenquerungen = lokale Engstelle wechselseitig",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2027-01-13",
     "endDate": "2027-02-27",
@@ -5882,24 +5942,24 @@
     "lastModified": "2026-11-23T23:00:00Z"
   },
   {
-    "id": "2026V5490",
-    "phase": "active",
-    "category": "crane",
-    "artRaw": "Kraneinsatz",
-    "closure": "full",
+    "id": "2026V5449",
+    "phase": "upcoming",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "obstruction",
     "siteType": null,
     "municipality": "Karlsruhe",
-    "location": "Pfinzstraße zw. Pforzheimer Straße und Durlacher Allee",
-    "notes": "Nachtarbeit zw. 22.00 und 5.00 Uhr",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-06",
+    "location": "Yorckstraße/Weinbrennerstraße",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-10-01",
+    "endDate": "2028-12-31",
     "point": [
-      8.466705,
-      49.001968
+      8.371432,
+      49.007378
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-02T23:00:00Z"
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V5495",
@@ -5930,7 +5990,7 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Klosterweg zw.Edelsheimstr. und Pastor-Felke-Str.",
-    "notes": "Aufteilung nicht vorgenommen, Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale Engstelle wechselseitig",
+    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale Engstelle wechselseitig, Abwicklung in mehreren Bauabschnitten",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-11-30",
     "endDate": "2027-03-31",
@@ -5953,7 +6013,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-15T23:00:00Z"
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V5656",
@@ -6077,7 +6137,7 @@
   },
   {
     "id": "2026V5717",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "green-maintenance",
     "artRaw": "Grünpflegearbeiten",
     "closure": "obstruction",
@@ -6293,22 +6353,8 @@
     "startDate": "2026-12-03",
     "endDate": "2027-02-27",
     "point": [
-      8.422927,
-      49.011876
-    ],
-    "extentPoints": [
-      [
-        8.41842,
-        49.01304
-      ],
-      [
-        8.42281,
-        49.0124
-      ],
-      [
-        8.42203,
-        49.01097
-      ]
+      8.4229,
+      49.012036
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-01T23:00:00Z"
@@ -6807,7 +6853,7 @@
   },
   {
     "id": "2026V6780",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -7828,86 +7874,24 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
-    "id": "2026V7369",
+    "id": "2026V7379",
     "phase": "upcoming",
-    "category": "tunnel",
-    "artRaw": "Tunnelwartung",
-    "closure": "full",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "obstruction",
     "siteType": null,
     "municipality": "Karlsruhe",
-    "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 1 Woche, Nächtliche Arbeitsstellen zw. 22.00 und 5.00 Uhr",
-    "cause": "Tiefbauamt",
-    "startDate": "2027-05-31",
-    "endDate": "2027-07-24",
+    "location": "Ettlinger Allee - Schwarzwaldbrücke",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-05-01",
+    "endDate": "2027-09-30",
     "point": [
-      8.389222,
-      48.990084
-    ],
-    "extentPoints": [
-      [
-        8.37711,
-        48.99272
-      ],
-      [
-        8.37885,
-        48.99199
-      ],
-      [
-        8.38068,
-        48.99133
-      ],
-      [
-        8.38325,
-        48.99159
-      ],
-      [
-        8.38139,
-        48.99338
-      ],
-      [
-        8.38533,
-        48.99126
-      ],
-      [
-        8.38727,
-        48.99059
-      ],
-      [
-        8.38934,
-        48.98992
-      ],
-      [
-        8.39154,
-        48.98942
-      ],
-      [
-        8.39691,
-        48.98919
-      ],
-      [
-        8.39921,
-        48.98924
-      ],
-      [
-        8.40124,
-        48.98948
-      ],
-      [
-        8.40359,
-        48.98993
-      ],
-      [
-        8.4034,
-        48.98854
-      ],
-      [
-        8.40502,
-        48.99108
-      ]
+      8.404134,
+      48.991658
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-16T23:00:00Z"
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V7387",
@@ -8315,7 +8299,7 @@
   },
   {
     "id": "2026V7537",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -8335,7 +8319,7 @@
   },
   {
     "id": "2026V7539",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -8355,7 +8339,7 @@
   },
   {
     "id": "2026V7541",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -8693,7 +8677,7 @@
   },
   {
     "id": "2026V7740",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "green-maintenance",
     "artRaw": "Grünpflegearbeiten",
     "closure": "obstruction",
@@ -8727,7 +8711,7 @@
   },
   {
     "id": "2026V7777",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
@@ -9000,6 +8984,66 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-03T23:00:00Z"
+  },
+  {
+    "id": "2026V7879",
+    "phase": "active",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Haid-und-Neu-Straße Höhe Haltestelle Sinzheimer Straße",
+    "notes": "Anliegerfahrbahn= Vollsperrung. Fußgänger und Radfahrer auf Provisorium",
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-18",
+    "point": [
+      8.444982,
+      49.021091
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
+  },
+  {
+    "id": "2026V7898",
+    "phase": "upcoming",
+    "category": "crane",
+    "artRaw": "Kraneinsatz",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Augartenstraße zw. Ettlinger Straße und Wilhelmstraße",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-17",
+    "point": [
+      8.403972,
+      48.999274
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
+  },
+  {
+    "id": "2026V7907",
+    "phase": "upcoming",
+    "category": "traffic-reroute",
+    "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
+    "notes": null,
+    "cause": "Tiefbauamt",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-21",
+    "point": [
+      8.396955,
+      48.989821
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "30013",
@@ -10776,6 +10820,26 @@
     "lastModified": "2026-12-01T09:06:33Z"
   },
   {
+    "id": "40088",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Fliederstraße 1",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-22",
+    "point": [
+      8.299696,
+      48.963213
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-01T15:56:43Z"
+  },
+  {
     "id": "40089",
     "phase": "active",
     "category": "road-construction",
@@ -12187,7 +12251,7 @@
     "notes": "Glasfaserausbau in Bauabschnitten",
     "cause": "Telekommunikation",
     "startDate": "2026-11-02",
-    "endDate": "2026-12-26",
+    "endDate": "2027-02-26",
     "point": [
       8.405585,
       48.900323
