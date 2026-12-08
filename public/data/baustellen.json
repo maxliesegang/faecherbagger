@@ -1170,6 +1170,26 @@
     "lastModified": "2026-12-03T23:00:00Z"
   },
   {
+    "id": "2025V3508",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Zähringerstraße 78",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2025-07-01",
+    "endDate": "2026-12-23",
+    "point": [
+      8.407163,
+      49.008861
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
     "id": "2025V3649",
     "phase": "active",
     "category": "power-telecom",
@@ -2066,46 +2086,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-08-30T22:00:00Z"
-  },
-  {
-    "id": "2026V0049",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz",
-    "notes": "Abwicklung in mehreren Bauabschnitte",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-08",
-    "endDate": "2027-07-31",
-    "point": [
-      8.374735,
-      49.004983
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-03T23:00:00Z"
-  },
-  {
-    "id": "2026V0053",
-    "phase": "upcoming",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Ettlinger Straße Kreuzung Baumeisterstr. / Hermann-Billing-Str.",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-07-26",
-    "endDate": "2027-09-12",
-    "point": [
-      8.40354,
-      49.003912
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
   },
   {
     "id": "2026V0071",
@@ -3656,26 +3636,6 @@
     "lastModified": "2026-10-19T22:00:00Z"
   },
   {
-    "id": "2026V2438",
-    "phase": "active",
-    "category": "stop-rebuild",
-    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Bahnhofsvorplatz",
-    "notes": null,
-    "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2026-09-21",
-    "endDate": "2027-01-29",
-    "point": [
-      8.399314,
-      48.994379
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
-  },
-  {
     "id": "2026V2489",
     "phase": "active",
     "category": "gas-water",
@@ -3846,12 +3806,8 @@
         49.02124
       ],
       [
-        8.35665,
-        49.02297
-      ],
-      [
-        8.35597,
-        49.02432
+        8.35702,
+        49.02385
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -4478,6 +4434,66 @@
     "lastModified": "2026-11-15T23:00:00Z"
   },
   {
+    "id": "2026V3580",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße",
+    "notes": "Zufahrt von Kriegsstraße in Richtung Bunsenstraße möglich/ Ausfahrt auf Kriegsstraße = gesperrt, Wender Höhe Haus 5/ 4",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-06-01",
+    "endDate": "2027-07-31",
+    "point": [
+      8.375373,
+      49.005349
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
+    "id": "2026V3581",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße",
+    "notes": "Kriegsstraße Zu- und Ausfahrt bis Haus 1, 1A und 3 möglich/ Fahrtrichtung Bunsenstraße = gesperrt, Wender Höhe Haus 3 und Haus 13",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-04-01",
+    "endDate": "2027-04-30",
+    "point": [
+      8.374958,
+      49.005112
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
+    "id": "2026V3582",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße",
+    "notes": "Kriegsstraße Zu- und Ausfahrt bis Haus 8 bis 4 und 13- 1A möglich/ Fahrtrichtung Bunsenstraße = gesperrt, Wender Höhe Haus 8/13 und Haus 14/21",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-01-27",
+    "endDate": "2027-03-31",
+    "point": [
+      8.374505,
+      49.004817
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
     "id": "2026V3654",
     "phase": "active",
     "category": "bridge",
@@ -4566,12 +4582,12 @@
     ],
     "extentPoints": [
       [
-        8.3959,
-        49.02738
-      ],
-      [
         8.39741,
         49.02341
+      ],
+      [
+        8.3959,
+        49.02738
       ],
       [
         8.39768,
@@ -4676,26 +4692,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-06-16T22:00:00Z"
-  },
-  {
-    "id": "2026V3911",
-    "phase": "upcoming",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Parkstraße zw. Karl-Wilhem-Platz und Am Fasanengarten",
-    "notes": "Bauzeit ca. 6 Wochen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-01-11",
-    "endDate": "2027-03-31",
-    "point": [
-      8.422751,
-      49.013015
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
   },
   {
     "id": "2026V3932",
@@ -5855,13 +5851,13 @@
     "notes": "Abwicklung in mehreren Bauabschnitten, Notgehweg auf der Fahrbahn",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-09-22",
-    "endDate": "2026-12-11",
+    "endDate": "2026-12-09",
     "point": [
       8.355927,
       49.010959
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
+    "lastModified": "2026-12-07T23:00:00Z"
   },
   {
     "id": "2026V5400",
@@ -5953,13 +5949,13 @@
     "notes": "1-streifige Verkehrsführung, Abwicklung in mehreren Bauabschnitten",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-10-01",
-    "endDate": "2026-12-14",
+    "endDate": "2027-01-30",
     "point": [
       8.447247,
       49.045086
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-14T22:00:00Z"
+    "lastModified": "2026-12-07T23:00:00Z"
   },
   {
     "id": "2026V5515",
@@ -7854,26 +7850,6 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
-    "id": "2026V7379",
-    "phase": "upcoming",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Ettlinger Allee - Schwarzwaldbrücke",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-05-01",
-    "endDate": "2027-09-30",
-    "point": [
-      8.404134,
-      48.991658
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
-  },
-  {
     "id": "2026V7387",
     "phase": "upcoming",
     "category": "power-telecom",
@@ -9258,6 +9234,26 @@
     "lastModified": "2026-12-06T23:00:00Z"
   },
   {
+    "id": "2026V7925",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße",
+    "notes": "Wender Höhe Haus Nr 16/23",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-05-01",
+    "endDate": "2027-05-31",
+    "point": [
+      8.37388,
+      49.004422
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
     "id": "30013",
     "phase": "active",
     "category": "power-telecom",
@@ -9904,10 +9900,6 @@
     ],
     "extentPoints": [
       [
-        8.28577,
-        48.95972
-      ],
-      [
         8.28974,
         48.95829
       ],
@@ -9944,8 +9936,8 @@
         48.95966
       ],
       [
-        8.28437,
-        48.95862
+        8.28529,
+        48.95872
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -10290,26 +10282,30 @@
     "siteType": null,
     "municipality": "Bruchsal",
     "location": "Karlsdorfer Straße - Vollsperrung in Abschnitten",
-    "notes": "Verlegung von Fernwärme ab der Schwetzinger Straßen:\nDie Straße muss in Abschnitten gesperrt werden. Der Gehweg auf der Häuserseite bleibt begehbar.\n\nIn der Schwetzinger Straße vor dem Minigolf und im Sportzentrum im Anschluss an die Bushaltestelle werden Parkstreifen als Lagerfläche benötigt.",
+    "notes": "Verlegung von Fernwärme in der Karlsdorfer Straße, der Schwetzinger Straße und einigen kleineren Straßen:\nDie jeweilige Straße muss voll gesperrt werden.\n\nDie Sperrung in der Schwetzinger Straße ist derzeit ab dem 01.03.2027 geplant.\nDie Umleitung verläuft in Ri. Schwimmbad über die Germersheimer Straße - Speyerer Straße und Karlsdorfer Straße. Dazu wird die Ecke Schwetzinger Straße neben dem Schlossgarten umgebaut.\nDie Gegenrichtung wird über die Karlsdorfer Straße zur L 618 umgeleitet. Das Bauende ist am 09.04.2027 geplant.\n\nIn der Schwetzinger Straße vor dem Minigolf und im Sportzentrum im Anschluss an die Bushaltestelle werden Parkstreifen als Lagerfläche benötigt.",
     "cause": "Stadtwerke",
     "startDate": "2026-09-14",
-    "endDate": "2026-12-31",
+    "endDate": "2027-04-09",
     "point": [
-      8.584247,
-      49.132475
+      8.585454,
+      49.13177
     ],
     "extentPoints": [
       [
-        8.58146,
-        49.13326
+        8.58149,
+        49.13327
       ],
       [
-        8.58383,
-        49.13256
+        8.5836,
+        49.1326
       ],
       [
-        8.58624,
-        49.13191
+        8.58468,
+        49.13141
+      ],
+      [
+        8.587,
+        49.13166
       ]
     ],
     "source": "Stadt Bruchsal",

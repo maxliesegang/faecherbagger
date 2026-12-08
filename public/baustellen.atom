@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-08T04:41:20.834Z</updated>
+    <updated>2026-12-08T15:05:17.997Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -11,6 +11,89 @@
     <link rel="alternate" href="https://maxliesegang.github.io/faecherbagger/"/>
     <link rel="self" href="https://maxliesegang.github.io/faecherbagger/baustellen.atom"/>
     <subtitle>Aktuelle und geplante Straßenbaustellen in der Region Karlsruhe.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Zähringerstraße 78 – Karlsruhe]]></title>
+        <id>faecherbagger:2025V3508:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V3508"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
+Zeitraum: 01.07.2025 – 23.12.2026
+Verantwortlich: Privat
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V3580:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3580"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Fernwärme · Sperrung (1 Richtung)
+Zeitraum: 01.06.2027 – 31.07.2027
+Hinweis: Zufahrt von Kriegsstraße in Richtung Bunsenstraße möglich/ Ausfahrt auf Kriegsstraße = gesperrt, Wender Höhe Haus 5/ 4
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Fernwärme" term="district-heating"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V3581:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3581"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Fernwärme · Sperrung (1 Richtung)
+Zeitraum: 01.04.2027 – 30.04.2027
+Hinweis: Kriegsstraße Zu- und Ausfahrt bis Haus 1, 1A und 3 möglich/ Fahrtrichtung Bunsenstraße = gesperrt, Wender Höhe Haus 3 und Haus 13
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Fernwärme" term="district-heating"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V3582:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3582"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Fernwärme · Sperrung (1 Richtung)
+Zeitraum: 27.01.2027 – 31.03.2027
+Hinweis: Kriegsstraße Zu- und Ausfahrt bis Haus 8 bis 4 und 13- 1A möglich/ Fahrtrichtung Bunsenstraße = gesperrt, Wender Höhe Haus 8/13 und Haus 14/21
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Fernwärme" term="district-heating"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Hardtstraße zw. Lameystraße und Am Entenfang – Karlsruhe]]></title>
+        <id>faecherbagger:2026V5368:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V5368"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 22.09.2026 – 09.12.2026
+Hinweis: Abwicklung in mehreren Bauabschnitten, Notgehweg auf der Fahrbahn
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Albert-Schweitzer-Straße zw. Gustav-Heinemann-Allee und Bertha-von-Stuttner-Straße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V5495:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V5495"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Mit Behinderung
+Zeitraum: 01.10.2026 – 30.01.2027
+Hinweis: 1-streifige Verkehrsführung, Abwicklung in mehreren Bauabschnitten
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7925:2026-12-07T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7925"/>
+        <updated>2026-12-07T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Fernwärme · Vollsperrung
+Zeitraum: 01.05.2027 – 31.05.2027
+Hinweis: Wender Höhe Haus Nr 16/23
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Fernwärme" term="district-heating"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Tiefentalstraße zw. Rehbuckel u. Neuer Weg, Neuer Weg/Rehbuckel zw. Tiefentalstraße u. Hasensprung – Karlsruhe]]></title>
         <id>faecherbagger:2025V3904:2026-12-06T23:00:00Z</id>
@@ -48,17 +131,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Ettlinger Straße Kreuzung Baumeisterstr. / Hermann-Billing-Str. – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0053:2026-12-06T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0053"/>
-        <updated>2026-12-06T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 26.07.2027 – 12.09.2027
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Jakob-Dörr-Straße zw. Bruchweg und Max-Dortu-Straße – Karlsruhe]]></title>
         <id>faecherbagger:2026V1676:2026-12-06T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V1676"/>
@@ -69,17 +141,6 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen, Ba
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Kanalbau" term="sewer"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Bahnhofsvorplatz – Karlsruhe]]></title>
-        <id>faecherbagger:2026V2438:2026-12-06T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V2438"/>
-        <updated>2026-12-06T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Haltestellenumbau · Mit Behinderung
-Zeitraum: 21.09.2026 – 29.01.2027
-Verantwortlich: Verkehrsbetriebe Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Haltestellenumbau" term="stop-rebuild"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Neue-Anlage-Straße zw. Litzenhardtstraße und Bannwaldallee – Karlsruhe]]></title>
@@ -128,17 +189,6 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
 Verantwortlich: Verkehrsbetriebe Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Ettlinger Allee - Schwarzwaldbrücke – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7379:2026-12-06T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7379"/>
-        <updated>2026-12-06T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Mit Behinderung
-Zeitraum: 01.05.2027 – 30.09.2027
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
@@ -280,18 +330,6 @@ Hinweis: Arbeitsstelle im Geh-, und Radwegbereich, Abwicklung in mehreren Bauabs
 Verantwortlich: Telekommunikation
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0049:2026-12-03T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0049"/>
-        <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Fernwärme · Sperrung (1 Richtung)
-Zeitraum: 08.12.2026 – 31.07.2027
-Hinweis: Abwicklung in mehreren Bauabschnitte
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Waldenburger Straße – Karlsruhe]]></title>
@@ -460,18 +498,6 @@ Hinweis: Arbeitsstellen im Gehweg
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Parkstraße zw. Karl-Wilhem-Platz und Am Fasanengarten – Karlsruhe]]></title>
-        <id>faecherbagger:2026V3911:2026-12-02T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3911"/>
-        <updated>2026-12-02T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Fernwärme · Mit Behinderung
-Zeitraum: 11.01.2027 – 31.03.2027
-Hinweis: Bauzeit ca. 6 Wochen
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Fritz-Haber-Weg – Karlsruhe]]></title>
@@ -1807,18 +1833,6 @@ Hinweis: Straßenbau, Gehwegführung wegen Pflasterarbeiten kurzzeitig im gesper
 Verantwortlich: Verkehrsbetriebe Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Hardtstraße zw. Lameystraße und Am Entenfang – Karlsruhe]]></title>
-        <id>faecherbagger:2026V5368:2026-11-18T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V5368"/>
-        <updated>2026-11-18T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 22.09.2026 – 11.12.2026
-Hinweis: Abwicklung in mehreren Bauabschnitten, Notgehweg auf der Fahrbahn
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße – Karlsruhe]]></title>
@@ -4504,18 +4518,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Albert-Schweitzer-Straße zw. Gustav-Heinemann-Allee und Bertha-von-Stuttner-Straße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V5495:2026-09-14T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V5495"/>
-        <updated>2026-09-14T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Mit Behinderung
-Zeitraum: 01.10.2026 – 14.12.2026
-Hinweis: 1-streifige Verkehrsführung, Abwicklung in mehreren Bauabschnitten
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Albert-Braun-Straße - Gebietsausbau – Karlsruhe]]></title>
         <id>faecherbagger:2025V4469:2026-09-13T22:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V4469"/>
@@ -4911,9 +4913,13 @@ Quelle: Stadt Rheinstetten]]></summary>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30198"/>
         <updated>2026-08-27T14:14:58.000Z</updated>
         <summary type="html"><![CDATA[Aktuell · Fernwärme · Vollsperrung
-Zeitraum: 14.09.2026 – 31.12.2026
-Hinweis: Verlegung von Fernwärme ab der Schwetzinger Straßen:
-Die Straße muss in Abschnitten gesperrt werden. Der Gehweg auf der Häuserseite bleibt begehbar.
+Zeitraum: 14.09.2026 – 09.04.2027
+Hinweis: Verlegung von Fernwärme in der Karlsdorfer Straße, der Schwetzinger Straße und einigen kleineren Straßen:
+Die jeweilige Straße muss voll gesperrt werden.
+
+Die Sperrung in der Schwetzinger Straße ist derzeit ab dem 01.03.2027 geplant.
+Die Umleitung verläuft in Ri. Schwimmbad über die Germersheimer Straße - Speyerer Straße und Karlsdorfer Straße. Dazu wird die Ecke Schwetzinger Straße neben dem Schlossgarten umgebaut.
+Die Gegenrichtung wird über die Karlsdorfer Straße zur L 618 umgeleitet. Das Bauende ist am 09.04.2027 geplant.
 
 In der Schwetzinger Straße vor dem Minigolf und im Sportzentrum im Anschluss an die Bushaltestelle werden Parkstreifen als Lagerfläche benötigt.
 Verantwortlich: Stadtwerke

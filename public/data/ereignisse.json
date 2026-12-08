@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:41:20.834Z",
+  "generatedAt": "2026-12-08T15:05:17.997Z",
   "events": [
     {
       "kind": "changed",
@@ -191,23 +191,6 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V0049:2026-12-03T23:00:00Z",
-      "announcedOn": "2026-12-04",
-      "siteId": "2026V0049",
-      "point": [
-        8.374735,
-        49.004983
-      ],
-      "closure": "one-direction",
-      "startDate": "2026-12-08",
-      "endDate": "2027-07-31",
-      "municipality": "Karlsruhe",
-      "location": "Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz",
-      "previousClosure": "full",
-      "previousStartDate": "2027-02-01"
-    },
-    {
-      "kind": "changed",
       "signature": "changed:2026V1676:2026-12-06T23:00:00Z",
       "announcedOn": "2026-12-07",
       "siteId": "2026V1676",
@@ -253,23 +236,6 @@
       "location": "Neue-Anlage-Straße zw. Litzenhardtstraße und Bannwaldallee",
       "previousClosure": "full",
       "previousStartDate": "2026-12-24"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V3911:2026-12-02T23:00:00Z",
-      "announcedOn": "2026-12-03",
-      "siteId": "2026V3911",
-      "point": [
-        8.422751,
-        49.013015
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-11",
-      "endDate": "2027-03-31",
-      "municipality": "Karlsruhe",
-      "location": "Parkstraße zw. Karl-Wilhem-Platz und Am Fasanengarten",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-01"
     },
     {
       "kind": "changed",
@@ -381,6 +347,40 @@
       "location": "Emmy-Noether-Straße zw. Ada-Lovelace-Straße und Wilhem-Schickard-Straße",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-10-26"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V5368:2026-12-07T23:00:00Z",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V5368",
+      "point": [
+        8.355927,
+        49.010959
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-09-22",
+      "endDate": "2026-12-09",
+      "municipality": "Karlsruhe",
+      "location": "Hardtstraße zw. Lameystraße und Am Entenfang",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-09-22"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V5495:2026-12-07T23:00:00Z",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V5495",
+      "point": [
+        8.447247,
+        49.045086
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-10-01",
+      "endDate": "2027-01-30",
+      "municipality": "Karlsruhe",
+      "location": "Albert-Schweitzer-Straße zw. Gustav-Heinemann-Allee und Bertha-von-Stuttner-Straße",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-10-01"
     },
     {
       "kind": "changed",
@@ -684,6 +684,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2025V3508",
+      "announcedOn": "2026-12-08",
+      "siteId": "2025V3508",
+      "point": [
+        8.407163,
+        49.008861
+      ],
+      "closure": "obstruction",
+      "startDate": "2025-07-01",
+      "endDate": "2026-12-23",
+      "municipality": "Karlsruhe",
+      "location": "Zähringerstraße 78"
+    },
+    {
+      "kind": "new",
       "signature": "new:2025V3904",
       "announcedOn": "2026-12-07",
       "siteId": "2025V3904",
@@ -699,33 +714,48 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V0053",
-      "announcedOn": "2026-12-07",
-      "siteId": "2026V0053",
+      "signature": "new:2026V3580",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V3580",
       "point": [
-        8.40354,
-        49.003912
+        8.375373,
+        49.005349
       ],
-      "closure": "obstruction",
-      "startDate": "2027-07-26",
-      "endDate": "2027-09-12",
+      "closure": "one-direction",
+      "startDate": "2027-06-01",
+      "endDate": "2027-07-31",
       "municipality": "Karlsruhe",
-      "location": "Ettlinger Straße Kreuzung Baumeisterstr. / Hermann-Billing-Str."
+      "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße"
     },
     {
       "kind": "new",
-      "signature": "new:2026V2438",
-      "announcedOn": "2026-12-07",
-      "siteId": "2026V2438",
+      "signature": "new:2026V3581",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V3581",
       "point": [
-        8.399314,
-        48.994379
+        8.374958,
+        49.005112
       ],
-      "closure": "obstruction",
-      "startDate": "2026-09-21",
-      "endDate": "2027-01-29",
+      "closure": "one-direction",
+      "startDate": "2027-04-01",
+      "endDate": "2027-04-30",
       "municipality": "Karlsruhe",
-      "location": "Bahnhofsvorplatz"
+      "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V3582",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V3582",
+      "point": [
+        8.374505,
+        49.004817
+      ],
+      "closure": "one-direction",
+      "startDate": "2027-01-27",
+      "endDate": "2027-03-31",
+      "municipality": "Karlsruhe",
+      "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße"
     },
     {
       "kind": "new",
@@ -932,21 +962,6 @@
       "endDate": "2027-02-21",
       "municipality": "Karlsruhe",
       "location": "Hirschstraße zw. Vorholzstraße und Südendstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7379",
-      "announcedOn": "2026-12-07",
-      "siteId": "2026V7379",
-      "point": [
-        8.404134,
-        48.991658
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-05-01",
-      "endDate": "2027-09-30",
-      "municipality": "Karlsruhe",
-      "location": "Ettlinger Allee - Schwarzwaldbrücke"
     },
     {
       "kind": "new",
@@ -1560,6 +1575,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7925",
+      "announcedOn": "2026-12-08",
+      "siteId": "2026V7925",
+      "point": [
+        8.37388,
+        49.004422
+      ],
+      "closure": "full",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-31",
+      "municipality": "Karlsruhe",
+      "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße"
+    },
+    {
+      "kind": "new",
       "signature": "new:30013",
       "announcedOn": "2026-12-03",
       "siteId": "30013",
@@ -1972,22 +2002,6 @@
       "endDate": "2026-12-23",
       "municipality": "Karlsruhe",
       "location": "Sophienstraße zw. Yorckstraße und Uhlandstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V0049:2026-12-08:1",
-      "announcedOn": "2026-12-07",
-      "siteId": "2026V0049",
-      "point": [
-        8.374735,
-        49.004983
-      ],
-      "closure": "one-direction",
-      "startDate": "2026-12-08",
-      "endDate": "2027-07-31",
-      "municipality": "Karlsruhe",
-      "location": "Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz",
       "reminderLeadDays": 1
     },
     {
