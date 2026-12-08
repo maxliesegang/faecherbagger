@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-07T14:31:46.785Z</updated>
+    <updated>2026-12-08T04:41:20.834Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -22,6 +22,30 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Lissenstraße zw. Einmündung Killifeldstraße Anliegerfahrbahn u. Killifeldstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2025V6971:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V6971"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
+Zeitraum: 01.03.2027 – 18.04.2027
+Hinweis: Lissenstraße von Ellmendinger Straße bis Baufeld frei
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Lissenstraße zw. Zufahrt Getränkemarkt u. Killisfeldstraße Anliegerfahrbahn – Karlsruhe]]></title>
+        <id>faecherbagger:2025V6973:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V6973"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Vollsperrung
+Zeitraum: 08.12.2026 – 28.02.2027
+Hinweis: Abwicklung in mehreren Bauabschnitten
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Ettlinger Straße Kreuzung Baumeisterstr. / Hermann-Billing-Str. – Karlsruhe]]></title>
@@ -94,6 +118,18 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Geplant: Kriegsstraße zw. Weinbrennerplatz u. Kühler Krug – Karlsruhe]]></title>
+        <id>faecherbagger:2026V6968:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V6968"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
+Zeitraum: 02.08.2027 – 31.03.2028
+Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
+Verantwortlich: Verkehrsbetriebe Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Geplant: Ettlinger Allee - Schwarzwaldbrücke – Karlsruhe]]></title>
         <id>faecherbagger:2026V7379:2026-12-06T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7379"/>
@@ -103,6 +139,42 @@ Zeitraum: 01.05.2027 – 30.09.2027
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7605:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7605"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 08.01.2027 – 09.01.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7606:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7606"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 05.03.2027 – 06.03.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7607:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7607"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 07.05.2027 – 08.05.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Haid-und-Neu-Straße Höhe Haltestelle Sinzheimer Straße – Karlsruhe]]></title>
@@ -139,6 +211,54 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Geänderte Verkehrsführung" term="traffic-reroute"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7908:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7908"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 09.07.2027 – 10.07.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7909:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7909"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 10.09.2027 – 11.09.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7910:2026-12-06T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7910"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 05.11.2027 – 06.11.2027
+Hinweis: vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Büchenauer Straße 7 – Bruchsal]]></title>
+        <id>faecherbagger:40260:2026-12-04T07:05:42Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40260"/>
+        <updated>2026-12-04T07:05:42.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
+Zeitraum: 08.12.2026 – 11.12.2026
+Hinweis: Parkplätze auf dem Seitenstreifen nicht nutzbar
+Verantwortlich: Privat
+Quelle: Stadt Bruchsal]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Aktuell: Ostmarkstraße, Leutschauer Straße, Zipser Straße, Im Säuterich, Kremnitzer Straße – Karlsruhe]]></title>
         <id>faecherbagger:2025V3257:2026-12-03T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V3257"/>
@@ -162,11 +282,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Eisenlohrstraße zw. Kriegsstraße und Gustav-Heller-Platz – Karlsruhe]]></title>
         <id>faecherbagger:2026V0049:2026-12-03T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0049"/>
         <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Fernwärme · Sperrung (1 Richtung)
+        <summary type="html"><![CDATA[Aktuell · Fernwärme · Sperrung (1 Richtung)
 Zeitraum: 08.12.2026 – 31.07.2027
 Hinweis: Abwicklung in mehreren Bauabschnitte
 Verantwortlich: Stadtwerke Karlsruhe
@@ -246,11 +366,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7859:2026-12-03T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7859"/>
         <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Fernwärme · Sperrung (1 Richtung)
+        <summary type="html"><![CDATA[Aktuell · Fernwärme · Sperrung (1 Richtung)
 Zeitraum: 08.12.2026 – 26.01.2027
 Hinweis: Wender Höhe Haus Nr 12/19
 Verantwortlich: Stadtwerke Karlsruhe
@@ -292,17 +412,6 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Arbeitsstelle im Geh-, und Radwe
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Radweg entlang der B36 – Rheinstetten]]></title>
-        <id>faecherbagger:40089:2026-12-03T16:36:47Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40089"/>
-        <updated>2026-12-03T16:36:47.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Straßenbau · Mit Behinderung
-Zeitraum: 30.11.2026 – 07.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Rheinstetten]]></summary>
-        <category label="Straßenbau" term="road-construction"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: 76297 Stutensee, Ringstraße 25 – Stutensee]]></title>
@@ -704,18 +813,6 @@ Hinweis: Richtung Hengsplatz frei
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Wielandtstr. 25 - 29 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7777:2026-11-30T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7777"/>
-        <updated>2026-11-30T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 07.12.2026 – 07.12.2026
-Hinweis: Elisabeth-Großwendt-Str. in Fahrtrichtung Süden gesperrt
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: 76437 Rastatt, Orchideenstraße – Rastatt]]></title>
@@ -1500,29 +1597,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Lissenstraße zw. Zufahrt Getränkemarkt u. Killisfeldstraße Anliegerfahrbahn – Karlsruhe]]></title>
-        <id>faecherbagger:2025V6973:2026-11-22T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V6973"/>
-        <updated>2026-11-22T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
-Zeitraum: 09.12.2026 – 18.04.2027
-Hinweis: Abwicklung in mehreren Bauabschnitten
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Ellmendinger Straße im Einmündungsbereich zur Lissenstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2025V7009:2026-11-22T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V7009"/>
-        <updated>2026-11-22T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Fernwärme · Vollsperrung
-Zeitraum: 31.08.2026 – 08.12.2026
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Fernwärme" term="district-heating"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Verbindung zw. Rußweg u.Mastweidenweg (Bahnübergänge) – Karlsruhe]]></title>
         <id>faecherbagger:2026V3933:2026-11-22T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3933"/>
@@ -1757,18 +1831,6 @@ Hinweis: 1-streifige Verkehrsführung mit Lichtsignal
 Verantwortlich: Gartenbauamt
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Kanalbau" term="sewer"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Kriegsstraße zw. Weinbrennerplatz u. Kühler Krug – Karlsruhe]]></title>
-        <id>faecherbagger:2026V6968:2026-11-18T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V6968"/>
-        <updated>2026-11-18T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
-Zeitraum: 02.08.2027 – 31.03.2028
-Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
-Verantwortlich: Verkehrsbetriebe Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gleisbau" term="rail"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
@@ -3361,11 +3423,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Südendstraße zw. Brauerstraße und Lorenzstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Südendstraße zw. Brauerstraße und Lorenzstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7029:2026-11-03T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7029"/>
         <updated>2026-11-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Kraneinsatz · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Kraneinsatz · Mit Behinderung
 Zeitraum: 08.12.2026 – 08.12.2026
 Hinweis: geänderte Verkehrsführung wegen Kraneinsatz, Geh-, und Radwegbereich beim Überschwenken zeitweise gesperrt
 Verantwortlich: Privat
@@ -4805,18 +4867,6 @@ Quelle: Stadt Stutensee]]></summary>
         <summary type="html"><![CDATA[Geplant · Gas/Wasser · Sperrung (1 Richtung)
 Zeitraum: 20.09.2027 – 31.12.2027
 Hinweis: Baufelder wechseln die Straßenseite, Einkaufsmarkt Zufahrt Ost gesperrt, Tankstellen Engstelle im Bereich der Zufahrt, Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Lissenstraße zw. Einmündung Killifeldstraße Anliegerfahrbahn u. Killifeldstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2025V6971:2026-08-30T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V6971"/>
-        <updated>2026-08-30T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
-Zeitraum: 25.01.2027 – 18.04.2027
-Hinweis: Lissenstraße von Ellmendinger Straße bis Baufeld frei
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
