@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:29:48.136Z",
+  "generatedAt": "2026-12-09T17:32:59.076Z",
   "events": [
     {
       "kind": "changed",
@@ -236,6 +236,33 @@
       "location": "Neue-Anlage-Straße zw. Litzenhardtstraße und Bannwaldallee",
       "previousClosure": "full",
       "previousStartDate": "2026-12-24"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V3654:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V3654",
+      "point": [
+        8.395979,
+        49.064597
+      ],
+      "extentPoints": [
+        [
+          8.39595,
+          49.06456
+        ],
+        [
+          8.39818,
+          49.06512
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-08-25",
+      "endDate": "2026-12-18",
+      "municipality": "Karlsruhe",
+      "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-08-25"
     },
     {
       "kind": "changed",
@@ -500,8 +527,8 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V7419:2026-12-02T23:00:00Z",
-      "announcedOn": "2026-12-03",
+      "signature": "changed:2026V7419:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
       "siteId": "2026V7419",
       "point": [
         8.348547,
@@ -509,11 +536,206 @@
       ],
       "closure": "obstruction",
       "startDate": "2026-12-03",
-      "endDate": "2026-12-09",
+      "endDate": "2026-12-12",
       "municipality": "Karlsruhe",
       "location": "Honsellstraße zw. B36/ Starckstraße und Kurzheckweg",
       "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-04"
+      "previousStartDate": "2026-12-03"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7606:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7606",
+      "point": [
+        8.388013,
+        48.990589
+      ],
+      "extentPoints": [
+        [
+          8.38398,
+          48.99192
+        ],
+        [
+          8.38584,
+          48.99109
+        ],
+        [
+          8.38773,
+          48.99043
+        ],
+        [
+          8.38991,
+          48.98975
+        ],
+        [
+          8.39208,
+          48.98931
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-12",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-03-05"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7607:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7607",
+      "point": [
+        8.388013,
+        48.990589
+      ],
+      "extentPoints": [
+        [
+          8.38398,
+          48.99192
+        ],
+        [
+          8.38584,
+          48.99109
+        ],
+        [
+          8.38773,
+          48.99043
+        ],
+        [
+          8.38991,
+          48.98975
+        ],
+        [
+          8.39208,
+          48.98931
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-21",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-05-07"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7908:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7908",
+      "point": [
+        8.388013,
+        48.990589
+      ],
+      "extentPoints": [
+        [
+          8.38398,
+          48.99192
+        ],
+        [
+          8.38584,
+          48.99109
+        ],
+        [
+          8.38773,
+          48.99043
+        ],
+        [
+          8.38991,
+          48.98975
+        ],
+        [
+          8.39208,
+          48.98931
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-07-16",
+      "endDate": "2027-07-16",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-07-09"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7909:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7909",
+      "point": [
+        8.388013,
+        48.990589
+      ],
+      "extentPoints": [
+        [
+          8.38398,
+          48.99192
+        ],
+        [
+          8.38584,
+          48.99109
+        ],
+        [
+          8.38773,
+          48.99043
+        ],
+        [
+          8.38991,
+          48.98975
+        ],
+        [
+          8.39208,
+          48.98931
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-09-17",
+      "endDate": "2027-09-17",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-09-10"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7910:2026-12-08T23:00:00Z",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7910",
+      "point": [
+        8.388013,
+        48.990589
+      ],
+      "extentPoints": [
+        [
+          8.38398,
+          48.99192
+        ],
+        [
+          8.38584,
+          48.99109
+        ],
+        [
+          8.38773,
+          48.99043
+        ],
+        [
+          8.38991,
+          48.98975
+        ],
+        [
+          8.39208,
+          48.98931
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-11-12",
+      "endDate": "2027-11-12",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-11-05"
     },
     {
       "kind": "changed",
@@ -531,6 +753,21 @@
       "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-10-26"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2020V5795",
+      "announcedOn": "2026-12-09",
+      "siteId": "2020V5795",
+      "point": [
+        8.394085,
+        48.987349
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-04-05",
+      "endDate": "2027-07-30",
+      "municipality": "Karlsruhe",
+      "location": "Neckarstraße zw. Neckarplatz und Dreisamstraße"
     },
     {
       "kind": "new",
@@ -814,6 +1051,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7029",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7029",
+      "point": [
+        8.384844,
+        48.998806
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "municipality": "Karlsruhe",
+      "location": "Südendstraße zw. Brauerstraße und Lorenzstraße"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V7350",
       "announcedOn": "2026-12-02",
       "siteId": "2026V7350",
@@ -826,6 +1078,282 @@
       "endDate": "2027-02-21",
       "municipality": "Karlsruhe",
       "location": "Hirschstraße zw. Vorholzstraße und Südendstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7369",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7369",
+      "point": [
+        8.389222,
+        48.990084
+      ],
+      "extentPoints": [
+        [
+          8.37711,
+          48.99272
+        ],
+        [
+          8.37885,
+          48.99199
+        ],
+        [
+          8.38068,
+          48.99133
+        ],
+        [
+          8.38325,
+          48.99159
+        ],
+        [
+          8.38139,
+          48.99338
+        ],
+        [
+          8.38533,
+          48.99126
+        ],
+        [
+          8.38727,
+          48.99059
+        ],
+        [
+          8.38934,
+          48.98992
+        ],
+        [
+          8.39154,
+          48.98942
+        ],
+        [
+          8.39691,
+          48.98919
+        ],
+        [
+          8.39921,
+          48.98924
+        ],
+        [
+          8.40124,
+          48.98948
+        ],
+        [
+          8.40359,
+          48.98993
+        ],
+        [
+          8.4034,
+          48.98854
+        ],
+        [
+          8.40502,
+          48.99108
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-05-31",
+      "endDate": "2027-07-24",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7483",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7483",
+      "point": [
+        8.404611,
+        49.009561
+      ],
+      "extentPoints": [
+        [
+          8.38546,
+          49.01048
+        ],
+        [
+          8.38847,
+          49.01034
+        ],
+        [
+          8.39185,
+          49.01016
+        ],
+        [
+          8.39484,
+          49.01
+        ],
+        [
+          8.39785,
+          49.00985
+        ],
+        [
+          8.40125,
+          49.00967
+        ],
+        [
+          8.40383,
+          49.00926
+        ],
+        [
+          8.4036,
+          49.00703
+        ],
+        [
+          8.40336,
+          49.00479
+        ],
+        [
+          8.40313,
+          49.00255
+        ],
+        [
+          8.40295,
+          49.00065
+        ],
+        [
+          8.40646,
+          49.00944
+        ],
+        [
+          8.40971,
+          49.00931
+        ],
+        [
+          8.41296,
+          49.00917
+        ],
+        [
+          8.4162,
+          49.00904
+        ],
+        [
+          8.41904,
+          49.00857
+        ],
+        [
+          8.42209,
+          49.008
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-07-01",
+      "endDate": "2027-08-31",
+      "municipality": "Karlsruhe",
+      "location": "U-Strab Tunnel Kaiserstraße/ Karl-Friedrich-Straße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7485",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7485",
+      "point": [
+        8.40422,
+        49.005484
+      ],
+      "extentPoints": [
+        [
+          8.39148,
+          49.00544
+        ],
+        [
+          8.39387,
+          49.0054
+        ],
+        [
+          8.39652,
+          49.00543
+        ],
+        [
+          8.39923,
+          49.00545
+        ],
+        [
+          8.40193,
+          49.00545
+        ],
+        [
+          8.40443,
+          49.00544
+        ],
+        [
+          8.40684,
+          49.00557
+        ],
+        [
+          8.40935,
+          49.00585
+        ],
+        [
+          8.41192,
+          49.00594
+        ],
+        [
+          8.41437,
+          49.00541
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-18",
+      "municipality": "Karlsruhe",
+      "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7486",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7486",
+      "point": [
+        8.403394,
+        49.005516
+      ],
+      "extentPoints": [
+        [
+          8.41503,
+          49.00541
+        ],
+        [
+          8.41287,
+          49.00588
+        ],
+        [
+          8.41076,
+          49.00613
+        ],
+        [
+          8.40824,
+          49.00587
+        ],
+        [
+          8.40571,
+          49.0056
+        ],
+        [
+          8.40302,
+          49.00559
+        ],
+        [
+          8.40039,
+          49.00559
+        ],
+        [
+          8.39793,
+          49.00559
+        ],
+        [
+          8.39548,
+          49.00559
+        ],
+        [
+          8.39277,
+          49.00558
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-10-04",
+      "endDate": "2027-10-07",
+      "municipality": "Karlsruhe",
+      "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)"
     },
     {
       "kind": "new",
@@ -874,117 +1402,6 @@
       "endDate": "2027-01-22",
       "municipality": "Karlsruhe",
       "location": "Raiherwiesenstraße zw. Schinnrainstraße und Bleichstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7605",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7605",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-08",
-      "endDate": "2027-01-09",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7606",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7606",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-03-05",
-      "endDate": "2027-03-06",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7607",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7607",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-05-07",
-      "endDate": "2027-05-08",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
     },
     {
       "kind": "new",
@@ -1254,117 +1671,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7908",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7908",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-07-09",
-      "endDate": "2027-07-10",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7909",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7909",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-09-10",
-      "endDate": "2027-09-11",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7910",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V7910",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-11-05",
-      "endDate": "2027-11-06",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V7925",
       "announcedOn": "2026-12-08",
       "siteId": "2026V7925",
@@ -1377,6 +1683,21 @@
       "endDate": "2027-05-31",
       "municipality": "Karlsruhe",
       "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7943",
+      "announcedOn": "2026-12-09",
+      "siteId": "2026V7943",
+      "point": [
+        8.395127,
+        49.063995
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-18",
+      "municipality": "Karlsruhe",
+      "location": "B36/ unterhalb Brücke L605"
     },
     {
       "kind": "new",
@@ -1452,6 +1773,21 @@
       "endDate": "2026-12-11",
       "municipality": "Stutensee",
       "location": "76297 Stutensee, Guntherstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:30236",
+      "announcedOn": "2026-12-09",
+      "siteId": "30236",
+      "point": [
+        8.237029,
+        48.765017
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-08-10",
+      "endDate": "2027-01-11",
+      "municipality": "Baden-Baden",
+      "location": "Hindenburgplatz"
     },
     {
       "kind": "new",

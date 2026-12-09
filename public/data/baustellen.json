@@ -20,6 +20,26 @@
     "lastModified": "2026-10-11T22:00:00Z"
   },
   {
+    "id": "2020V5795",
+    "phase": "upcoming",
+    "category": "stop-rebuild",
+    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Neckarstraße zw. Neckarplatz und Dreisamstraße",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-04-05",
+    "endDate": "2027-07-30",
+    "point": [
+      8.394085,
+      48.987349
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
     "id": "2021V4565",
     "phase": "active",
     "category": "special-use",
@@ -2056,12 +2076,12 @@
     ],
     "extentPoints": [
       [
-        8.39069,
-        49.01112
+        8.39423,
+        49.01172
       ],
       [
-        8.39294,
-        49.01157
+        8.39069,
+        49.01112
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -3806,8 +3826,12 @@
         49.02124
       ],
       [
-        8.35702,
-        49.02385
+        8.35665,
+        49.02297
+      ],
+      [
+        8.35597,
+        49.02432
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -4505,7 +4529,7 @@
     "notes": "1-streifige Verkehrsführung",
     "cause": "Land Baden - Württemberg",
     "startDate": "2026-08-25",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-18",
     "point": [
       8.395979,
       49.064597
@@ -4521,7 +4545,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-04T22:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V3655",
@@ -7120,6 +7144,26 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
+    "id": "2026V7029",
+    "phase": "upcoming",
+    "category": "crane",
+    "artRaw": "Kraneinsatz",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Südendstraße zw. Brauerstraße und Lorenzstraße",
+    "notes": "geänderte Verkehrsführung wegen Kraneinsatz, Geh-, und Radwegbereich beim Überschwenken zeitweise gesperrt",
+    "cause": "Privat",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-19",
+    "point": [
+      8.384844,
+      48.998806
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
     "id": "2026V7046",
     "phase": "active",
     "category": "gas-water",
@@ -7830,6 +7874,88 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
+    "id": "2026V7369",
+    "phase": "upcoming",
+    "category": "tunnel",
+    "artRaw": "Tunnelwartung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)",
+    "notes": "vs. 1 Woche, Nächtliche Arbeitsstellen zw. 22.00 und 5.00 Uhr",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-05-31",
+    "endDate": "2027-07-24",
+    "point": [
+      8.389222,
+      48.990084
+    ],
+    "extentPoints": [
+      [
+        8.37711,
+        48.99272
+      ],
+      [
+        8.37885,
+        48.99199
+      ],
+      [
+        8.38068,
+        48.99133
+      ],
+      [
+        8.38325,
+        48.99159
+      ],
+      [
+        8.38139,
+        48.99338
+      ],
+      [
+        8.38533,
+        48.99126
+      ],
+      [
+        8.38727,
+        48.99059
+      ],
+      [
+        8.38934,
+        48.98992
+      ],
+      [
+        8.39154,
+        48.98942
+      ],
+      [
+        8.39691,
+        48.98919
+      ],
+      [
+        8.39921,
+        48.98924
+      ],
+      [
+        8.40124,
+        48.98948
+      ],
+      [
+        8.40359,
+        48.98993
+      ],
+      [
+        8.4034,
+        48.98854
+      ],
+      [
+        8.40502,
+        48.99108
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-16T23:00:00Z"
+  },
+  {
     "id": "2026V7387",
     "phase": "upcoming",
     "category": "power-telecom",
@@ -7878,16 +8004,16 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Honsellstraße zw. B36/ Starckstraße und Kurzheckweg",
-    "notes": "vs 1 Woche, auf Höhe Abfahrt von der Südtangente in Richtung Rheinhafen, 1-streifige Verkehrsführung",
+    "notes": "auf Höhe Abfahrt von der Südtangente in Richtung Rheinhafen, 1-streifige Verkehrsführung",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-12-03",
-    "endDate": "2026-12-09",
+    "endDate": "2026-12-12",
     "point": [
       8.348547,
       49.014985
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7422",
@@ -8027,6 +8153,220 @@
     "point": [
       8.393371,
       48.99376
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-18T23:00:00Z"
+  },
+  {
+    "id": "2026V7483",
+    "phase": "upcoming",
+    "category": "tunnel",
+    "artRaw": "Tunnelwartung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "U-Strab Tunnel Kaiserstraße/ Karl-Friedrich-Straße",
+    "notes": null,
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2027-07-01",
+    "endDate": "2027-08-31",
+    "point": [
+      8.404611,
+      49.009561
+    ],
+    "extentPoints": [
+      [
+        8.38546,
+        49.01048
+      ],
+      [
+        8.38847,
+        49.01034
+      ],
+      [
+        8.39185,
+        49.01016
+      ],
+      [
+        8.39484,
+        49.01
+      ],
+      [
+        8.39785,
+        49.00985
+      ],
+      [
+        8.40125,
+        49.00967
+      ],
+      [
+        8.40383,
+        49.00926
+      ],
+      [
+        8.4036,
+        49.00703
+      ],
+      [
+        8.40336,
+        49.00479
+      ],
+      [
+        8.40313,
+        49.00255
+      ],
+      [
+        8.40295,
+        49.00065
+      ],
+      [
+        8.40646,
+        49.00944
+      ],
+      [
+        8.40971,
+        49.00931
+      ],
+      [
+        8.41296,
+        49.00917
+      ],
+      [
+        8.4162,
+        49.00904
+      ],
+      [
+        8.41904,
+        49.00857
+      ],
+      [
+        8.42209,
+        49.008
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-18T23:00:00Z"
+  },
+  {
+    "id": "2026V7485",
+    "phase": "upcoming",
+    "category": "tunnel",
+    "artRaw": "Tunnelwartung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße",
+    "notes": "Sperrungen täglich ab 9:00 Uhr - 18:00 Uhr",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-03-15",
+    "endDate": "2027-03-18",
+    "point": [
+      8.40422,
+      49.005484
+    ],
+    "extentPoints": [
+      [
+        8.39148,
+        49.00544
+      ],
+      [
+        8.39387,
+        49.0054
+      ],
+      [
+        8.39652,
+        49.00543
+      ],
+      [
+        8.39923,
+        49.00545
+      ],
+      [
+        8.40193,
+        49.00545
+      ],
+      [
+        8.40443,
+        49.00544
+      ],
+      [
+        8.40684,
+        49.00557
+      ],
+      [
+        8.40935,
+        49.00585
+      ],
+      [
+        8.41192,
+        49.00594
+      ],
+      [
+        8.41437,
+        49.00541
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-11-18T23:00:00Z"
+  },
+  {
+    "id": "2026V7486",
+    "phase": "upcoming",
+    "category": "tunnel",
+    "artRaw": "Tunnelwartung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)",
+    "notes": "Sperrungen täglich 9:00 bis 18:00 Uhr",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-10-04",
+    "endDate": "2027-10-07",
+    "point": [
+      8.403394,
+      49.005516
+    ],
+    "extentPoints": [
+      [
+        8.41503,
+        49.00541
+      ],
+      [
+        8.41287,
+        49.00588
+      ],
+      [
+        8.41076,
+        49.00613
+      ],
+      [
+        8.40824,
+        49.00587
+      ],
+      [
+        8.40571,
+        49.0056
+      ],
+      [
+        8.40302,
+        49.00559
+      ],
+      [
+        8.40039,
+        49.00559
+      ],
+      [
+        8.39793,
+        49.00559
+      ],
+      [
+        8.39548,
+        49.00559
+      ],
+      [
+        8.39277,
+        49.00558
+      ]
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-18T23:00:00Z"
@@ -8478,48 +8818,6 @@
     "lastModified": "2026-12-03T23:00:00Z"
   },
   {
-    "id": "2026V7605",
-    "phase": "upcoming",
-    "category": "road-maintenance",
-    "artRaw": "Straßenunterhaltung",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Karlsruhe",
-    "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
-    "cause": "Tiefbauamt",
-    "startDate": "2027-01-08",
-    "endDate": "2027-01-09",
-    "point": [
-      8.388013,
-      48.990589
-    ],
-    "extentPoints": [
-      [
-        8.38398,
-        48.99192
-      ],
-      [
-        8.38584,
-        48.99109
-      ],
-      [
-        8.38773,
-        48.99043
-      ],
-      [
-        8.38991,
-        48.98975
-      ],
-      [
-        8.39208,
-        48.98931
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
-  },
-  {
     "id": "2026V7606",
     "phase": "upcoming",
     "category": "road-maintenance",
@@ -8528,10 +8826,10 @@
     "siteType": "mobile",
     "municipality": "Karlsruhe",
     "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
     "cause": "Tiefbauamt",
-    "startDate": "2027-03-05",
-    "endDate": "2027-03-06",
+    "startDate": "2027-03-12",
+    "endDate": "2027-03-12",
     "point": [
       8.388013,
       48.990589
@@ -8559,7 +8857,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7607",
@@ -8570,10 +8868,10 @@
     "siteType": "mobile",
     "municipality": "Karlsruhe",
     "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
     "cause": "Tiefbauamt",
-    "startDate": "2027-05-07",
-    "endDate": "2027-05-08",
+    "startDate": "2027-05-21",
+    "endDate": "2027-05-21",
     "point": [
       8.388013,
       48.990589
@@ -8601,7 +8899,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7641",
@@ -9096,10 +9394,10 @@
     "siteType": "mobile",
     "municipality": "Karlsruhe",
     "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
     "cause": "Tiefbauamt",
-    "startDate": "2027-07-09",
-    "endDate": "2027-07-10",
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-16",
     "point": [
       8.388013,
       48.990589
@@ -9127,7 +9425,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7909",
@@ -9138,10 +9436,10 @@
     "siteType": "mobile",
     "municipality": "Karlsruhe",
     "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
     "cause": "Tiefbauamt",
-    "startDate": "2027-09-10",
-    "endDate": "2027-09-11",
+    "startDate": "2027-09-17",
+    "endDate": "2027-09-17",
     "point": [
       8.388013,
       48.990589
@@ -9169,7 +9467,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7910",
@@ -9180,10 +9478,10 @@
     "siteType": "mobile",
     "municipality": "Karlsruhe",
     "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-    "notes": "vs. 22:00 Uhr - 4:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
     "cause": "Tiefbauamt",
-    "startDate": "2027-11-05",
-    "endDate": "2027-11-06",
+    "startDate": "2027-11-12",
+    "endDate": "2027-11-12",
     "point": [
       8.388013,
       48.990589
@@ -9211,7 +9509,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "2026V7925",
@@ -9232,6 +9530,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-07T23:00:00Z"
+  },
+  {
+    "id": "2026V7943",
+    "phase": "upcoming",
+    "category": "bridge",
+    "artRaw": "Brückenbau",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Karlsruhe",
+    "location": "B36/ unterhalb Brücke L605",
+    "notes": "vs. 8:00 Uhr - 17:00 Uhr, 1-streifige Verkehrsführung, beide Fahrtrichtungen wechselseitig betroffen",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-18",
+    "point": [
+      8.395127,
+      49.063995
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-08T23:00:00Z"
   },
   {
     "id": "30013",
@@ -9942,6 +10260,14 @@
     ],
     "extentPoints": [
       [
+        8.29556,
+        48.96173
+      ],
+      [
+        8.2935,
+        48.96083
+      ],
+      [
         8.28471,
         48.95808
       ],
@@ -9984,14 +10310,6 @@
       [
         8.29342,
         48.95602
-      ],
-      [
-        8.29556,
-        48.96173
-      ],
-      [
-        8.2935,
-        48.96083
       ],
       [
         8.29569,
@@ -10350,6 +10668,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-10-01T10:00:00Z"
+  },
+  {
+    "id": "30236",
+    "phase": "active",
+    "category": "bridge",
+    "artRaw": "Brückenbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Baden-Baden",
+    "location": "Hindenburgplatz",
+    "notes": "Ausgewiesene Umleitungen beachten!\n\nSperrung Durchfahrt von Lange Straße in Luisenstraße/Kaiserallee.\n\nZufahrt Richtung Kurhaus über Albrecht-Dürer-Straße, Ausfahrt über den Leopoldsplatz in die Sophienstraße oder über die Werderstraße",
+    "cause": "Tiefbau",
+    "startDate": "2026-08-10",
+    "endDate": "2027-01-11",
+    "point": [
+      8.237029,
+      48.765017
+    ],
+    "source": "Stadt Baden-Baden",
+    "lastModified": "2026-07-31T13:20:13Z"
   },
   {
     "id": "30249",
