@@ -1,41 +1,12 @@
 {
-  "since": "2026-12-08T04:41:20.834Z",
+  "since": "2026-12-08T15:05:17.997Z",
   "added": [
-    "2025V3508",
-    "2026V3580",
-    "2026V3581",
-    "2026V3582",
-    "2026V7925"
+    "40345"
   ],
-  "modified": [
-    "2026V5368",
-    "2026V5495"
-  ],
+  "modified": [],
   "removed": [
-    "2026V0049",
-    "2026V0053",
-    "2026V2438",
-    "2026V3911",
-    "2026V7379"
+    "2026V7029",
+    "30291"
   ],
-  "relevantModifications": [
-    {
-      "id": "2026V5368",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-09-22",
-      "previousEndDate": "2026-12-11"
-    },
-    {
-      "id": "2026V5495",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-01",
-      "previousEndDate": "2026-12-14"
-    }
-  ]
+  "relevantModifications": []
 }

@@ -443,7 +443,7 @@
   },
   {
     "id": "2024V4257",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "none",
@@ -7120,26 +7120,6 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
-    "id": "2026V7029",
-    "phase": "active",
-    "category": "crane",
-    "artRaw": "Kraneinsatz",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Südendstraße zw. Brauerstraße und Lorenzstraße",
-    "notes": "geänderte Verkehrsführung wegen Kraneinsatz, Geh-, und Radwegbereich beim Überschwenken zeitweise gesperrt",
-    "cause": "Privat",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-08",
-    "point": [
-      8.384844,
-      48.998806
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-03T23:00:00Z"
-  },
-  {
     "id": "2026V7046",
     "phase": "active",
     "category": "gas-water",
@@ -10542,26 +10522,6 @@
     "lastModified": "2026-11-27T07:14:18Z"
   },
   {
-    "id": "30291",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Durlacher Straße 30",
-    "notes": "Gehweg verengt.",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-27",
-    "endDate": "2026-12-08",
-    "point": [
-      8.597229,
-      49.122043
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-11-27T11:16:44Z"
-  },
-  {
     "id": "30292",
     "phase": "active",
     "category": "gas-water",
@@ -12344,6 +12304,26 @@
     ],
     "source": "Stadt Rastatt",
     "lastModified": "2026-11-30T09:56:49Z"
+  },
+  {
+    "id": "40345",
+    "phase": "active",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Rastatt",
+    "location": "76437 Rastatt, Franz-Philipp-Straße",
+    "notes": "Einmündungsbereich Silcherstraße",
+    "cause": "star.EW",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-17",
+    "point": [
+      8.212098,
+      48.868589
+    ],
+    "source": "Stadt Rastatt",
+    "lastModified": "2026-12-07T06:24:54Z"
   },
   {
     "id": "40447",

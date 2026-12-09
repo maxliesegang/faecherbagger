@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-08T15:05:17.997Z</updated>
+    <updated>2026-12-09T01:29:48.136Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -93,6 +93,18 @@ Hinweis: Wender Höhe Haus Nr 16/23
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: 76437 Rastatt, Franz-Philipp-Straße – Rastatt]]></title>
+        <id>faecherbagger:40345:2026-12-07T06:24:54Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40345"/>
+        <updated>2026-12-07T06:24:54.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Vollsperrung
+Zeitraum: 09.12.2026 – 17.12.2026
+Hinweis: Einmündungsbereich Silcherstraße
+Verantwortlich: star.EW
+Quelle: Stadt Rastatt]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Tiefentalstraße zw. Rehbuckel u. Neuer Weg, Neuer Weg/Rehbuckel zw. Tiefentalstraße u. Hasensprung – Karlsruhe]]></title>
@@ -1016,18 +1028,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Grünpflege" term="green-maintenance"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Durlacher Straße 30 – Bruchsal]]></title>
-        <id>faecherbagger:30291:2026-11-27T11:16:44Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30291"/>
-        <updated>2026-11-27T11:16:44.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 27.11.2026 – 08.12.2026
-Hinweis: Gehweg verengt.
-Verantwortlich: Telekommunikation
-Quelle: Stadt Bruchsal]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Auweg 7, 11, 13, 24 – Bruchsal]]></title>
         <id>faecherbagger:30289:2026-11-27T07:14:18Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30289"/>
@@ -1040,11 +1040,11 @@ Quelle: Stadt Bruchsal]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Ostmarkstraße, Grazer Straße, Tiroler Straße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Ostmarkstraße, Grazer Straße, Tiroler Straße – Karlsruhe]]></title>
         <id>faecherbagger:2024V4257:2026-11-26T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2024V4257"/>
         <updated>2026-11-26T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Keine Behinderung
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Keine Behinderung
 Zeitraum: 09.12.2026 – 31.01.2027
 Verantwortlich: Telekommunikation
 Quelle: Stadt Karlsruhe]]></summary>
@@ -3435,18 +3435,6 @@ Zeitraum: 23.11.2026 – 09.12.2026
 Verantwortlich: Privat
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Südendstraße zw. Brauerstraße und Lorenzstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7029:2026-11-03T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7029"/>
-        <updated>2026-11-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Kraneinsatz · Mit Behinderung
-Zeitraum: 08.12.2026 – 08.12.2026
-Hinweis: geänderte Verkehrsführung wegen Kraneinsatz, Geh-, und Radwegbereich beim Überschwenken zeitweise gesperrt
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Kraneinsatz" term="crane"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Blankenlocher Straße – Stutensee]]></title>
