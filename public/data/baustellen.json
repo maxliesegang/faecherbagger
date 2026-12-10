@@ -2076,12 +2076,12 @@
     ],
     "extentPoints": [
       [
-        8.39423,
-        49.01172
-      ],
-      [
         8.39069,
         49.01112
+      ],
+      [
+        8.39294,
+        49.01157
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -4606,12 +4606,12 @@
     ],
     "extentPoints": [
       [
-        8.39741,
-        49.02341
-      ],
-      [
         8.3959,
         49.02738
+      ],
+      [
+        8.39741,
+        49.02341
       ],
       [
         8.39768,
@@ -5864,26 +5864,6 @@
     "lastModified": "2026-10-28T23:00:00Z"
   },
   {
-    "id": "2026V5368",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Hardtstraße zw. Lameystraße und Am Entenfang",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Notgehweg auf der Fahrbahn",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-09-22",
-    "endDate": "2026-12-09",
-    "point": [
-      8.355927,
-      49.010959
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-07T23:00:00Z"
-  },
-  {
     "id": "2026V5400",
     "phase": "upcoming",
     "category": "district-heating",
@@ -6652,28 +6632,8 @@
     "lastModified": "2026-11-17T23:00:00Z"
   },
   {
-    "id": "2026V6639",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Turmbergstraße zw. Am Burgweg und Kastellstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-20",
-    "endDate": "2026-12-09",
-    "point": [
-      8.481471,
-      48.998584
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-19T22:00:00Z"
-  },
-  {
     "id": "2026V6640",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
     "closure": "obstruction",
@@ -7104,26 +7064,6 @@
     "lastModified": "2026-11-02T23:00:00Z"
   },
   {
-    "id": "2026V6993",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Herrenstraße zw. Zirkel und Kaiserstraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-09",
-    "point": [
-      8.400274,
-      49.01056
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-03T23:00:00Z"
-  },
-  {
     "id": "2026V7017",
     "phase": "active",
     "category": "special-use",
@@ -7344,28 +7284,8 @@
     "lastModified": "2026-11-17T23:00:00Z"
   },
   {
-    "id": "2026V7114",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Fasanenstraße zw. Kaiserstraße und Fasanenplatz",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-11-26",
-    "endDate": "2026-12-09",
-    "point": [
-      8.413098,
-      49.008605
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-23T23:00:00Z"
-  },
-  {
     "id": "2026V7144",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
@@ -8635,7 +8555,7 @@
   },
   {
     "id": "2026V7544",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -8997,7 +8917,7 @@
   },
   {
     "id": "2026V7734",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "obstruction",
@@ -9898,7 +9818,7 @@
     "phase": "active",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
+    "closure": "full",
     "siteType": "mobile",
     "municipality": "Rheinstetten",
     "location": "Diverse Straßen",
@@ -10500,6 +10420,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2025-03-18T13:27:33Z"
+  },
+  {
+    "id": "30129",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Dammfeld 9",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-18",
+    "point": [
+      8.303759,
+      48.976153
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-08T09:41:11Z"
   },
   {
     "id": "30151",
@@ -11162,22 +11102,32 @@
   {
     "id": "40076",
     "phase": "active",
-    "category": "retaining-wall",
-    "artRaw": "Stützwand",
-    "closure": "full",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
     "siteType": "stationary",
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
-    "notes": "Vollsperrung",
+    "municipality": "Rheinstetten",
+    "location": "Karlsruher Straße 76, P+R-Parkplatz",
+    "notes": null,
     "cause": "Stadtwerke Karlsruhe (Rheinstetten)",
-    "startDate": "2026-05-25",
-    "endDate": "2027-04-02",
+    "startDate": "2026-10-26",
+    "endDate": "2027-03-12",
     "point": [
-      8.476303,
-      49.069405
+      8.397378,
+      49.024262
     ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-05-20T05:32:48Z"
+    "extentPoints": [
+      [
+        8.31846,
+        48.97909
+      ],
+      [
+        8.47682,
+        49.07055
+      ]
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-10-08T15:00:41Z"
   },
   {
     "id": "40077",
@@ -11994,6 +11944,26 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2026-11-16T07:04:36Z"
+  },
+  {
+    "id": "40198",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Ringstraße 25",
+    "notes": "Vollsperrung",
+    "cause": "Privat",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "point": [
+      8.465578,
+      49.059145
+    ],
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-12-03T10:02:11Z"
   },
   {
     "id": "40198",

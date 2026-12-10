@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:32:59.076Z",
+  "generatedAt": "2026-12-10T05:59:23.309Z",
   "events": [
     {
       "kind": "changed",
@@ -76,57 +76,6 @@
       "location": "Ostmarkstraße, Leutschauer Straße, Zipser Straße, Im Säuterich, Kremnitzer Straße",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-12-01"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2025V6085:2026-11-29T23:00:00Z",
-      "announcedOn": "2026-12-01",
-      "siteId": "2025V6085",
-      "point": [
-        8.374461,
-        49.008479
-      ],
-      "closure": "full",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-31",
-      "municipality": "Karlsruhe",
-      "location": "Uhlandstraße Kreuzungsbereich Sophienstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-30"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2025V6086:2026-11-29T23:00:00Z",
-      "announcedOn": "2026-12-01",
-      "siteId": "2025V6086",
-      "point": [
-        8.374436,
-        49.008377
-      ],
-      "closure": "full",
-      "startDate": "2027-02-01",
-      "endDate": "2027-02-28",
-      "municipality": "Karlsruhe",
-      "location": "Sophienstraße Wender Höhe Uhlandstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-30"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2025V6088:2026-11-29T23:00:00Z",
-      "announcedOn": "2026-12-01",
-      "siteId": "2025V6088",
-      "point": [
-        8.374023,
-        49.008367
-      ],
-      "closure": "one-direction",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-23",
-      "municipality": "Karlsruhe",
-      "location": "Sophienstraße zw. Yorckstraße und Uhlandstraße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2026-11-30"
     },
     {
       "kind": "changed",
@@ -377,23 +326,6 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V5368:2026-12-07T23:00:00Z",
-      "announcedOn": "2026-12-08",
-      "siteId": "2026V5368",
-      "point": [
-        8.355927,
-        49.010959
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-09-22",
-      "endDate": "2026-12-09",
-      "municipality": "Karlsruhe",
-      "location": "Hardtstraße zw. Lameystraße und Am Entenfang",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-09-22"
-    },
-    {
-      "kind": "changed",
       "signature": "changed:2026V5495:2026-12-07T23:00:00Z",
       "announcedOn": "2026-12-08",
       "siteId": "2026V5495",
@@ -473,23 +405,6 @@
       "location": "Scherrstraße Kreuzungsbereich Gerviniusstraße",
       "previousClosure": "full",
       "previousStartDate": "2027-04-01"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V7046:2026-11-30T23:00:00Z",
-      "announcedOn": "2026-12-01",
-      "siteId": "2026V7046",
-      "point": [
-        8.475842,
-        48.99922
-      ],
-      "closure": "one-direction",
-      "startDate": "2026-11-23",
-      "endDate": "2026-12-18",
-      "municipality": "Karlsruhe",
-      "location": "Badener Straße zw. Pfinztalstraße und Karl-Weyser-Straße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2026-11-23"
     },
     {
       "kind": "changed",
@@ -739,20 +654,30 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:40076:2026-05-20T05:32:48Z",
-      "announcedOn": "2026-12-01",
+      "signature": "changed:40076:2026-10-08T15:00:41Z",
+      "announcedOn": "2026-12-10",
       "siteId": "40076",
       "point": [
-        8.476303,
-        49.069405
+        8.397378,
+        49.024262
       ],
-      "closure": "full",
-      "startDate": "2026-05-25",
-      "endDate": "2027-04-02",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-26"
+      "extentPoints": [
+        [
+          8.31846,
+          48.97909
+        ],
+        [
+          8.47682,
+          49.07055
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-10-26",
+      "endDate": "2027-03-12",
+      "municipality": "Rheinstetten",
+      "location": "Karlsruher Straße 76, P+R-Parkplatz",
+      "previousClosure": "full",
+      "previousStartDate": "2026-05-25"
     },
     {
       "kind": "new",
@@ -797,21 +722,6 @@
       "endDate": "2027-02-28",
       "municipality": "Karlsruhe",
       "location": "Essenweinstraße, Sternbergstraße,  Gerwigstraße, Veilchenstraße, Haizingerstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2024V6922",
-      "announcedOn": "2026-12-01",
-      "siteId": "2024V6922",
-      "point": [
-        8.38726,
-        49.000745
-      ],
-      "closure": "full",
-      "startDate": "2027-12-01",
-      "endDate": "2028-12-31",
-      "municipality": "Karlsruhe",
-      "location": "Nokkstr. zwischen Roonstr. und Vorholzstr."
     },
     {
       "kind": "new",
@@ -1746,21 +1656,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:30116",
-      "announcedOn": "2026-12-01",
-      "siteId": "30116",
-      "point": [
-        8.304199,
-        48.965326
-      ],
-      "closure": "full",
-      "startDate": "2026-11-02",
-      "endDate": "2026-12-11",
-      "municipality": "Rheinstetten",
-      "location": "Begonienstraße 1"
-    },
-    {
-      "kind": "new",
       "signature": "new:30118",
       "announcedOn": "2026-12-02",
       "siteId": "30118",
@@ -1773,6 +1668,21 @@
       "endDate": "2026-12-11",
       "municipality": "Stutensee",
       "location": "76297 Stutensee, Guntherstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:30129",
+      "announcedOn": "2026-12-10",
+      "siteId": "30129",
+      "point": [
+        8.303759,
+        48.976153
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-18",
+      "municipality": "Rheinstetten",
+      "location": "Dammfeld 9"
     },
     {
       "kind": "new",
@@ -1851,21 +1761,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:40087",
-      "announcedOn": "2026-12-01",
-      "siteId": "40087",
-      "point": [
-        8.302956,
-        48.958588
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-01",
-      "endDate": "2027-05-31",
-      "municipality": "Rheinstetten",
-      "location": "Pfeiferäcker 10"
-    },
-    {
-      "kind": "new",
       "signature": "new:40088",
       "announcedOn": "2026-12-07",
       "siteId": "40088",
@@ -1878,21 +1773,6 @@
       "endDate": "2026-12-22",
       "municipality": "Rheinstetten",
       "location": "Fliederstraße 1"
-    },
-    {
-      "kind": "new",
-      "signature": "new:40164",
-      "announcedOn": "2026-12-01",
-      "siteId": "40164",
-      "point": [
-        8.512578,
-        49.111535
-      ],
-      "closure": "none",
-      "startDate": "2026-10-05",
-      "endDate": "2026-12-30",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Kronenstraße 2"
     },
     {
       "kind": "new",
@@ -2085,6 +1965,22 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V4683:2026-12-11:1",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V4683",
+      "point": [
+        8.366439,
+        49.016974
+      ],
+      "closure": "full",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-12",
+      "municipality": "Karlsruhe",
+      "location": "Isoldestraße zw. Stösserstraße und Niebelungenstraße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V5717:2026-12-07:1",
       "announcedOn": "2026-12-06",
       "siteId": "2026V5717",
@@ -2233,6 +2129,22 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V7506:2026-12-24:14",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7506",
+      "point": [
+        8.392281,
+        48.992694
+      ],
+      "closure": "none",
+      "startDate": "2026-12-24",
+      "endDate": "2027-01-10",
+      "municipality": "Karlsruhe",
+      "location": "Marie-Alexandra-Straße zw. Karlstraße und Karolinenstraße",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V7537:2026-12-07:1",
       "announcedOn": "2026-12-06",
       "siteId": "2026V7537",
@@ -2313,22 +2225,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V7735:2026-12-15:14",
-      "announcedOn": "2026-12-01",
-      "siteId": "2026V7735",
-      "point": [
-        8.444611,
-        49.005527
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "municipality": "Karlsruhe",
-      "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2026V7740:2026-12-07:1",
       "announcedOn": "2026-12-06",
       "siteId": "2026V7740",
@@ -2387,6 +2283,22 @@
       "endDate": "2027-01-26",
       "municipality": "Karlsruhe",
       "location": "Eisenlohrstraße zw. Kriegsstraße und Bunsenstraße",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7907:2026-12-11:1",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7907",
+      "point": [
+        8.396955,
+        48.989821
+      ],
+      "closure": "full",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-21",
+      "municipality": "Karlsruhe",
+      "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
       "reminderLeadDays": 1
     },
     {

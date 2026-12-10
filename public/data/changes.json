@@ -1,90 +1,27 @@
 {
-  "since": "2026-12-09T01:29:48.136Z",
+  "since": "2026-12-09T17:32:59.076Z",
   "added": [
-    "2020V5795",
-    "2026V7029",
-    "2026V7369",
-    "2026V7483",
-    "2026V7485",
-    "2026V7486",
-    "2026V7943",
-    "30236"
+    "30129"
   ],
   "modified": [
-    "2026V3654",
-    "2026V7419",
-    "2026V7606",
-    "2026V7607",
-    "2026V7908",
-    "2026V7909",
-    "2026V7910"
+    "40076"
   ],
   "removed": [
-    "2026V7605"
+    "2026V5368",
+    "2026V6639",
+    "2026V6993",
+    "2026V7114"
   ],
   "relevantModifications": [
     {
-      "id": "2026V3654",
+      "id": "40076",
       "changedFields": [
-        "period"
+        "period",
+        "closure"
       ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-08-25",
-      "previousEndDate": "2026-12-15"
-    },
-    {
-      "id": "2026V7419",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-03",
-      "previousEndDate": "2026-12-09"
-    },
-    {
-      "id": "2026V7606",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-03-05",
-      "previousEndDate": "2027-03-06"
-    },
-    {
-      "id": "2026V7607",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-05-07",
-      "previousEndDate": "2027-05-08"
-    },
-    {
-      "id": "2026V7908",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-07-09",
-      "previousEndDate": "2027-07-10"
-    },
-    {
-      "id": "2026V7909",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-09-10",
-      "previousEndDate": "2027-09-11"
-    },
-    {
-      "id": "2026V7910",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-11-05",
-      "previousEndDate": "2027-11-06"
+      "previousClosure": "full",
+      "previousStartDate": "2026-05-25",
+      "previousEndDate": "2027-04-02"
     }
   ]
 }

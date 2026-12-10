@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-09T17:32:59.076Z</updated>
+    <updated>2026-12-10T05:59:23.309Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -132,6 +132,17 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Brückenbau" term="bridge"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Aktuell: Dammfeld 9 – Rheinstetten]]></title>
+        <id>faecherbagger:30129:2026-12-08T09:41:11Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30129"/>
+        <updated>2026-12-08T09:41:11.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 10.12.2026 – 18.12.2026
+Verantwortlich: Telekommunikation
+Quelle: Stadt Rheinstetten]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Aktuell: Zähringerstraße 78 – Karlsruhe]]></title>
         <id>faecherbagger:2025V3508:2026-12-07T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V3508"/>
@@ -177,18 +188,6 @@ Hinweis: Kriegsstraße Zu- und Ausfahrt bis Haus 8 bis 4 und 13- 1A möglich/ Fa
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Hardtstraße zw. Lameystraße und Am Entenfang – Karlsruhe]]></title>
-        <id>faecherbagger:2026V5368:2026-12-07T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V5368"/>
-        <updated>2026-12-07T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 22.09.2026 – 09.12.2026
-Hinweis: Abwicklung in mehreren Bauabschnitten, Notgehweg auf der Fahrbahn
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Albert-Schweitzer-Straße zw. Gustav-Heinemann-Allee und Bertha-von-Stuttner-Straße – Karlsruhe]]></title>
@@ -510,6 +509,18 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Arbeitsstelle im Geh-, und Radwe
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Ringstraße 25 – Stutensee]]></title>
+        <id>faecherbagger:40198:2026-12-03T10:02:11Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40198"/>
+        <updated>2026-12-03T10:02:11.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
+Zeitraum: 10.12.2026 – 10.12.2026
+Hinweis: Vollsperrung
+Verantwortlich: Privat
+Quelle: Stadt Stutensee]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: 76297 Stutensee, Ringstraße 25 – Stutensee]]></title>
@@ -1028,11 +1039,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz – Karlsruhe]]></title>
         <id>faecherbagger:2026V7734:2026-11-29T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7734"/>
         <updated>2026-11-29T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Bauliche Sondernutzung · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
 Zeitraum: 10.12.2026 – 10.12.2026
 Hinweis: 1-streifige Verkehrsführung
 Verantwortlich: Privat
@@ -1485,17 +1496,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Fasanenstraße zw. Kaiserstraße und Fasanenplatz – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7114:2026-11-23T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7114"/>
-        <updated>2026-11-23T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Kanalbau · Vollsperrung
-Zeitraum: 26.11.2026 – 09.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Kanalbau" term="sewer"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Schlesierstraße zw. Westmarkstraße u. Memeler Straße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7275:2026-11-23T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7275"/>
@@ -1683,11 +1683,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Wörthsraße zw. Bismarckstraße und Moltkestraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Wörthsraße zw. Bismarckstraße und Moltkestraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7544:2026-11-22T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7544"/>
         <updated>2026-11-22T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
 Zeitraum: 10.12.2026 – 19.12.2026
 Hinweis: Straßenquerung in 2 Abschnitten
 Verantwortlich: Telekommunikation
@@ -2518,11 +2518,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Brückenbau" term="bridge"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Gustav-Hofmann-Str. 19b-23 – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Gustav-Hofmann-Str. 19b-23 – Karlsruhe]]></title>
         <id>faecherbagger:2026V7144:2026-11-12T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7144"/>
         <updated>2026-11-12T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Bauliche Sondernutzung · Vollsperrung
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
 Zeitraum: 10.12.2026 – 10.12.2026
 Verantwortlich: Privat
 Quelle: Stadt Karlsruhe]]></summary>
@@ -3509,17 +3509,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Herrenstraße zw. Zirkel und Kaiserstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V6993:2026-11-03T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V6993"/>
-        <updated>2026-11-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
-Zeitraum: 23.11.2026 – 09.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Blankenlocher Straße – Stutensee]]></title>
         <id>faecherbagger:40183:2026-11-03T06:25:07Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40183"/>
@@ -3943,22 +3932,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Turmbergstraße zw. Am Burgweg und Kastellstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V6639:2026-10-19T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V6639"/>
-        <updated>2026-10-19T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Mit Behinderung
-Zeitraum: 20.11.2026 – 09.12.2026
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Bergbahnstraße zw. Turmbergstraße und Kastellstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Bergbahnstraße zw. Turmbergstraße und Kastellstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V6640:2026-10-19T22:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V6640"/>
         <updated>2026-10-19T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Mit Behinderung
 Zeitraum: 10.12.2026 – 24.12.2026
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
@@ -4222,6 +4200,17 @@ Hinweis: Für einen Tag - Gehweg voll gesperrt, 2 Parkplatzstellflächen
 Verantwortlich: Privat
 Quelle: Stadt Bruchsal]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Karlsruher Straße 76, P+R-Parkplatz – Rheinstetten]]></title>
+        <id>faecherbagger:40076:2026-10-08T15:00:41Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40076"/>
+        <updated>2026-10-08T15:00:41.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 26.10.2026 – 12.03.2027
+Verantwortlich: Stadtwerke Karlsruhe (Rheinstetten)
+Quelle: Stadt Rheinstetten]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Diverse Straßen – Rheinstetten]]></title>
@@ -5511,7 +5500,7 @@ Quelle: Stadt Karlsruhe]]></summary>
         <id>faecherbagger:30058:2026-05-27T07:53:23Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30058"/>
         <updated>2026-05-27T07:53:23.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Vollsperrung
 Zeitraum: 01.07.2026 – 20.12.2026
 Verantwortlich: Telekommunikation
 Quelle: Stadt Rheinstetten]]></summary>
@@ -5551,18 +5540,6 @@ Hinweis: Sperrung Parkflächen
 Verantwortlich: Privat
 Quelle: Stadt Stutensee]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Wirtschaftsweg entlang L559 – Stutensee]]></title>
-        <id>faecherbagger:40076:2026-05-20T05:32:48Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40076"/>
-        <updated>2026-05-20T05:32:48.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Stützwand · Vollsperrung
-Zeitraum: 25.05.2026 – 02.04.2027
-Hinweis: Vollsperrung
-Verantwortlich: Stadtwerke Karlsruhe (Rheinstetten)
-Quelle: Stadt Stutensee]]></summary>
-        <category label="Stützwand" term="retaining-wall"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Hirschstraße zw. Hirschbrücke u. Mathystraße – Karlsruhe]]></title>
