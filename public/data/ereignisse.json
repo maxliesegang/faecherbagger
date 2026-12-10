@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:59:23.309Z",
+  "generatedAt": "2026-12-10T19:06:29.297Z",
   "events": [
     {
       "kind": "changed",
@@ -459,6 +459,23 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:2026V7544:2026-12-09T23:00:00Z",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7544",
+      "point": [
+        8.395601,
+        49.013288
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-19",
+      "municipality": "Karlsruhe",
+      "location": "Wörthsraße zw. Bismarckstraße und Moltkestraße",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-10"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:2026V7606:2026-12-08T23:00:00Z",
       "announcedOn": "2026-12-09",
       "siteId": "2026V7606",
@@ -534,6 +551,57 @@
       "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
       "previousClosure": "obstruction",
       "previousStartDate": "2027-05-07"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7788:2026-12-09T23:00:00Z",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7788",
+      "point": [
+        8.33208,
+        49.029319
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-18",
+      "municipality": "Karlsruhe",
+      "location": "Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-02"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7790:2026-12-09T23:00:00Z",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7790",
+      "point": [
+        8.450342,
+        49.002839
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-15",
+      "municipality": "Karlsruhe",
+      "location": "Durlacher Allee Brücke über die A5",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-02"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7801:2026-12-09T23:00:00Z",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7801",
+      "point": [
+        8.339766,
+        49.032282
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-15",
+      "municipality": "Karlsruhe",
+      "location": "Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-12-04"
     },
     {
       "kind": "changed",
@@ -1330,36 +1398,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7788",
-      "announcedOn": "2026-12-02",
-      "siteId": "2026V7788",
-      "point": [
-        8.33208,
-        49.029319
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-19",
-      "municipality": "Karlsruhe",
-      "location": "Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7790",
-      "announcedOn": "2026-12-02",
-      "siteId": "2026V7790",
-      "point": [
-        8.450342,
-        49.002839
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-19",
-      "municipality": "Karlsruhe",
-      "location": "Durlacher Allee Brücke über die A5"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V7800",
       "announcedOn": "2026-12-03",
       "siteId": "2026V7800",
@@ -1390,21 +1428,6 @@
       "endDate": "2027-03-30",
       "municipality": "Karlsruhe",
       "location": "Fasanengarten, Emil-Gött-Str., Prakstr., Karl-Wilhelm-Str., Hölderlinstr"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7801",
-      "announcedOn": "2026-12-03",
-      "siteId": "2026V7801",
-      "point": [
-        8.339766,
-        49.032282
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-11",
-      "municipality": "Karlsruhe",
-      "location": "Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße"
     },
     {
       "kind": "new",
@@ -1611,6 +1634,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7976",
+      "announcedOn": "2026-12-10",
+      "siteId": "2026V7976",
+      "point": [
+        8.448665,
+        49.011279
+      ],
+      "closure": "full",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-15",
+      "municipality": "Karlsruhe",
+      "location": "Koyweg zw. Hinterwiesenweg und Elfmorgenbruch"
+    },
+    {
+      "kind": "new",
       "signature": "new:30013",
       "announcedOn": "2026-12-03",
       "siteId": "30013",
@@ -1668,6 +1706,21 @@
       "endDate": "2026-12-11",
       "municipality": "Stutensee",
       "location": "76297 Stutensee, Guntherstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:30127",
+      "announcedOn": "2026-12-10",
+      "siteId": "30127",
+      "point": [
+        8.293919,
+        48.960072
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-11",
+      "municipality": "Rheinstetten",
+      "location": "Keltenstraße 13"
     },
     {
       "kind": "new",
@@ -2189,22 +2242,6 @@
       "endDate": "2027-01-29",
       "municipality": "Karlsruhe",
       "location": "Ernst-Friedrich-Straße zw. Steinmetzstraße und Bleichstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V7544:2026-12-10:1",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7544",
-      "point": [
-        8.395601,
-        49.013288
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-19",
-      "municipality": "Karlsruhe",
-      "location": "Wörthsraße zw. Bismarckstraße und Moltkestraße",
       "reminderLeadDays": 1
     },
     {

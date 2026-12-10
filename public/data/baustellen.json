@@ -8555,7 +8555,7 @@
   },
   {
     "id": "2026V7544",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -8564,14 +8564,14 @@
     "location": "Wörthsraße zw. Bismarckstraße und Moltkestraße",
     "notes": "Straßenquerung in 2 Abschnitten",
     "cause": "Telekommunikation",
-    "startDate": "2026-12-10",
+    "startDate": "2026-12-14",
     "endDate": "2026-12-19",
     "point": [
       8.395601,
       49.013288
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-22T23:00:00Z"
+    "lastModified": "2026-12-09T23:00:00Z"
   },
   {
     "id": "2026V7549",
@@ -8991,7 +8991,7 @@
   },
   {
     "id": "2026V7788",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "bridge",
     "artRaw": "Brückenbau",
     "closure": "obstruction",
@@ -9000,18 +9000,18 @@
     "location": "Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn",
     "notes": "vs. 1 Tag",
     "cause": "Tiefbauamt",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-19",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-18",
     "point": [
       8.33208,
       49.029319
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-01T23:00:00Z"
+    "lastModified": "2026-12-09T23:00:00Z"
   },
   {
     "id": "2026V7790",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "bridge",
     "artRaw": "Brückenbau",
     "closure": "obstruction",
@@ -9020,14 +9020,14 @@
     "location": "Durlacher Allee Brücke über die A5",
     "notes": "vs. 1 Tag",
     "cause": "Tiefbauamt",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-19",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-15",
     "point": [
       8.450342,
       49.002839
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-01T23:00:00Z"
+    "lastModified": "2026-12-09T23:00:00Z"
   },
   {
     "id": "2026V7800",
@@ -9079,13 +9079,13 @@
     "notes": null,
     "cause": "Tiefbauamt",
     "startDate": "2026-12-04",
-    "endDate": "2026-12-11",
+    "endDate": "2026-12-15",
     "point": [
       8.339766,
       49.032282
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
+    "lastModified": "2026-12-09T23:00:00Z"
   },
   {
     "id": "2026V7841",
@@ -9470,6 +9470,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
+    "id": "2026V7976",
+    "phase": "upcoming",
+    "category": "rail",
+    "artRaw": "Gleisbau",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Koyweg zw. Hinterwiesenweg und Elfmorgenbruch",
+    "notes": null,
+    "cause": "Deutsche Bahn AG",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-15",
+    "point": [
+      8.448665,
+      49.011279
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": ""
   },
   {
     "id": "30013",
@@ -10420,6 +10440,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2025-03-18T13:27:33Z"
+  },
+  {
+    "id": "30127",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Keltenstraße 13",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-11",
+    "point": [
+      8.293919,
+      48.960072
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-08T08:57:50Z"
   },
   {
     "id": "30129",
@@ -12551,7 +12591,7 @@
     "notes": null,
     "cause": "star.EW",
     "startDate": "2026-11-23",
-    "endDate": "2026-12-11",
+    "endDate": "2027-01-28",
     "point": [
       8.217858,
       48.856022

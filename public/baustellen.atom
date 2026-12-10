@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-10T05:59:23.309Z</updated>
+    <updated>2026-12-10T19:06:29.297Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -11,6 +11,64 @@
     <link rel="alternate" href="https://maxliesegang.github.io/faecherbagger/"/>
     <link rel="self" href="https://maxliesegang.github.io/faecherbagger/baustellen.atom"/>
     <subtitle>Aktuelle und geplante Straßenbaustellen in der Region Karlsruhe.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Koyweg zw. Hinterwiesenweg und Elfmorgenbruch – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7976:2027-01-12</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7976"/>
+        <updated>2027-01-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gleisbau · Vollsperrung
+Zeitraum: 12.01.2027 – 15.01.2027
+Verantwortlich: Deutsche Bahn AG
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Wörthsraße zw. Bismarckstraße und Moltkestraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7544:2026-12-09T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7544"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 14.12.2026 – 19.12.2026
+Hinweis: Straßenquerung in 2 Abschnitten
+Verantwortlich: Telekommunikation
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7788:2026-12-09T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7788"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Brückenbau · Mit Behinderung
+Zeitraum: 14.12.2026 – 18.12.2026
+Hinweis: vs. 1 Tag
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Brückenbau" term="bridge"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Durlacher Allee Brücke über die A5 – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7790:2026-12-09T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7790"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Brückenbau · Mit Behinderung
+Zeitraum: 14.12.2026 – 15.12.2026
+Hinweis: vs. 1 Tag
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Brückenbau" term="bridge"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7801:2026-12-09T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7801"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Straßenunterhaltung · Mit Behinderung
+Zeitraum: 04.12.2026 – 15.12.2026
+Verantwortlich: Tiefbauamt
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Neckarstraße zw. Neckarplatz und Dreisamstraße – Karlsruhe]]></title>
         <id>faecherbagger:2020V5795:2026-12-08T23:00:00Z</id>
@@ -138,6 +196,17 @@ Quelle: Stadt Karlsruhe]]></summary>
         <updated>2026-12-08T09:41:11.000Z</updated>
         <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
 Zeitraum: 10.12.2026 – 18.12.2026
+Verantwortlich: Telekommunikation
+Quelle: Stadt Rheinstetten]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Keltenstraße 13 – Rheinstetten]]></title>
+        <id>faecherbagger:30127:2026-12-08T08:57:50Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30127"/>
+        <updated>2026-12-08T08:57:50.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 07.12.2026 – 11.12.2026
 Verantwortlich: Telekommunikation
 Quelle: Stadt Rheinstetten]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
@@ -629,17 +698,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7801:2026-12-02T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7801"/>
-        <updated>2026-12-02T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Straßenunterhaltung · Mit Behinderung
-Zeitraum: 04.12.2026 – 11.12.2026
-Verantwortlich: Tiefbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Straßenunterhaltung" term="road-maintenance"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7841:2026-12-02T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7841"/>
@@ -817,30 +875,6 @@ Hinweis: Höhe Haus Nr 12A
 Verantwortlich: Privat
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Brücke über die B10/ Südtangente zw. Eggensteiner Straße und An der Rennbahn – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7788:2026-12-01T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7788"/>
-        <updated>2026-12-01T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Brückenbau · Mit Behinderung
-Zeitraum: 02.12.2026 – 19.12.2026
-Hinweis: vs. 1 Tag
-Verantwortlich: Tiefbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Brückenbau" term="bridge"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Durlacher Allee Brücke über die A5 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7790:2026-12-01T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7790"/>
-        <updated>2026-12-01T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Brückenbau · Mit Behinderung
-Zeitraum: 02.12.2026 – 19.12.2026
-Hinweis: vs. 1 Tag
-Verantwortlich: Tiefbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Brückenbau" term="bridge"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Fasanengarten, Emil-Gött-Str., Prakstr., Karl-Wilhelm-Str., Hölderlinstr – Karlsruhe]]></title>
@@ -1683,18 +1717,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Wörthsraße zw. Bismarckstraße und Moltkestraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7544:2026-11-22T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7544"/>
-        <updated>2026-11-22T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 10.12.2026 – 19.12.2026
-Hinweis: Straßenquerung in 2 Abschnitten
-Verantwortlich: Telekommunikation
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Schlossbergstraße zw. Steinkreuzstraße und Schwimmbad – Karlsruhe]]></title>
         <id>faecherbagger:2026V7549:2026-11-22T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7549"/>
@@ -2335,7 +2357,7 @@ Quelle: Stadt Rheinstetten]]></summary>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40317"/>
         <updated>2026-11-16T08:29:40.000Z</updated>
         <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Vollsperrung
-Zeitraum: 23.11.2026 – 11.12.2026
+Zeitraum: 23.11.2026 – 28.01.2027
 Verantwortlich: star.EW
 Quelle: Stadt Rastatt]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
