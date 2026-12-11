@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-10T19:06:29.297Z</updated>
+    <updated>2026-12-11T07:50:38.136Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -68,6 +68,18 @@ Zeitraum: 04.12.2026 – 15.12.2026
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Straßenunterhaltung" term="road-maintenance"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Obergrombacher Straße 72 – Bruchsal]]></title>
+        <id>faecherbagger:40261:2026-12-09T06:39:48Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40261"/>
+        <updated>2026-12-09T06:39:48.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
+Zeitraum: 11.12.2026 – 11.12.2026
+Hinweis: Gehweg gesperrt, halbseitige Fahrbahnsperrung mit Ampelregelung von 08:30 Uhr bis ca. 14:00 Uhr
+Verantwortlich: Privat
+Quelle: Stadt Bruchsal]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Neckarstraße zw. Neckarplatz und Dreisamstraße – Karlsruhe]]></title>
@@ -414,11 +426,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Kraneinsatz" term="crane"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7907:2026-12-06T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7907"/>
         <updated>2026-12-06T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Geänderte Verkehrsführung · Vollsperrung
+        <summary type="html"><![CDATA[Aktuell · Geänderte Verkehrsführung · Vollsperrung
 Zeitraum: 11.12.2026 – 21.12.2026
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
@@ -578,30 +590,6 @@ Hinweis: Abwicklung in mehreren Bauabschnitten, Arbeitsstelle im Geh-, und Radwe
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Ringstraße 25 – Stutensee]]></title>
-        <id>faecherbagger:40198:2026-12-03T10:02:11Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40198"/>
-        <updated>2026-12-03T10:02:11.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 10.12.2026 – 10.12.2026
-Hinweis: Vollsperrung
-Verantwortlich: Privat
-Quelle: Stadt Stutensee]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: 76297 Stutensee, Ringstraße 25 – Stutensee]]></title>
-        <id>faecherbagger:40198:2026-12-03T10:02:11Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40198"/>
-        <updated>2026-12-03T10:02:11.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 10.12.2026 – 10.12.2026
-Hinweis: Vollsperrung
-Verantwortlich: Privat
-Quelle: Stadt Stutensee]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Eschenweg 33 - 35 – Bruchsal]]></title>
@@ -1073,18 +1061,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7734:2026-11-29T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7734"/>
-        <updated>2026-11-29T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
-Zeitraum: 10.12.2026 – 10.12.2026
-Hinweis: 1-streifige Verkehrsführung
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz – Karlsruhe]]></title>
         <id>faecherbagger:2026V7735:2026-11-29T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7735"/>
@@ -1190,11 +1166,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Isoldestraße zw. Stösserstraße und Niebelungenstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Isoldestraße zw. Stösserstraße und Niebelungenstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V4683:2026-11-25T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4683"/>
         <updated>2026-11-25T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Bauliche Sondernutzung · Vollsperrung
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
 Zeitraum: 11.12.2026 – 12.12.2026
 Verantwortlich: Privat
 Quelle: Stadt Karlsruhe]]></summary>
@@ -2540,17 +2516,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Brückenbau" term="bridge"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Gustav-Hofmann-Str. 19b-23 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7144:2026-11-12T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7144"/>
-        <updated>2026-11-12T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 10.12.2026 – 10.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Amalienbadstraße zw. Rommelstraße und Kanzlerstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7243:2026-11-12T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7243"/>
@@ -3409,18 +3374,6 @@ Zeitraum: 20.04.2026 – 26.02.2027
 Verantwortlich: Land Baden - Württemberg
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Stützwand" term="retaining-wall"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Essenweinstraße zw. Sternbergstraße und Humboldtstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V3547:2026-11-03T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3547"/>
-        <updated>2026-11-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Kanalbau · Mit Behinderung
-Zeitraum: 31.07.2026 – 10.12.2026
-Hinweis: Inlinersanierung, Abwicklung in mehreren Bauabschnitten
-Verantwortlich: Tiefbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Kanalbau" term="sewer"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Scheffelstraße zw. Kaiserallee und Goethestraße – Karlsruhe]]></title>
@@ -4323,18 +4276,6 @@ Quelle: Stadt Rastatt]]></summary>
 Zeitraum: 12.10.2026 – 11.12.2026
 Verantwortlich: Land Baden - Württemberg
 Quelle: Stadt Rheinstetten]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, L558 – Stutensee]]></title>
-        <id>faecherbagger:40166:2026-10-05T06:51:42Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40166"/>
-        <updated>2026-10-05T06:51:42.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
-Zeitraum: 23.11.2026 – 10.12.2026
-Hinweis: Halbseitige Straßensperrung / Regelung durch Lichtsignalanlage
-Verantwortlich: Land Baden - Württemberg
-Quelle: Stadt Stutensee]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
@@ -5284,18 +5225,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Am Speyerer Hof – Stutensee]]></title>
-        <id>faecherbagger:40123:2026-07-14T07:15:24Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40123"/>
-        <updated>2026-07-14T07:15:24.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 10.08.2026 – 10.12.2026
-Hinweis: Vollsperrung aufgrund Kranaufstellung
-Verantwortlich: Privat
-Quelle: Stadt Stutensee]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Friedrichstaler Allee/Lessingstraße bis Heidelberger Ring 68 – Stutensee]]></title>
         <id>faecherbagger:30060:2026-07-13T07:27:31Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30060"/>
@@ -5994,18 +5923,6 @@ Im Anschluss folgt im Frühjahr der Straßenbau am Bahnhofsplatz im Einmündungs
 Verantwortlich: Fachgebiet Tiefbau
 Quelle: Stadt Bruchsal]]></summary>
         <category label="Straßenunterhaltung" term="road-maintenance"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Eggensteiner Straße – Stutensee]]></title>
-        <id>faecherbagger:40019:2025-02-28T08:32:55Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40019"/>
-        <updated>2025-02-28T08:32:55.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Keine Behinderung
-Zeitraum: 01.07.2024 – 01.09.2027
-Hinweis: Sperrung Schulgässle zwischen Eggensteiner Straße und Pestalozzi Grundschule
-Verantwortlich: Stadtbauamt
-Quelle: Stadt Stutensee]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Sophienstraße 14 (Hotel am Sophienpark) – Baden-Baden]]></title>

@@ -1,65 +1,6 @@
 {
-  "generatedAt": "2026-12-10T19:06:29.297Z",
+  "generatedAt": "2026-12-11T07:50:38.136Z",
   "events": [
-    {
-      "kind": "changed",
-      "signature": "changed:2024V7469:2026-12-01T23:00:00Z",
-      "announcedOn": "2026-12-02",
-      "siteId": "2024V7469",
-      "point": [
-        8.384451,
-        49.034708
-      ],
-      "extentPoints": [
-        [
-          8.38228,
-          49.03453
-        ],
-        [
-          8.38041,
-          49.03598
-        ],
-        [
-          8.38213,
-          49.03702
-        ],
-        [
-          8.38434,
-          49.03306
-        ],
-        [
-          8.38627,
-          49.0322
-        ],
-        [
-          8.38366,
-          49.03801
-        ],
-        [
-          8.38745,
-          49.03429
-        ],
-        [
-          8.38883,
-          49.03305
-        ],
-        [
-          8.38463,
-          49.03481
-        ],
-        [
-          8.38422,
-          49.0365
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-01-19",
-      "endDate": "2027-06-30",
-      "municipality": "Karlsruhe",
-      "location": "Gebietsausbau: Schehenweg, Rosmarinweg, Heideweg, Alter Postweg, Salbeiweg, Flughafenstraße, Weißdornweg, Am Wald, Klammweg",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-01-19"
-    },
     {
       "kind": "changed",
       "signature": "changed:2025V3257:2026-12-03T23:00:00Z",
@@ -212,23 +153,6 @@
       "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-08-25"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V4246:2026-12-01T23:00:00Z",
-      "announcedOn": "2026-12-02",
-      "siteId": "2026V4246",
-      "point": [
-        8.388868,
-        49.008769
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-09-07",
-      "endDate": "2027-01-29",
-      "municipality": "Karlsruhe",
-      "location": "Belfortstraße zw. Reinhold-Frank-Straße und Leopoldstraße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-09-07"
     },
     {
       "kind": "changed",
@@ -1044,21 +968,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7350",
-      "announcedOn": "2026-12-02",
-      "siteId": "2026V7350",
-      "point": [
-        8.390624,
-        48.999012
-      ],
-      "closure": "full",
-      "startDate": "2027-02-15",
-      "endDate": "2027-02-21",
-      "municipality": "Karlsruhe",
-      "location": "Hirschstraße zw. Vorholzstraße und Südendstraße"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V7369",
       "announcedOn": "2026-12-09",
       "siteId": "2026V7369",
@@ -1694,21 +1603,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:30118",
-      "announcedOn": "2026-12-02",
-      "siteId": "30118",
-      "point": [
-        8.469462,
-        49.072001
-      ],
-      "closure": "none",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-11",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Guntherstraße"
-    },
-    {
-      "kind": "new",
       "signature": "new:30127",
       "announcedOn": "2026-12-10",
       "siteId": "30127",
@@ -1769,21 +1663,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:30284",
-      "announcedOn": "2026-12-02",
-      "siteId": "30284",
-      "point": [
-        8.575393,
-        49.121948
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "municipality": "Bruchsal",
-      "location": "Fritz-Erler-Straße in Höhe SEW-Parkhaus"
-    },
-    {
-      "kind": "new",
       "signature": "new:30292",
       "announcedOn": "2026-12-03",
       "siteId": "30292",
@@ -1796,21 +1675,6 @@
       "endDate": "2026-12-15",
       "municipality": "Bruchsal",
       "location": "Eschenweg 33 - 35"
-    },
-    {
-      "kind": "new",
-      "signature": "new:40084",
-      "announcedOn": "2026-12-02",
-      "siteId": "40084",
-      "point": [
-        8.321862,
-        48.982676
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-22",
-      "municipality": "Rheinstetten",
-      "location": "Weinbrennerstraße 4"
     },
     {
       "kind": "new",
@@ -1829,21 +1693,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:40198",
-      "announcedOn": "2026-12-03",
-      "siteId": "40198",
-      "point": [
-        8.465578,
-        49.059145
-      ],
-      "closure": "full",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Ringstraße 25"
-    },
-    {
-      "kind": "new",
       "signature": "new:40257",
       "announcedOn": "2026-12-03",
       "siteId": "40257",
@@ -1859,21 +1708,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:40259",
-      "announcedOn": "2026-12-02",
-      "siteId": "40259",
-      "point": [
-        8.60444,
-        49.13312
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-02",
-      "endDate": "2027-05-22",
-      "municipality": "Bruchsal",
-      "location": "Robert-Koch-Straße"
-    },
-    {
-      "kind": "new",
       "signature": "new:40260",
       "announcedOn": "2026-12-08",
       "siteId": "40260",
@@ -1886,6 +1720,21 @@
       "endDate": "2026-12-11",
       "municipality": "Bruchsal",
       "location": "Büchenauer Straße 7"
+    },
+    {
+      "kind": "new",
+      "signature": "new:40261",
+      "announcedOn": "2026-12-11",
+      "siteId": "40261",
+      "point": [
+        8.560455,
+        49.084145
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "municipality": "Bruchsal",
+      "location": "Obergrombacher Straße 72"
     },
     {
       "kind": "new",
@@ -1982,22 +1831,6 @@
       "endDate": "2026-12-24",
       "municipality": "Karlsruhe",
       "location": "Pastor-Felke-Straße zw. Werthmannstraße und Sebastian-Kneipp-Straße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V3655:2026-12-16:14",
-      "announcedOn": "2026-12-02",
-      "siteId": "2026V3655",
-      "point": [
-        8.395483,
-        49.064309
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-16",
-      "endDate": "2027-03-31",
-      "municipality": "Karlsruhe",
-      "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
       "reminderLeadDays": 14
     },
     {
@@ -2166,22 +1999,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V7144:2026-12-10:1",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7144",
-      "point": [
-        8.506787,
-        49.003208
-      ],
-      "closure": "full",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "municipality": "Karlsruhe",
-      "location": "Gustav-Hofmann-Str. 19b-23",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2026V7506:2026-12-24:14",
       "announcedOn": "2026-12-10",
       "siteId": "2026V7506",
@@ -2242,22 +2059,6 @@
       "endDate": "2027-01-29",
       "municipality": "Karlsruhe",
       "location": "Ernst-Friedrich-Straße zw. Steinmetzstraße und Bleichstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V7734:2026-12-10:1",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7734",
-      "point": [
-        8.444611,
-        49.005527
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "municipality": "Karlsruhe",
-      "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
       "reminderLeadDays": 1
     },
     {
@@ -2336,22 +2137,6 @@
       "endDate": "2026-12-21",
       "municipality": "Karlsruhe",
       "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:40198:2026-12-10:1",
-      "announcedOn": "2026-12-09",
-      "siteId": "40198",
-      "point": [
-        8.465578,
-        49.059145
-      ],
-      "closure": "full",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Ringstraße 25",
       "reminderLeadDays": 1
     }
   ]

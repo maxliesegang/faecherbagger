@@ -4398,26 +4398,6 @@
     "lastModified": "2026-11-10T23:00:00Z"
   },
   {
-    "id": "2026V3547",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Essenweinstraße zw. Sternbergstraße und Humboldtstraße",
-    "notes": "Inlinersanierung, Abwicklung in mehreren Bauabschnitten",
-    "cause": "Tiefbauamt",
-    "startDate": "2026-07-31",
-    "endDate": "2026-12-10",
-    "point": [
-      8.426884,
-      49.010116
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-03T23:00:00Z"
-  },
-  {
     "id": "2026V3558",
     "phase": "active",
     "category": "road-construction",
@@ -5301,7 +5281,7 @@
   },
   {
     "id": "2026V4683",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
@@ -7284,26 +7264,6 @@
     "lastModified": "2026-11-17T23:00:00Z"
   },
   {
-    "id": "2026V7144",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Gustav-Hofmann-Str. 19b-23",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "point": [
-      8.506787,
-      49.003208
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-12T23:00:00Z"
-  },
-  {
     "id": "2026V7152",
     "phase": "active",
     "category": "special-use",
@@ -8916,26 +8876,6 @@
     "lastModified": "2026-11-26T23:00:00Z"
   },
   {
-    "id": "2026V7734",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Karlsruhe",
-    "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
-    "notes": "1-streifige Verkehrsführung",
-    "cause": "Privat",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "point": [
-      8.444611,
-      49.005527
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-29T23:00:00Z"
-  },
-  {
     "id": "2026V7735",
     "phase": "upcoming",
     "category": "special-use",
@@ -9287,7 +9227,7 @@
   },
   {
     "id": "2026V7907",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "traffic-reroute",
     "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
     "closure": "full",
@@ -10200,14 +10140,6 @@
     ],
     "extentPoints": [
       [
-        8.29556,
-        48.96173
-      ],
-      [
-        8.2935,
-        48.96083
-      ],
-      [
         8.28471,
         48.95808
       ],
@@ -10250,6 +10182,14 @@
       [
         8.29342,
         48.95602
+      ],
+      [
+        8.29556,
+        48.96173
+      ],
+      [
+        8.2935,
+        48.96083
       ],
       [
         8.29569,
@@ -10910,26 +10850,6 @@
     "lastModified": "2025-03-27T14:25:12Z"
   },
   {
-    "id": "40019",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Eggensteiner Straße",
-    "notes": "Sperrung Schulgässle zwischen Eggensteiner Straße und Pestalozzi Grundschule",
-    "cause": "Stadtbauamt",
-    "startDate": "2024-07-01",
-    "endDate": "2027-09-01",
-    "point": [
-      8.46992,
-      49.065079
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2025-02-28T08:32:55Z"
-  },
-  {
     "id": "40031",
     "phase": "active",
     "category": "special-use",
@@ -11512,26 +11432,6 @@
     "lastModified": "2026-07-10T08:46:21Z"
   },
   {
-    "id": "40123",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Am Speyerer Hof",
-    "notes": "Vollsperrung aufgrund Kranaufstellung",
-    "cause": "Privat",
-    "startDate": "2026-08-10",
-    "endDate": "2026-12-10",
-    "point": [
-      8.503138,
-      49.113571
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-07-14T07:15:24Z"
-  },
-  {
     "id": "40126",
     "phase": "active",
     "category": "special-use",
@@ -11762,26 +11662,6 @@
     "lastModified": "2026-10-05T06:40:38Z"
   },
   {
-    "id": "40166",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, L558",
-    "notes": "Halbseitige Straßensperrung / Regelung durch Lichtsignalanlage",
-    "cause": "Land Baden - Württemberg",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-10",
-    "point": [
-      8.456338,
-      49.111951
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-10-05T06:51:42Z"
-  },
-  {
     "id": "40172",
     "phase": "active",
     "category": "special-use",
@@ -11984,46 +11864,6 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2026-11-16T07:04:36Z"
-  },
-  {
-    "id": "40198",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Ringstraße 25",
-    "notes": "Vollsperrung",
-    "cause": "Privat",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "point": [
-      8.465578,
-      49.059145
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-12-03T10:02:11Z"
-  },
-  {
-    "id": "40198",
-    "phase": "upcoming",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Ringstraße 25",
-    "notes": "Vollsperrung",
-    "cause": "Privat",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "point": [
-      8.465578,
-      49.059145
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-12-03T10:02:11Z"
   },
   {
     "id": "40206",
@@ -12498,6 +12338,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-12-04T07:05:42Z"
+  },
+  {
+    "id": "40261",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Obergrombacher Straße 72",
+    "notes": "Gehweg gesperrt, halbseitige Fahrbahnsperrung mit Ampelregelung von 08:30 Uhr bis ca. 14:00 Uhr",
+    "cause": "Privat",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "point": [
+      8.560455,
+      49.084145
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-12-09T06:39:48Z"
   },
   {
     "id": "40268",
