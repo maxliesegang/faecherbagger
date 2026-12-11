@@ -722,6 +722,104 @@
     "lastModified": "2026-10-07T22:00:00Z"
   },
   {
+    "id": "2024V6422",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Rintheim Gebietsausbau Freileitungsumbau",
+    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale Engstelle wechselseitig, Abwicklung in mehreren Bauabschnitten",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2025-10-20",
+    "endDate": "2028-10-20",
+    "point": [
+      8.445601,
+      49.016343
+    ],
+    "extentPoints": [
+      [
+        8.44153,
+        49.0133
+      ],
+      [
+        8.44357,
+        49.01187
+      ],
+      [
+        8.4447,
+        49.01669
+      ],
+      [
+        8.44535,
+        49.01266
+      ],
+      [
+        8.44352,
+        49.01538
+      ],
+      [
+        8.44628,
+        49.0188
+      ],
+      [
+        8.4469,
+        49.02018
+      ],
+      [
+        8.44902,
+        49.01582
+      ],
+      [
+        8.45149,
+        49.01921
+      ],
+      [
+        8.45111,
+        49.01785
+      ],
+      [
+        8.44757,
+        49.01681
+      ],
+      [
+        8.44835,
+        49.01913
+      ],
+      [
+        8.44275,
+        49.01746
+      ],
+      [
+        8.44345,
+        49.01877
+      ],
+      [
+        8.44678,
+        49.01456
+      ],
+      [
+        8.44413,
+        49.01406
+      ],
+      [
+        8.44063,
+        49.01784
+      ],
+      [
+        8.44118,
+        49.01169
+      ],
+      [
+        8.44488,
+        49.01991
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-10T23:00:00Z"
+  },
+  {
     "id": "2024V6753",
     "phase": "active",
     "category": "district-heating",
@@ -11523,7 +11621,7 @@
     "notes": "Vollsperrung der Fahrbahn, Durchgang für Fußgänger möglich.",
     "cause": "Privat",
     "startDate": "2026-09-21",
-    "endDate": "2026-12-11",
+    "endDate": "2027-02-19",
     "point": [
       8.639996,
       49.084187
