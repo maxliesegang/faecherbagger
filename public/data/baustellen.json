@@ -4666,96 +4666,6 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
-    "id": "2026V3787",
-    "phase": "active",
-    "category": "crane",
-    "artRaw": "Kraneinsatz",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Karlsruhe",
-    "location": "Kreuzungspunkte im Stadtgebiet, Arbeiten an den Verkehrsleitsystemen",
-    "notes": "9:00 Uh - 15:00 Uhr, lokale Fahrstreifensperrungen und an einzelnen Standorten auch vor und nach dem Berufsverkehr",
-    "cause": "Tiefbauamt",
-    "startDate": "2026-11-12",
-    "endDate": "2026-12-11",
-    "point": [
-      8.410756,
-      49.012634
-    ],
-    "extentPoints": [
-      [
-        8.3959,
-        49.02738
-      ],
-      [
-        8.39741,
-        49.02341
-      ],
-      [
-        8.39768,
-        49.01848
-      ],
-      [
-        8.3866,
-        49.01465
-      ],
-      [
-        8.38575,
-        49.00542
-      ],
-      [
-        8.43069,
-        48.99353
-      ],
-      [
-        8.42772,
-        48.99998
-      ],
-      [
-        8.44379,
-        49.00411
-      ],
-      [
-        8.41692,
-        49.00502
-      ],
-      [
-        8.4107,
-        49.0051
-      ],
-      [
-        8.41934,
-        49.00868
-      ],
-      [
-        8.41836,
-        49.01308
-      ],
-      [
-        8.43677,
-        49.01471
-      ],
-      [
-        8.41578,
-        49.0206
-      ],
-      [
-        8.42067,
-        49.02274
-      ],
-      [
-        8.41187,
-        48.99307
-      ],
-      [
-        8.37224,
-        48.99735
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-24T23:00:00Z"
-  },
-  {
     "id": "2026V3807",
     "phase": "active",
     "category": "gas-water",
@@ -5458,26 +5368,6 @@
     "lastModified": "2026-11-04T23:00:00Z"
   },
   {
-    "id": "2026V4769",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Rheinhafenstraße Kreuzungsbereich Kirschstraße",
-    "notes": "Rheinhafenstraße = Zufahrt Kirschstraße gesperrt, Kirschstraße Ausfahrt Rheinhafenstraße = offen, Pfalzstraße = Sackgasse bis Kirschstraße",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-11",
-    "point": [
-      8.33631,
-      49.004633
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-10T23:00:00Z"
-  },
-  {
     "id": "2026V4770",
     "phase": "upcoming",
     "category": "district-heating",
@@ -5786,26 +5676,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-08-09T22:00:00Z"
-  },
-  {
-    "id": "2026V5178",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Emmy-Noether-Straße zw. Ada-Lovelace-Straße und Wilhem-Schickard-Straße",
-    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerung = lokale Engstelle wechselseitig, Abwicklung in mehreren Bauabschnitten",
-    "cause": "Telekommunikation",
-    "startDate": "2026-10-26",
-    "endDate": "2026-12-11",
-    "point": [
-      8.438127,
-      49.020775
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-01T23:00:00Z"
   },
   {
     "id": "2026V5185",
@@ -8994,40 +8864,6 @@
     "lastModified": "2026-11-29T23:00:00Z"
   },
   {
-    "id": "2026V7740",
-    "phase": "active",
-    "category": "green-maintenance",
-    "artRaw": "Grünpflegearbeiten",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Karlsruhe",
-    "location": "Tiefentalstraße/ Rehbuckel zw. Straße des Roten Kreuzes und Zweibrücker Straße",
-    "notes": "signalisierte kurzzeitige Vollsperrung während Fällungsarbeiten",
-    "cause": "Forstamt",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-11",
-    "point": [
-      8.475597,
-      48.972345
-    ],
-    "extentPoints": [
-      [
-        8.47328,
-        48.97361
-      ],
-      [
-        8.47508,
-        48.97255
-      ],
-      [
-        8.47709,
-        48.97219
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-29T23:00:00Z"
-  },
-  {
     "id": "2026V7788",
     "phase": "upcoming",
     "category": "bridge",
@@ -9890,6 +9726,18 @@
     ],
     "extentPoints": [
       [
+        8.28573,
+        48.95973
+      ],
+      [
+        8.28394,
+        48.96043
+      ],
+      [
+        8.28251,
+        48.95944
+      ],
+      [
         8.29028,
         48.95964
       ],
@@ -9908,18 +9756,6 @@
       [
         8.3029,
         48.96693
-      ],
-      [
-        8.28573,
-        48.95973
-      ],
-      [
-        8.28394,
-        48.96043
-      ],
-      [
-        8.28251,
-        48.95944
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -10400,46 +10236,6 @@
     "lastModified": "2026-10-27T09:05:17Z"
   },
   {
-    "id": "30116",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "full",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Begonienstraße 1",
-    "notes": null,
-    "cause": "Stadtbauamt",
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-11",
-    "point": [
-      8.304199,
-      48.965326
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-28T07:55:12Z"
-  },
-  {
-    "id": "30118",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Guntherstraße",
-    "notes": "Gehwegsperrung",
-    "cause": "Telekommunikation",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-11",
-    "point": [
-      8.469462,
-      49.072001
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-12-01T13:41:11Z"
-  },
-  {
     "id": "30122",
     "phase": "active",
     "category": "gas-water",
@@ -10478,26 +10274,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2025-03-18T13:27:33Z"
-  },
-  {
-    "id": "30127",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Keltenstraße 13",
-    "notes": null,
-    "cause": "Telekommunikation",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-11",
-    "point": [
-      8.293919,
-      48.960072
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-12-08T08:57:50Z"
   },
   {
     "id": "30129",
@@ -10568,26 +10344,6 @@
     ],
     "source": "Stadt Baden-Baden",
     "lastModified": "2026-06-15T13:47:20Z"
-  },
-  {
-    "id": "30183",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Rastatt",
-    "location": "76437 Rastatt, Am Köpfel 6",
-    "notes": "Rohrbruch",
-    "cause": "Privat",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-11",
-    "point": [
-      8.194493,
-      48.870588
-    ],
-    "source": "Stadt Rastatt",
-    "lastModified": "2026-11-20T11:26:36Z"
   },
   {
     "id": "30198",
@@ -10806,26 +10562,6 @@
     ],
     "source": "Stadt Baden-Baden",
     "lastModified": "2026-09-16T12:26:24Z"
-  },
-  {
-    "id": "30282",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Luthergasse 4",
-    "notes": "Fahrbahn verengt.",
-    "cause": "Stadtwerke",
-    "startDate": "2026-11-19",
-    "endDate": "2026-12-11",
-    "point": [
-      8.644709,
-      49.102206
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-11-19T11:08:09Z"
   },
   {
     "id": "30284",
@@ -11132,30 +10868,20 @@
     "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Parkplatz Merkurstraße",
-    "notes": null,
-    "cause": "Land Baden - Württemberg",
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-11",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Seegrabenweg",
+    "notes": "Vollsperrung aufgrund Leitungsverlegung",
+    "cause": "Stadtbauamt",
+    "startDate": "2026-05-25",
+    "endDate": "2027-04-02",
     "point": [
-      8.383736,
-      49.011522
+      8.476303,
+      49.069405
     ],
-    "extentPoints": [
-      [
-        8.2911,
-        48.95363
-      ],
-      [
-        8.47682,
-        49.07055
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-06T15:26:27Z"
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-05-20T05:13:08Z"
   },
   {
     "id": "40076",
@@ -11740,26 +11466,6 @@
     "lastModified": "2026-10-02T06:11:02Z"
   },
   {
-    "id": "40165",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Goethestraße 37",
-    "notes": "Gehwegsperrung sowie Einrichtung einer Halteverbotszone",
-    "cause": "Privat",
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-11",
-    "point": [
-      8.508052,
-      49.108989
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-10-05T06:40:38Z"
-  },
-  {
     "id": "40172",
     "phase": "active",
     "category": "special-use",
@@ -12114,88 +11820,6 @@
     "lastModified": "2026-09-17T05:12:51Z"
   },
   {
-    "id": "40239",
-    "phase": "active",
-    "category": "road-maintenance",
-    "artRaw": "Straßenunterhaltung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "L 618, Württemberger Straße und Markgrafenstraße",
-    "notes": "Neue Fahrbahndecken in der Württemberger Straße, der Markgrafenstraße in Heidselsheim und der L 618 zw. Bruchsal und Heidelsheim infolge des Brückenbaus an der Bahnlinie.\nDas Wetter hat für Verzögerungen gesorgt.\nEs ist geplant, in der Zeit bis zum 11.12.2026 die Heidelsheimer Seite (Markgrabenstraße bis zur B 35) fertigzustellen. Danach die Württemberger Straße.\nDie L 618 könnte dann bis Weihnachten für den Verkehr geöffent werden.\nDies hängt aber stark von der Witterung ab.",
-    "cause": "Fachgebiet Tiefbau",
-    "startDate": "2026-11-10",
-    "endDate": "2026-12-11",
-    "point": [
-      8.624017,
-      49.114908
-    ],
-    "extentPoints": [
-      [
-        8.61188,
-        49.11854
-      ],
-      [
-        8.61408,
-        49.11797
-      ],
-      [
-        8.61644,
-        49.11746
-      ],
-      [
-        8.61826,
-        49.11673
-      ],
-      [
-        8.61993,
-        49.11547
-      ],
-      [
-        8.62201,
-        49.11407
-      ],
-      [
-        8.62291,
-        49.11261
-      ],
-      [
-        8.62508,
-        49.11221
-      ],
-      [
-        8.62747,
-        49.1124
-      ],
-      [
-        8.63,
-        49.1129
-      ],
-      [
-        8.6316,
-        49.11186
-      ],
-      [
-        8.63349,
-        49.11085
-      ],
-      [
-        8.63539,
-        49.10984
-      ],
-      [
-        8.63745,
-        49.109
-      ],
-      [
-        8.63892,
-        49.10772
-      ]
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-10-24T15:43:43Z"
-  },
-  {
     "id": "40240",
     "phase": "active",
     "category": "special-use",
@@ -12416,46 +12040,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-12-02T07:18:31Z"
-  },
-  {
-    "id": "40260",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Büchenauer Straße 7",
-    "notes": "Parkplätze auf dem Seitenstreifen nicht nutzbar",
-    "cause": "Privat",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-11",
-    "point": [
-      8.552023,
-      49.086584
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-12-04T07:05:42Z"
-  },
-  {
-    "id": "40261",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Obergrombacher Straße 72",
-    "notes": "Gehweg gesperrt, halbseitige Fahrbahnsperrung mit Ampelregelung von 08:30 Uhr bis ca. 14:00 Uhr",
-    "cause": "Privat",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "point": [
-      8.560455,
-      49.084145
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-12-09T06:39:48Z"
   },
   {
     "id": "40268",

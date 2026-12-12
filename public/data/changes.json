@@ -1,9 +1,34 @@
 {
-  "since": "2026-12-11T07:50:38.136Z",
-  "added": [
-    "2024V6422"
+  "since": "2026-12-11T20:21:00.181Z",
+  "added": [],
+  "modified": [
+    "40075"
   ],
-  "modified": [],
-  "removed": [],
-  "relevantModifications": []
+  "removed": [
+    "2026V3787",
+    "2026V4769",
+    "2026V5178",
+    "2026V7740",
+    "30116",
+    "30118",
+    "30127",
+    "30183",
+    "30282",
+    "40165",
+    "40239",
+    "40260",
+    "40261"
+  ],
+  "relevantModifications": [
+    {
+      "id": "40075",
+      "changedFields": [
+        "period",
+        "closure"
+      ],
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-10-12",
+      "previousEndDate": "2026-12-11"
+    }
+  ]
 }
