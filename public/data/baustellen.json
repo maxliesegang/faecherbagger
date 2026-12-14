@@ -20,26 +20,6 @@
     "lastModified": "2026-10-11T22:00:00Z"
   },
   {
-    "id": "2020V5795",
-    "phase": "upcoming",
-    "category": "stop-rebuild",
-    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Neckarstraße zw. Neckarplatz und Dreisamstraße",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
-    "cause": "Tiefbauamt",
-    "startDate": "2027-04-05",
-    "endDate": "2027-07-30",
-    "point": [
-      8.394085,
-      48.987349
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-08T23:00:00Z"
-  },
-  {
     "id": "2021V4565",
     "phase": "active",
     "category": "special-use",
@@ -511,7 +491,7 @@
     "notes": "Abwicklung in mehreren Bauabschnitten, Arbeitsstelle im Geh-, und Radwegbereich a ca 50 m, wechselseitige lokale Fahrtstreifensperrungen",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2025-09-08",
-    "endDate": "2027-10-30",
+    "endDate": "2027-08-31",
     "point": [
       8.392771,
       48.984219
@@ -575,7 +555,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-12T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2024V4910",
@@ -3654,6 +3634,26 @@
     "lastModified": "2026-10-07T22:00:00Z"
   },
   {
+    "id": "2026V2136",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Bachstr. zw. Händelstr. und Wendtstr.,",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-03-15",
+    "endDate": "2027-08-20",
+    "point": [
+      8.371027,
+      49.012083
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
     "id": "2026V2140",
     "phase": "upcoming",
     "category": "district-heating",
@@ -3692,26 +3692,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-09-27T22:00:00Z"
-  },
-  {
-    "id": "2026V2274",
-    "phase": "active",
-    "category": "road-construction",
-    "artRaw": "Straßenbau",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
-    "notes": "Abwicklung in drei Bauabschnitten",
-    "cause": "Tiefbauamt",
-    "startDate": "2026-09-23",
-    "endDate": "2027-01-29",
-    "point": [
-      8.458497,
-      49.002912
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-17T22:00:00Z"
   },
   {
     "id": "2026V2416",
@@ -4456,6 +4436,26 @@
     "lastModified": "2026-12-06T23:00:00Z"
   },
   {
+    "id": "2026V3480",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfalzstraße zw. Kirschstraße und Kastenwörtstraße",
+    "notes": "Winterferien, keine Bautätigkeiten",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-12-24",
+    "endDate": "2027-01-10",
+    "point": [
+      8.3357,
+      49.004645
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
     "id": "2026V3481",
     "phase": "upcoming",
     "category": "district-heating",
@@ -4752,6 +4752,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-22T23:00:00Z"
+  },
+  {
+    "id": "2026V3978",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Breite Str. zw. Bulacher Str. u. Gebhardstr.",
+    "notes": "Drei FW-Hausanschlüsse",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-01-18",
+    "endDate": "2027-03-19",
+    "point": [
+      8.386475,
+      48.992209
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V4127",
@@ -5368,50 +5388,24 @@
     "lastModified": "2026-12-03T23:00:00Z"
   },
   {
-    "id": "2026V4792",
+    "id": "2026V4822",
     "phase": "upcoming",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
     "siteType": null,
     "municipality": "Karlsruhe",
-    "location": "Karl-Wilhelm-Platz/Haid-und-Neu-Str./Georg-Friedrich-Straße/Rudolfstr./Bernhardstr./Melanchtonstr./Essenweinstr./Sternbergstr.",
+    "location": "Ortenbergstraße, Unterweingartenfeld zw. Ortenbergstraße und Schenkenburgstraße",
     "notes": "Aufteilung nicht vorgenommen, Arbeitsstelle im Geh- und Radweg, Straßenquerungen = halbseitige lokale Engstelle",
-    "cause": "Stadtwerke Karlsruhe",
+    "cause": "Telekommunikation",
     "startDate": "2027-01-11",
-    "endDate": "2027-08-31",
+    "endDate": "2027-02-20",
     "point": [
-      8.424194,
-      49.010029
-    ],
-    "extentPoints": [
-      [
-        8.42269,
-        49.01123
-      ],
-      [
-        8.42354,
-        49.00998
-      ],
-      [
-        8.42546,
-        49.0109
-      ],
-      [
-        8.4237,
-        49.00854
-      ],
-      [
-        8.42706,
-        49.00799
-      ],
-      [
-        8.4208,
-        49.00873
-      ]
+      8.374628,
+      48.992194
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V4846",
@@ -5861,13 +5855,13 @@
     "notes": "1-streifige Verkehrsführung, Abwicklung in mehreren Bauabschnitten",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-10-01",
-    "endDate": "2027-01-30",
+    "endDate": "2026-12-14",
     "point": [
       8.447247,
       49.045086
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-07T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V5515",
@@ -7262,14 +7256,14 @@
     "location": "Amalienbadstraße zw. Rommelstraße und Kanzlerstraße",
     "notes": "Bauzeit vs. 11 Wochen",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-01-25",
+    "startDate": "2027-02-08",
     "endDate": "2027-04-11",
     "point": [
       8.463975,
       48.996462
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-12T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7244",
@@ -7510,16 +7504,16 @@
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Hirschstraße zw. Vorholzstraße und Südendstraße",
-    "notes": "genauer Termin steht noch nicht fest in KW 7",
+    "notes": null,
     "cause": "Privat",
-    "startDate": "2027-02-15",
-    "endDate": "2027-02-21",
+    "startDate": "2027-02-10",
+    "endDate": "2027-02-11",
     "point": [
       8.390624,
       48.999012
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-01T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7361",
@@ -7806,26 +7800,6 @@
     "lastModified": "2026-11-18T23:00:00Z"
   },
   {
-    "id": "2026V7467",
-    "phase": "upcoming",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "B 36 Starckstraße/Rheinstraße",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-03-01",
-    "endDate": "2027-05-14",
-    "point": [
-      8.353455,
-      49.01673
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-29T23:00:00Z"
-  },
-  {
     "id": "2026V7477",
     "phase": "upcoming",
     "category": "road-construction",
@@ -7881,96 +7855,6 @@
     "point": [
       8.393371,
       48.99376
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
-  },
-  {
-    "id": "2026V7483",
-    "phase": "upcoming",
-    "category": "tunnel",
-    "artRaw": "Tunnelwartung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "U-Strab Tunnel Kaiserstraße/ Karl-Friedrich-Straße",
-    "notes": null,
-    "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-07-01",
-    "endDate": "2027-08-31",
-    "point": [
-      8.404611,
-      49.009561
-    ],
-    "extentPoints": [
-      [
-        8.38546,
-        49.01048
-      ],
-      [
-        8.38847,
-        49.01034
-      ],
-      [
-        8.39185,
-        49.01016
-      ],
-      [
-        8.39484,
-        49.01
-      ],
-      [
-        8.39785,
-        49.00985
-      ],
-      [
-        8.40125,
-        49.00967
-      ],
-      [
-        8.40383,
-        49.00926
-      ],
-      [
-        8.4036,
-        49.00703
-      ],
-      [
-        8.40336,
-        49.00479
-      ],
-      [
-        8.40313,
-        49.00255
-      ],
-      [
-        8.40295,
-        49.00065
-      ],
-      [
-        8.40646,
-        49.00944
-      ],
-      [
-        8.40971,
-        49.00931
-      ],
-      [
-        8.41296,
-        49.00917
-      ],
-      [
-        8.4162,
-        49.00904
-      ],
-      [
-        8.41904,
-        49.00857
-      ],
-      [
-        8.42209,
-        49.008
-      ]
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-18T23:00:00Z"
@@ -8724,6 +8608,80 @@
     "lastModified": "2026-11-26T23:00:00Z"
   },
   {
+    "id": "2026V7730",
+    "phase": "upcoming",
+    "category": "green-maintenance",
+    "artRaw": "Grünpflegearbeiten",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Karlsruhe",
+    "location": "B10 zw. Elfmorgenbruch und Grötzingen",
+    "notes": "Arbeitsstelle im Mittelstreifen",
+    "cause": "Gartenbauamt",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "point": [
+      8.474415,
+      49.013086
+    ],
+    "extentPoints": [
+      [
+        8.45776,
+        49.0189
+      ],
+      [
+        8.46051,
+        49.01808
+      ],
+      [
+        8.46326,
+        49.01727
+      ],
+      [
+        8.46598,
+        49.01636
+      ],
+      [
+        8.46867,
+        49.01535
+      ],
+      [
+        8.47136,
+        49.01435
+      ],
+      [
+        8.47377,
+        49.01335
+      ],
+      [
+        8.47619,
+        49.01235
+      ],
+      [
+        8.47852,
+        49.01104
+      ],
+      [
+        8.48086,
+        49.00973
+      ],
+      [
+        8.48299,
+        49.00844
+      ],
+      [
+        8.48522,
+        49.00722
+      ],
+      [
+        8.48779,
+        49.00642
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
     "id": "2026V7735",
     "phase": "upcoming",
     "category": "special-use",
@@ -8833,13 +8791,13 @@
     "notes": null,
     "cause": "Tiefbauamt",
     "startDate": "2026-12-04",
-    "endDate": "2026-12-15",
+    "endDate": "2026-12-14",
     "point": [
       8.339766,
       49.032282
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-09T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7841",
@@ -8852,14 +8810,14 @@
     "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
     "notes": "Keine Bautätigkeit",
     "cause": "Gartenbauamt",
-    "startDate": "2026-12-23",
-    "endDate": "2027-01-10",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-14",
     "point": [
       8.468602,
       48.956829
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7842",
@@ -8872,14 +8830,14 @@
     "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
     "notes": "1-streifige Verkehrsführung mit Lichtsignal",
     "cause": "Gartenbauamt",
-    "startDate": "2027-01-11",
-    "endDate": "2027-02-12",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-05",
     "point": [
       8.468556,
       48.956817
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7859",
@@ -9050,14 +9008,14 @@
     "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
     "notes": null,
     "cause": "Tiefbauamt",
-    "startDate": "2026-12-11",
+    "startDate": "2026-12-14",
     "endDate": "2026-12-21",
     "point": [
       8.396955,
       48.989821
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-06T23:00:00Z"
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7908",
@@ -9244,6 +9202,200 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": ""
+  },
+  {
+    "id": "2026V7995",
+    "phase": "upcoming",
+    "category": "stop-rebuild",
+    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Neckarstraße zw. Neckarplatz und Dreisamstraße",
+    "notes": null,
+    "cause": "Tiefbauamt",
+    "startDate": "2027-06-07",
+    "endDate": "2027-07-30",
+    "point": [
+      8.394113,
+      48.987413
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V7996",
+    "phase": "upcoming",
+    "category": "stop-rebuild",
+    "artRaw": "Haltestellenumbau mit Straßenumgestaltung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Neckarstraße zw. Dreisamstraße und Neckarplatz",
+    "notes": null,
+    "cause": "Tiefbauamt",
+    "startDate": "2027-04-05",
+    "endDate": "2027-06-06",
+    "point": [
+      8.394243,
+      48.987395
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V7997",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Georg-Friedrich-Straße zw. Haid-und-Neu-Straße und Durlacher Allee",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-12-11",
+    "endDate": "2027-03-05",
+    "point": [
+      8.423435,
+      49.009742
+    ],
+    "extentPoints": [
+      [
+        8.42311,
+        49.01101
+      ],
+      [
+        8.42342,
+        49.00967
+      ],
+      [
+        8.42375,
+        49.00824
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8012",
+    "phase": "active",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfalzstraße zw. Kirschstraße und Krämerstraße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-23",
+    "point": [
+      8.3357,
+      49.004645
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8013",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Starckstraße zw. Lameystraße und Siemensallee, Rheinbrückenstraße zw. Borsigstraße und Starckstraße, Rheinstraße zw. Lameyplatz und Strackstraße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-28",
+    "point": [
+      8.353505,
+      49.016929
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8014",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Starckstraße zw. Lameystraße und Siemensallee, Rheinbrückenstraße zw. Borsigstraße und Starckstraße, Rheinstraße zw. Lameyplatz und Strackstraße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-03-29",
+    "endDate": "2027-05-14",
+    "point": [
+      8.353501,
+      49.016664
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8017",
+    "phase": "active",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
+    "notes": "Abwicklung in drei Bauabschnitten",
+    "cause": "Tiefbauamt",
+    "startDate": "2026-09-23",
+    "endDate": "2026-12-17",
+    "point": [
+      8.458497,
+      49.002912
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8018",
+    "phase": "upcoming",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "none",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
+    "notes": "Winterpause keine Bautätigkeiten",
+    "cause": "Tiefbauamt",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-11",
+    "point": [
+      8.458497,
+      49.002912
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
+  },
+  {
+    "id": "2026V8019",
+    "phase": "upcoming",
+    "category": "road-construction",
+    "artRaw": "Straßenbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
+    "notes": null,
+    "cause": "Tiefbauamt",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-29",
+    "point": [
+      8.458497,
+      49.002912
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "30013",
@@ -9606,6 +9758,18 @@
     ],
     "extentPoints": [
       [
+        8.28573,
+        48.95973
+      ],
+      [
+        8.28394,
+        48.96043
+      ],
+      [
+        8.28251,
+        48.95944
+      ],
+      [
         8.29028,
         48.95964
       ],
@@ -9624,18 +9788,6 @@
       [
         8.3029,
         48.96693
-      ],
-      [
-        8.28573,
-        48.95973
-      ],
-      [
-        8.28394,
-        48.96043
-      ],
-      [
-        8.28251,
-        48.95944
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -10512,6 +10664,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-12-03T09:10:12Z"
+  },
+  {
+    "id": "40000",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Gustav-Laforsch-Str. 38",
+    "notes": "Gehweg gesperrt, Fahrbahn verengt",
+    "cause": "Privat",
+    "startDate": "2025-01-09",
+    "endDate": "2027-02-28",
+    "point": [
+      8.528365,
+      49.100909
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2025-01-09T12:29:13Z"
   },
   {
     "id": "40009",
@@ -11601,7 +11773,7 @@
     "notes": "Hochbau mit Kran, Gehweg gesperrt und Fahrbahn verengt.",
     "cause": "Privat",
     "startDate": "2026-10-01",
-    "endDate": "2026-12-31",
+    "endDate": "2027-02-28",
     "point": [
       8.396735,
       48.989779
@@ -12221,13 +12393,13 @@
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "obstruction",
-    "siteType": null,
+    "siteType": "mobile",
     "municipality": "Baden-Baden",
     "location": "Sophienstraße 14 (Hotel am Sophienpark)",
     "notes": "Gehweg gesperrt, bitte andere Gehwegseite benutzen",
     "cause": "Privat",
     "startDate": "2025-01-08",
-    "endDate": "2026-12-18",
+    "endDate": "2027-07-31",
     "point": [
       8.240875,
       48.761291
