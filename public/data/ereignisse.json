@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:43:10.683Z",
+  "generatedAt": "2026-12-14T05:57:24.695Z",
   "events": [
     {
       "kind": "changed",
@@ -1265,36 +1265,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V6248:2026-12-19:14",
-      "announcedOn": "2026-12-05",
-      "siteId": "2026V6248",
-      "point": [
-        8.371637,
-        48.997317
-      ],
-      "extentPoints": [
-        [
-          8.36764,
-          49.00141
-        ],
-        [
-          8.36895,
-          49.00018
-        ],
-        [
-          8.37492,
-          48.99407
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-19",
-      "endDate": "2027-01-17",
-      "municipality": "Karlsruhe",
-      "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2026V6640:2026-12-10:1",
       "announcedOn": "2026-12-09",
       "siteId": "2026V6640",
@@ -1451,6 +1421,22 @@
       "endDate": "2026-12-14",
       "municipality": "Karlsruhe",
       "location": "Schlossbergstraße zw. Steinkreuzstraße und Schwimmbad",
+      "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7735:2026-12-15:1",
+      "announcedOn": "2026-12-14",
+      "siteId": "2026V7735",
+      "point": [
+        8.444611,
+        49.005527
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "municipality": "Karlsruhe",
+      "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
       "reminderLeadDays": 1
     },
     {
