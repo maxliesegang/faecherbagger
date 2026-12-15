@@ -4607,7 +4607,7 @@
   },
   {
     "id": "2026V3655",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "bridge",
     "artRaw": "Brückenbau",
     "closure": "obstruction",
@@ -5551,7 +5551,7 @@
     "notes": "Arbeitsstellen in den Gehwegen, Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-08-10",
-    "endDate": "2026-12-31",
+    "endDate": "2027-06-30",
     "point": [
       8.404953,
       48.976327
@@ -5583,53 +5583,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-20T22:00:00Z"
-  },
-  {
-    "id": "2026V4991",
-    "phase": "upcoming",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Herrenalber Straße",
-    "notes": "Aufteilung nicht vorgenommen, Arbeitsstelle im Geh-, und Radwegbereich",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-01-01",
-    "endDate": "2027-06-30",
-    "point": [
-      8.405203,
-      48.975781
-    ],
-    "extentPoints": [
-      [
-        8.40343,
-        48.97306
-      ],
-      [
-        8.40295,
-        48.97973
-      ],
-      [
-        8.40477,
-        48.97164
-      ],
-      [
-        8.40483,
-        48.97478
-      ],
-      [
-        8.40404,
-        48.97855
-      ],
-      [
-        8.40472,
-        48.9772
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-09T22:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V4992",
@@ -7699,7 +7653,7 @@
   },
   {
     "id": "2026V7403",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "green-maintenance",
     "artRaw": "Grünpflegearbeiten",
     "closure": "obstruction",
@@ -8568,100 +8522,6 @@
     "lastModified": "2026-11-26T23:00:00Z"
   },
   {
-    "id": "2026V7730",
-    "phase": "active",
-    "category": "green-maintenance",
-    "artRaw": "Grünpflegearbeiten",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Karlsruhe",
-    "location": "B10 zw. Elfmorgenbruch und Grötzingen",
-    "notes": "Arbeitsstelle im Mittelstreifen",
-    "cause": "Gartenbauamt",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "point": [
-      8.474415,
-      49.013086
-    ],
-    "extentPoints": [
-      [
-        8.45776,
-        49.0189
-      ],
-      [
-        8.46051,
-        49.01808
-      ],
-      [
-        8.46326,
-        49.01727
-      ],
-      [
-        8.46598,
-        49.01636
-      ],
-      [
-        8.46867,
-        49.01535
-      ],
-      [
-        8.47136,
-        49.01435
-      ],
-      [
-        8.47377,
-        49.01335
-      ],
-      [
-        8.47619,
-        49.01235
-      ],
-      [
-        8.47852,
-        49.01104
-      ],
-      [
-        8.48086,
-        49.00973
-      ],
-      [
-        8.48299,
-        49.00844
-      ],
-      [
-        8.48522,
-        49.00722
-      ],
-      [
-        8.48779,
-        49.00642
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
-  },
-  {
-    "id": "2026V7735",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Karlsruhe",
-    "location": "Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz",
-    "notes": "1-streifige Verkehrsführung",
-    "cause": "Privat",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "point": [
-      8.444611,
-      49.005527
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-29T23:00:00Z"
-  },
-  {
     "id": "2026V7788",
     "phase": "active",
     "category": "bridge",
@@ -8677,26 +8537,6 @@
     "point": [
       8.33208,
       49.029319
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-09T23:00:00Z"
-  },
-  {
-    "id": "2026V7790",
-    "phase": "active",
-    "category": "bridge",
-    "artRaw": "Brückenbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Durlacher Allee Brücke über die A5",
-    "notes": "vs. 1 Tag",
-    "cause": "Tiefbauamt",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-15",
-    "point": [
-      8.450342,
-      49.002839
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-09T23:00:00Z"
@@ -9185,7 +9025,7 @@
   },
   {
     "id": "2026V7997",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
     "closure": "obstruction",
@@ -9194,7 +9034,7 @@
     "location": "Georg-Friedrich-Straße zw. Haid-und-Neu-Straße und Durlacher Allee",
     "notes": null,
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-11",
+    "startDate": "2027-01-11",
     "endDate": "2027-03-05",
     "point": [
       8.423435,
@@ -9215,7 +9055,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V8012",
@@ -9433,6 +9273,64 @@
     "point": [
       8.431639,
       49.01112
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8044",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Ostmarkstraße zw. Fiduciastraße und Westmerkstraße",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-14",
+    "endDate": "2027-05-31",
+    "point": [
+      8.449031,
+      48.993034
+    ],
+    "extentPoints": [
+      [
+        8.44904,
+        48.99304
+      ],
+      [
+        8.45128,
+        48.99184
+      ],
+      [
+        8.45481,
+        48.99039
+      ],
+      [
+        8.45789,
+        48.98952
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8054",
+    "phase": "upcoming",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Alter Schlachthof 4",
+    "notes": "Kabelverlegung im Geh- und Radwegbereich mit Vollsperrung, Straßenquerung = lokale Engstelle",
+    "cause": "Telekommunikation",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-29",
+    "point": [
+      8.430317,
+      49.003918
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-14T23:00:00Z"

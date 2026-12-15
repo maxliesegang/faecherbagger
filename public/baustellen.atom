@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-15T12:17:27.610Z</updated>
+    <updated>2026-12-15T23:58:14.077Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -30,6 +30,18 @@ Quelle: Stadt Karlsruhe]]></summary>
         <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
 Zeitraum: 19.10.2026 – 26.02.2027
 Hinweis: Abwicklung in mehreren Bauabschnitten
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Rastatter Straße 1 bis 103 – Karlsruhe]]></title>
+        <id>faecherbagger:2026V4990:2026-12-14T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4990"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 10.08.2026 – 30.06.2027
+Hinweis: Arbeitsstellen in den Gehwegen, Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
@@ -94,6 +106,17 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Geplant: Georg-Friedrich-Straße zw. Haid-und-Neu-Straße und Durlacher Allee – Karlsruhe]]></title>
+        <id>faecherbagger:2026V7997:2026-12-14T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7997"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 11.01.2027 – 05.03.2027
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Geplant: Böhmerwaldstr.12 – Karlsruhe]]></title>
         <id>faecherbagger:2026V8021:2026-12-14T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8021"/>
@@ -150,6 +173,29 @@ Hinweis: Tullastraße in Fahrtrichtung Süden gesperrt, Rintheimer Straße Fahrt
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Ostmarkstraße zw. Fiduciastraße und Westmerkstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V8044:2026-12-14T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8044"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 14.12.2026 – 31.05.2027
+Verantwortlich: Telekommunikation
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Alter Schlachthof 4 – Karlsruhe]]></title>
+        <id>faecherbagger:2026V8054:2026-12-14T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8054"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
+Zeitraum: 11.01.2027 – 29.01.2027
+Hinweis: Kabelverlegung im Geh- und Radwegbereich mit Vollsperrung, Straßenquerung = lokale Engstelle
+Verantwortlich: Telekommunikation
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Weiherfeld Gebietsausbau – Karlsruhe]]></title>
@@ -234,18 +280,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Kraneinsatz" term="crane"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: B10 zw. Elfmorgenbruch und Grötzingen – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7730:2026-12-13T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7730"/>
-        <updated>2026-12-13T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Grünpflege · Mit Behinderung
-Zeitraum: 15.12.2026 – 15.12.2026
-Hinweis: Arbeitsstelle im Mittelstreifen
-Verantwortlich: Gartenbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Grünpflege" term="green-maintenance"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7841:2026-12-13T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7841"/>
@@ -301,17 +335,6 @@ Zeitraum: 05.04.2027 – 06.06.2027
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Haltestellenumbau" term="stop-rebuild"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Georg-Friedrich-Straße zw. Haid-und-Neu-Straße und Durlacher Allee – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7997:2026-12-13T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7997"/>
-        <updated>2026-12-13T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 11.12.2026 – 05.03.2027
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Pfalzstraße zw. Kirschstraße und Krämerstraße – Karlsruhe]]></title>
@@ -447,18 +470,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <updated>2026-12-09T23:00:00.000Z</updated>
         <summary type="html"><![CDATA[Aktuell · Brückenbau · Mit Behinderung
 Zeitraum: 14.12.2026 – 18.12.2026
-Hinweis: vs. 1 Tag
-Verantwortlich: Tiefbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Brückenbau" term="bridge"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Durlacher Allee Brücke über die A5 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7790:2026-12-09T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7790"/>
-        <updated>2026-12-09T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Brückenbau · Mit Behinderung
-Zeitraum: 14.12.2026 – 15.12.2026
 Hinweis: vs. 1 Tag
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
@@ -844,11 +855,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: K9657/ Südtangente zw. AS 5 und AS 6 – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: K9657/ Südtangente zw. AS 5 und AS 6 – Karlsruhe]]></title>
         <id>faecherbagger:2026V7403:2026-12-03T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7403"/>
         <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Grünpflege · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Grünpflege · Mit Behinderung
 Zeitraum: 16.12.2026 – 16.12.2026
 Hinweis: lokale 1-streifige Verkehrsführung in Fahrtrichtung Landau
 Verantwortlich: Gartenbauamt
@@ -1299,18 +1310,6 @@ Hinweis: Kabelzugarbeiten, lokale Arbeitsstelle im Geh-, und Radwegbereich
 Verantwortlich: Telekommunikation
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Elfmorgenbruchstraße zw. Am Großmarkt und XXXLutz – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7735:2026-11-29T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7735"/>
-        <updated>2026-11-29T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
-Zeitraum: 15.12.2026 – 15.12.2026
-Hinweis: 1-streifige Verkehrsführung
-Verantwortlich: Privat
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Auweg 7, 11, 13, 24 – Bruchsal]]></title>
@@ -3862,18 +3861,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Rastatter Straße 1 bis 103 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V4990:2026-10-20T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4990"/>
-        <updated>2026-10-20T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 10.08.2026 – 31.12.2026
-Hinweis: Arbeitsstellen in den Gehwegen, Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Lärchenweg zw. Fichtenweg und Donauschwabenstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V2416:2026-10-19T22:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V2416"/>
@@ -4987,18 +4974,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Herrenalber Straße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V4991:2026-08-09T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4991"/>
-        <updated>2026-08-09T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 01.01.2027 – 30.06.2027
-Hinweis: Aufteilung nicht vorgenommen, Arbeitsstelle im Geh-, und Radwegbereich
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Dossentalstraße 5 – Bruchsal]]></title>
         <id>faecherbagger:40149:2026-08-05T10:30:33Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40149"/>
@@ -5110,11 +5085,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Straßenbau" term="road-construction"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V3655:2026-07-19T22:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3655"/>
         <updated>2026-07-19T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Brückenbau · Mit Behinderung
+        <summary type="html"><![CDATA[Aktuell · Brückenbau · Mit Behinderung
 Zeitraum: 16.12.2026 – 31.03.2027
 Hinweis: 2 Behelfsfahrstreifen im Baustellenbereich
 Verantwortlich: Land Baden - Württemberg
