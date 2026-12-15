@@ -4297,13 +4297,13 @@
     "notes": "Abwicklung in mehreren Bauabschnitten",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-10-19",
-    "endDate": "2026-12-31",
+    "endDate": "2027-02-26",
     "point": [
       8.476246,
       48.994484
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-12T22:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V3250",
@@ -5632,6 +5632,26 @@
     "lastModified": "2026-08-09T22:00:00Z"
   },
   {
+    "id": "2026V4992",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Parkplatz zw. Rastatterstraße Nr. 1 und Nr. 19",
+    "notes": "Baustelleneinrichtungs- und Lagerfläche, Parkplatz teilweise gesperrt",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-07-02",
+    "endDate": "2027-06-30",
+    "point": [
+      8.403658,
+      48.979458
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
     "id": "2026V5185",
     "phase": "upcoming",
     "category": "power-telecom",
@@ -5844,26 +5864,6 @@
     "lastModified": "2026-12-06T23:00:00Z"
   },
   {
-    "id": "2026V5495",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Albert-Schweitzer-Straße zw. Gustav-Heinemann-Allee und Bertha-von-Stuttner-Straße",
-    "notes": "1-streifige Verkehrsführung, Abwicklung in mehreren Bauabschnitten",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-01",
-    "endDate": "2026-12-14",
-    "point": [
-      8.447247,
-      49.045086
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
-  },
-  {
     "id": "2026V5515",
     "phase": "active",
     "category": "power-telecom",
@@ -5938,8 +5938,28 @@
     "lastModified": "2026-09-08T22:00:00Z"
   },
   {
-    "id": "2026V5666",
+    "id": "2026V5665",
     "phase": "active",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße",
+    "notes": "geänderte 1-streifige Verkehrsführung, Bauzeit vs. 4 Wochen",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-10-12",
+    "endDate": "2026-12-22",
+    "point": [
+      8.403946,
+      49.003965
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V5666",
+    "phase": "upcoming",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
     "closure": "obstruction",
@@ -5948,14 +5968,14 @@
     "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße",
     "notes": "geänderte 1-streifige Verkehrsführung, Bauzeit vs 5 Wochen",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-14",
-    "endDate": "2027-01-31",
+    "startDate": "2026-12-22",
+    "endDate": "2027-02-05",
     "point": [
       8.404711,
       49.003936
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V5667",
@@ -5968,14 +5988,14 @@
     "location": "Baumeisterstraße zw. Finterstraße und Ettlinger Straße",
     "notes": "1-streifige Verkehrsführung, Bauzeit vs 5 Tage",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-02-01",
+    "startDate": "2027-02-06",
     "endDate": "2027-02-12",
     "point": [
       8.404419,
       49.003883
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V5680",
@@ -6182,26 +6202,6 @@
     "lastModified": "2026-09-09T22:00:00Z"
   },
   {
-    "id": "2026V5761",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Haid-und-Neu-Straße zw. Tullastraße und Helmertstraße",
-    "notes": "Arbeitsstelle im Gehwegbereich, Fußgängerführung über Radweg und Parkstreifen, Ausleitung Radfahrer auf Fahrstreifen",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-09",
-    "endDate": "2027-12-11",
-    "point": [
-      8.431945,
-      49.014192
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-29T23:00:00Z"
-  },
-  {
     "id": "2026V5794",
     "phase": "active",
     "category": "power-telecom",
@@ -6392,26 +6392,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-02T23:00:00Z"
-  },
-  {
-    "id": "2026V6460",
-    "phase": "upcoming",
-    "category": "rail",
-    "artRaw": "Gleisbau",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Tullastraße zw. Haid-und-Neu-Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße",
-    "notes": null,
-    "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-03-30",
-    "endDate": "2027-05-15",
-    "point": [
-      8.431713,
-      49.011495
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-13T22:00:00Z"
   },
   {
     "id": "2026V6510",
@@ -8266,26 +8246,6 @@
     "lastModified": "2026-12-09T23:00:00Z"
   },
   {
-    "id": "2026V7549",
-    "phase": "active",
-    "category": "crane",
-    "artRaw": "Kraneinsatz",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Schlossbergstraße zw. Steinkreuzstraße und Schwimmbad",
-    "notes": "vs. 9:00 Uhr - 12:00 Uhr",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "point": [
-      8.453294,
-      48.97387
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-22T23:00:00Z"
-  },
-  {
     "id": "2026V7553",
     "phase": "upcoming",
     "category": "rail",
@@ -8320,7 +8280,7 @@
     "phase": "upcoming",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
+    "closure": "none",
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Mahlbergstraße zw. Hellbergstraße und Mahlbergstraße",
@@ -8333,7 +8293,7 @@
       48.991339
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-23T23:00:00Z"
+    "lastModified": "2026-12-14T23:00:00Z"
   },
   {
     "id": "2026V7573",
@@ -8609,7 +8569,7 @@
   },
   {
     "id": "2026V7730",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "green-maintenance",
     "artRaw": "Grünpflegearbeiten",
     "closure": "obstruction",
@@ -8683,7 +8643,7 @@
   },
   {
     "id": "2026V7735",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "obstruction",
@@ -8778,26 +8738,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-01T23:00:00Z"
-  },
-  {
-    "id": "2026V7801",
-    "phase": "active",
-    "category": "road-maintenance",
-    "artRaw": "Straßenunterhaltung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Östliche Rheinbrückenstraße zw Herweghstraße und Schulstraße",
-    "notes": null,
-    "cause": "Tiefbauamt",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-14",
-    "point": [
-      8.339766,
-      49.032282
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V7841",
@@ -9398,6 +9338,106 @@
     "lastModified": "2026-12-13T23:00:00Z"
   },
   {
+    "id": "2026V8021",
+    "phase": "upcoming",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Böhmerwaldstr.12",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "point": [
+      8.474661,
+      48.953601
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8035",
+    "phase": "upcoming",
+    "category": "rail",
+    "artRaw": "Gleisbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße",
+    "notes": null,
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-29",
+    "point": [
+      8.431625,
+      49.011563
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8036",
+    "phase": "upcoming",
+    "category": "rail",
+    "artRaw": "Gleisbau",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße",
+    "notes": "Sperrung Tullastraße nach Norden, 1 Fahrstreifen nach Süden. Rintheimer Straße Richtung Westen Sackgasse mit Kopfwender",
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2027-03-29",
+    "endDate": "2027-04-25",
+    "point": [
+      8.431737,
+      49.01157
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8037",
+    "phase": "upcoming",
+    "category": "rail",
+    "artRaw": "Gleisbau",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße",
+    "notes": "Tullastraße je ein Fahrstreifen nach Norden und nach Süden, Rinheimer Straße aus beiden Richtungen nur rechts in die Tullastraße einbiegen möglich",
+    "cause": "Verkehrsbetriebe Karlsruhe",
+    "startDate": "2027-04-26",
+    "endDate": "2027-05-14",
+    "point": [
+      8.432053,
+      49.011542
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8038",
+    "phase": "upcoming",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Rintheimer Straße zw. Humboldtstraße und Tullastraße, Tullastraße zw.Rintheimer Straße und Essenweinstraße",
+    "notes": "Tullastraße in Fahrtrichtung Süden gesperrt, Rintheimer Straße Fahrtrichtung Osten gesperrt, Fahrtrichtung Westen Linksabbiegen in Tullastraße gesperrt",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-05-15",
+    "endDate": "2027-06-04",
+    "point": [
+      8.431639,
+      49.01112
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
     "id": "30013",
     "phase": "active",
     "category": "power-telecom",
@@ -9758,18 +9798,6 @@
     ],
     "extentPoints": [
       [
-        8.28573,
-        48.95973
-      ],
-      [
-        8.28394,
-        48.96043
-      ],
-      [
-        8.28251,
-        48.95944
-      ],
-      [
         8.29028,
         48.95964
       ],
@@ -9788,6 +9816,18 @@
       [
         8.3029,
         48.96693
+      ],
+      [
+        8.28573,
+        48.95973
+      ],
+      [
+        8.28394,
+        48.96043
+      ],
+      [
+        8.28251,
+        48.95944
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -10666,6 +10706,46 @@
     "lastModified": "2026-12-03T09:10:12Z"
   },
   {
+    "id": "30301",
+    "phase": "active",
+    "category": "bridge",
+    "artRaw": "Brückenbau",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Neutharder Straße 22",
+    "notes": "Fahrbahn verengt, Restbreite > 3,05 m.",
+    "cause": "Privat",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-23",
+    "point": [
+      8.527538,
+      49.109204
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-12-11T11:39:08Z"
+  },
+  {
+    "id": "30302",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Schönbornstraße 35",
+    "notes": "Fahrbahn/Gehweg für Radverkehr frei - jeweils eingeengt,",
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-14",
+    "endDate": "2027-01-14",
+    "point": [
+      8.601196,
+      49.131166
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-12-11T11:40:43Z"
+  },
+  {
     "id": "40000",
     "phase": "active",
     "category": "special-use",
@@ -11127,13 +11207,53 @@
     "notes": null,
     "cause": "Privat",
     "startDate": "2026-12-07",
-    "endDate": "2026-12-22",
+    "endDate": "2027-01-22",
     "point": [
       8.299696,
       48.963213
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2026-12-01T15:56:43Z"
+  },
+  {
+    "id": "40090",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Kreuzstraße 12",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-16",
+    "point": [
+      8.309113,
+      48.973169
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-09T10:25:45Z"
+  },
+  {
+    "id": "40091",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Rheinstetten",
+    "location": "Am Rain 21",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-15",
+    "endDate": "2027-04-01",
+    "point": [
+      8.284949,
+      48.961871
+    ],
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-12-10T16:22:55Z"
   },
   {
     "id": "40096",
@@ -11366,26 +11486,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-07-29T08:55:30Z"
-  },
-  {
-    "id": "40148",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Föhrenweg 7",
-    "notes": "Kranaufstellung und dadurch Gehwegsperrung sowie halbseitige Straßensperrung",
-    "cause": "Privat",
-    "startDate": "2026-09-21",
-    "endDate": "2026-12-14",
-    "point": [
-      8.468137,
-      49.097856
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-08-10T05:34:27Z"
   },
   {
     "id": "40149",
@@ -11870,26 +11970,6 @@
     ],
     "source": "Stadt Rastatt",
     "lastModified": "2026-09-17T05:12:51Z"
-  },
-  {
-    "id": "40240",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Törlesstraße 9",
-    "notes": "Fahrbahn verengt.",
-    "cause": "Privat",
-    "startDate": "2026-10-30",
-    "endDate": "2026-12-14",
-    "point": [
-      8.644202,
-      49.103009
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-10-26T07:44:31Z"
   },
   {
     "id": "40241",
