@@ -3647,8 +3647,8 @@
     "startDate": "2027-03-15",
     "endDate": "2027-08-20",
     "point": [
-      8.371027,
-      49.012083
+      8.370935,
+      49.012088
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-13T23:00:00Z"
@@ -4087,13 +4087,13 @@
     "notes": "Griesbachstraße = Fahrtrichtung Junker-und-Ruh-Straße offen",
     "cause": "Tiefbauamt",
     "startDate": "2026-11-17",
-    "endDate": "2026-12-18",
+    "endDate": "2027-02-28",
     "point": [
       8.368225,
       49.00079
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-12T23:00:00Z"
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V2801",
@@ -4106,14 +4106,14 @@
     "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
     "notes": "Griesbachstraße = Vollsperrung",
     "cause": "Tiefbauamt",
-    "startDate": "2027-01-18",
-    "endDate": "2027-02-14",
+    "startDate": "2027-03-01",
+    "endDate": "2027-04-18",
     "point": [
       8.368115,
       49.000808
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-30T22:00:00Z"
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V2813",
@@ -5372,7 +5372,7 @@
     "phase": "upcoming",
     "category": "power-telecom",
     "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
+    "closure": "none",
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Edgar von Gierke Straße, Siegfried-Kühn-Straße",
@@ -5385,7 +5385,7 @@
       49.001167
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-03T23:00:00Z"
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V4822",
@@ -8234,20 +8234,20 @@
     "phase": "upcoming",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
+    "closure": "full",
     "siteType": null,
     "municipality": "Karlsruhe",
     "location": "Mahlbergstraße zw. Hellbergstraße und Mahlbergstraße",
     "notes": null,
     "cause": "Privat",
-    "startDate": "2027-01-13",
-    "endDate": "2027-01-14",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-15",
     "point": [
       8.351015,
       48.991339
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-14T23:00:00Z"
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V7573",
@@ -8426,6 +8426,48 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
+    "id": "2026V7631",
+    "phase": "upcoming",
+    "category": "green-maintenance",
+    "artRaw": "Grünpflegearbeiten",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Karlsruhe",
+    "location": "B10 zw. AS 10 und AS 11, B10 Albhäuslebrücke (Nothaltebucht) und Rheinbrückenstraße",
+    "notes": "Arbeitsstelle im Geh-, und Radwegbereich = gesperrt",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2027-01-25",
+    "endDate": "2027-02-01",
+    "point": [
+      8.325447,
+      49.036636
+    ],
+    "extentPoints": [
+      [
+        8.32202,
+        49.03859
+      ],
+      [
+        8.32222,
+        49.03697
+      ],
+      [
+        8.32242,
+        49.03535
+      ],
+      [
+        8.32677,
+        49.03724
+      ],
+      [
+        8.32758,
+        49.03574
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V7641",
@@ -8738,6 +8780,248 @@
     "lastModified": "2026-12-03T23:00:00Z"
   },
   {
+    "id": "2026V7867",
+    "phase": "upcoming",
+    "category": "other",
+    "artRaw": "Bauwerksprüfung",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Karlsruhe",
+    "location": "B3 zw. Durlach und Grötzingen",
+    "notes": "Brückenprüfungen",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-29",
+    "point": [
+      8.460598,
+      48.988171
+    ],
+    "extentPoints": [
+      [
+        8.48931,
+        49.0122
+      ],
+      [
+        8.48793,
+        49.00815
+      ],
+      [
+        8.48618,
+        49.00476
+      ],
+      [
+        8.48138,
+        49.0017
+      ],
+      [
+        8.46142,
+        48.98316
+      ],
+      [
+        8.45574,
+        48.98417
+      ],
+      [
+        8.45053,
+        48.98549
+      ],
+      [
+        8.445,
+        48.9878
+      ],
+      [
+        8.43756,
+        48.97724
+      ],
+      [
+        8.441,
+        48.97394
+      ],
+      [
+        8.44586,
+        48.97138
+      ],
+      [
+        8.44475,
+        48.96723
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
+    "id": "2026V7868",
+    "phase": "upcoming",
+    "category": "other",
+    "artRaw": "Bauwerksprüfung",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Karlsruhe",
+    "location": "B10 zw. Rheinbrücke und AS 9",
+    "notes": "Brückenprüfungen",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-29",
+    "point": [
+      8.330846,
+      49.031727
+    ],
+    "extentPoints": [
+      [
+        8.30341,
+        49.03683
+      ],
+      [
+        8.30779,
+        49.03647
+      ],
+      [
+        8.31131,
+        49.03691
+      ],
+      [
+        8.31466,
+        49.03757
+      ],
+      [
+        8.31855,
+        49.03754
+      ],
+      [
+        8.32252,
+        49.03715
+      ],
+      [
+        8.32665,
+        49.03648
+      ],
+      [
+        8.32927,
+        49.0349
+      ],
+      [
+        8.33055,
+        49.03247
+      ],
+      [
+        8.33171,
+        49.02986
+      ],
+      [
+        8.33347,
+        49.02764
+      ],
+      [
+        8.33568,
+        49.02586
+      ],
+      [
+        8.33924,
+        49.02418
+      ],
+      [
+        8.34259,
+        49.02249
+      ],
+      [
+        8.34587,
+        49.02079
+      ],
+      [
+        8.34808,
+        49.01891
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
+    "id": "2026V7869",
+    "phase": "upcoming",
+    "category": "other",
+    "artRaw": "Bauwerksprüfung",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Karlsruhe",
+    "location": "B36 zw. Pulverhausstraße und Rheinstetten und B36 zw. Knielingen und Eggenstein",
+    "notes": "Brückenprüfungen",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-29",
+    "point": [
+      8.356008,
+      49.025738
+    ],
+    "extentPoints": [
+      [
+        8.40101,
+        49.0659
+      ],
+      [
+        8.39143,
+        49.06424
+      ],
+      [
+        8.38276,
+        49.06384
+      ],
+      [
+        8.37464,
+        49.06145
+      ],
+      [
+        8.36856,
+        49.0558
+      ],
+      [
+        8.36615,
+        49.04853
+      ],
+      [
+        8.36338,
+        49.04141
+      ],
+      [
+        8.34563,
+        49.00175
+      ],
+      [
+        8.34306,
+        48.99617
+      ],
+      [
+        8.33843,
+        48.99127
+      ],
+      [
+        8.33313,
+        48.98667
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
+    "id": "2026V7870",
+    "phase": "upcoming",
+    "category": "green-maintenance",
+    "artRaw": "Grünpflegearbeiten",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "B10 Albhäuslebrücke (Nothaltebucht) und Rheinbrückenstraße",
+    "notes": "Nothaltebucht auf der Albhäuslebrücke in Fahrtrichtung Landau = gesperrt und Rheinbrückenstraße Arbeitsstelle im Geh-, und Radwegbereich = gesperrt",
+    "cause": "Land Baden - Württemberg",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-16",
+    "point": [
+      8.326886,
+      49.036627
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
     "id": "2026V7879",
     "phase": "active",
     "category": "road-construction",
@@ -8922,6 +9206,52 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
+    "id": "2026V7915",
+    "phase": "upcoming",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Flughafenstr., Alter Postweg, Salbeiweg",
+    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-05-03",
+    "endDate": "2029-06-30",
+    "point": [
+      8.383701,
+      49.034162
+    ],
+    "extentPoints": [
+      [
+        8.38094,
+        49.03565
+      ],
+      [
+        8.38239,
+        49.03452
+      ],
+      [
+        8.38407,
+        49.03371
+      ],
+      [
+        8.3855,
+        49.03272
+      ],
+      [
+        8.38186,
+        49.03689
+      ],
+      [
+        8.38697,
+        49.03177
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "2026V7925",
@@ -9198,6 +9528,26 @@
     "lastModified": "2026-12-14T23:00:00Z"
   },
   {
+    "id": "2026V8025",
+    "phase": "upcoming",
+    "category": "crane",
+    "artRaw": "Kraneinsatz",
+    "closure": "full",
+    "siteType": "stationary",
+    "municipality": "Karlsruhe",
+    "location": "Maria-Matheis-Straße zw. Dammerstockstraße und Bussardweg",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "point": [
+      8.401023,
+      48.983546
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
     "id": "2026V8035",
     "phase": "upcoming",
     "category": "rail",
@@ -9334,6 +9684,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-14T23:00:00Z"
+  },
+  {
+    "id": "2026V8064",
+    "phase": "upcoming",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Am Schulberg 7 (Unterführung) // Neureuter Hauptstraße 71a",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-22",
+    "point": [
+      8.370318,
+      49.047436
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
   },
   {
     "id": "30013",
@@ -9886,12 +10256,12 @@
     ],
     "extentPoints": [
       [
-        8.60517,
-        49.13523
+        8.6083,
+        49.13443
       ],
       [
-        8.60728,
-        49.13452
+        8.60517,
+        49.13523
       ]
     ],
     "source": "Stadt Bruchsal",
@@ -10131,7 +10501,7 @@
     "notes": null,
     "cause": "Telekommunikation",
     "startDate": "2026-11-16",
-    "endDate": "2026-12-18",
+    "endDate": "2027-01-29",
     "point": [
       8.306829,
       48.975218
@@ -10251,7 +10621,7 @@
     "notes": "Verkehrsregelung mittels Baustellenampel",
     "cause": "Tiefbau",
     "startDate": "2026-06-22",
-    "endDate": "2026-12-18",
+    "endDate": "2027-02-28",
     "point": [
       8.240824,
       48.762373
@@ -10488,6 +10858,26 @@
     "lastModified": "2026-09-16T12:26:24Z"
   },
   {
+    "id": "30282",
+    "phase": "active",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Luthergasse 4",
+    "notes": "Fahrbahn verengt.",
+    "cause": "Stadtwerke",
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17",
+    "point": [
+      8.644709,
+      49.102206
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-11-19T11:08:09Z"
+  },
+  {
     "id": "30289",
     "phase": "active",
     "category": "gas-water",
@@ -10523,13 +10913,13 @@
     "category": "bridge",
     "artRaw": "Brückenbau",
     "closure": "obstruction",
-    "siteType": null,
+    "siteType": "stationary",
     "municipality": "Bruchsal",
     "location": "Neutharder Straße 22",
     "notes": "Fahrbahn verengt, Restbreite > 3,05 m.",
     "cause": "Privat",
     "startDate": "2026-12-15",
-    "endDate": "2026-12-23",
+    "endDate": "2027-01-20",
     "point": [
       8.527538,
       49.109204
@@ -10619,7 +11009,7 @@
     "notes": null,
     "cause": "Privat",
     "startDate": "2024-12-01",
-    "endDate": "2026-12-31",
+    "endDate": "2027-06-30",
     "point": [
       8.335072,
       48.97612
@@ -11828,6 +12218,26 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-10-27T08:22:38Z"
+  },
+  {
+    "id": "40242",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Schillerstraße 12",
+    "notes": "Gehweg gesperrt.",
+    "cause": "Privat",
+    "startDate": "2026-10-17",
+    "endDate": "2027-01-15",
+    "point": [
+      8.638782,
+      49.105698
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-10-29T06:34:33Z"
   },
   {
     "id": "40243",

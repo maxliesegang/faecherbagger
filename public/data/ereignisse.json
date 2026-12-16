@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:32:04.005Z",
+  "generatedAt": "2026-12-16T14:59:46.676Z",
   "events": [
     {
       "kind": "changed",
@@ -112,6 +112,40 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:2026V2800:2026-12-15T23:00:00Z",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V2800",
+      "point": [
+        8.368225,
+        49.00079
+      ],
+      "closure": "one-direction",
+      "startDate": "2026-11-17",
+      "endDate": "2027-02-28",
+      "municipality": "Karlsruhe",
+      "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
+      "previousClosure": "one-direction",
+      "previousStartDate": "2026-11-17"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V2801:2026-12-15T23:00:00Z",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V2801",
+      "point": [
+        8.368115,
+        49.000808
+      ],
+      "closure": "one-direction",
+      "startDate": "2027-03-01",
+      "endDate": "2027-04-18",
+      "municipality": "Karlsruhe",
+      "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
+      "previousClosure": "one-direction",
+      "previousStartDate": "2027-01-18"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:2026V3211:2026-12-14T23:00:00Z",
       "announcedOn": "2026-12-15",
       "siteId": "2026V3211",
@@ -153,6 +187,23 @@
       "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-08-25"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V4775:2026-12-15T23:00:00Z",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V4775",
+      "point": [
+        8.379292,
+        49.001167
+      ],
+      "closure": "none",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-27",
+      "municipality": "Karlsruhe",
+      "location": "Edgar von Gierke Straße, Siegfried-Kühn-Straße",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2027-01-13"
     },
     {
       "kind": "changed",
@@ -284,19 +335,19 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V7571:2026-12-14T23:00:00Z",
-      "announcedOn": "2026-12-15",
+      "signature": "changed:2026V7571:2026-12-15T23:00:00Z",
+      "announcedOn": "2026-12-16",
       "siteId": "2026V7571",
       "point": [
         8.351015,
         48.991339
       ],
-      "closure": "none",
-      "startDate": "2027-01-13",
-      "endDate": "2027-01-14",
+      "closure": "full",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-15",
       "municipality": "Karlsruhe",
       "location": "Mahlbergstraße zw. Hellbergstraße und Mahlbergstraße",
-      "previousClosure": "full",
+      "previousClosure": "none",
       "previousStartDate": "2027-01-13"
     },
     {
@@ -1088,6 +1139,306 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V7631",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7631",
+      "point": [
+        8.325447,
+        49.036636
+      ],
+      "extentPoints": [
+        [
+          8.32202,
+          49.03859
+        ],
+        [
+          8.32222,
+          49.03697
+        ],
+        [
+          8.32242,
+          49.03535
+        ],
+        [
+          8.32677,
+          49.03724
+        ],
+        [
+          8.32758,
+          49.03574
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-25",
+      "endDate": "2027-02-01",
+      "municipality": "Karlsruhe",
+      "location": "B10 zw. AS 10 und AS 11, B10 Albhäuslebrücke (Nothaltebucht) und Rheinbrückenstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7867",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7867",
+      "point": [
+        8.460598,
+        48.988171
+      ],
+      "extentPoints": [
+        [
+          8.48931,
+          49.0122
+        ],
+        [
+          8.48793,
+          49.00815
+        ],
+        [
+          8.48618,
+          49.00476
+        ],
+        [
+          8.48138,
+          49.0017
+        ],
+        [
+          8.46142,
+          48.98316
+        ],
+        [
+          8.45574,
+          48.98417
+        ],
+        [
+          8.45053,
+          48.98549
+        ],
+        [
+          8.445,
+          48.9878
+        ],
+        [
+          8.43756,
+          48.97724
+        ],
+        [
+          8.441,
+          48.97394
+        ],
+        [
+          8.44586,
+          48.97138
+        ],
+        [
+          8.44475,
+          48.96723
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "B3 zw. Durlach und Grötzingen"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7868",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7868",
+      "point": [
+        8.330846,
+        49.031727
+      ],
+      "extentPoints": [
+        [
+          8.30341,
+          49.03683
+        ],
+        [
+          8.30779,
+          49.03647
+        ],
+        [
+          8.31131,
+          49.03691
+        ],
+        [
+          8.31466,
+          49.03757
+        ],
+        [
+          8.31855,
+          49.03754
+        ],
+        [
+          8.32252,
+          49.03715
+        ],
+        [
+          8.32665,
+          49.03648
+        ],
+        [
+          8.32927,
+          49.0349
+        ],
+        [
+          8.33055,
+          49.03247
+        ],
+        [
+          8.33171,
+          49.02986
+        ],
+        [
+          8.33347,
+          49.02764
+        ],
+        [
+          8.33568,
+          49.02586
+        ],
+        [
+          8.33924,
+          49.02418
+        ],
+        [
+          8.34259,
+          49.02249
+        ],
+        [
+          8.34587,
+          49.02079
+        ],
+        [
+          8.34808,
+          49.01891
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "B10 zw. Rheinbrücke und AS 9"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7869",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7869",
+      "point": [
+        8.356008,
+        49.025738
+      ],
+      "extentPoints": [
+        [
+          8.40101,
+          49.0659
+        ],
+        [
+          8.39143,
+          49.06424
+        ],
+        [
+          8.38276,
+          49.06384
+        ],
+        [
+          8.37464,
+          49.06145
+        ],
+        [
+          8.36856,
+          49.0558
+        ],
+        [
+          8.36615,
+          49.04853
+        ],
+        [
+          8.36338,
+          49.04141
+        ],
+        [
+          8.34563,
+          49.00175
+        ],
+        [
+          8.34306,
+          48.99617
+        ],
+        [
+          8.33843,
+          48.99127
+        ],
+        [
+          8.33313,
+          48.98667
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "B36 zw. Pulverhausstraße und Rheinstetten und B36 zw. Knielingen und Eggenstein"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7870",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7870",
+      "point": [
+        8.326886,
+        49.036627
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-16",
+      "municipality": "Karlsruhe",
+      "location": "B10 Albhäuslebrücke (Nothaltebucht) und Rheinbrückenstraße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:2026V7915",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V7915",
+      "point": [
+        8.383701,
+        49.034162
+      ],
+      "extentPoints": [
+        [
+          8.38094,
+          49.03565
+        ],
+        [
+          8.38239,
+          49.03452
+        ],
+        [
+          8.38407,
+          49.03371
+        ],
+        [
+          8.3855,
+          49.03272
+        ],
+        [
+          8.38186,
+          49.03689
+        ],
+        [
+          8.38697,
+          49.03177
+        ]
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-05-03",
+      "endDate": "2029-06-30",
+      "municipality": "Karlsruhe",
+      "location": "Flughafenstr., Alter Postweg, Salbeiweg"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V7925",
       "announcedOn": "2026-12-08",
       "siteId": "2026V7925",
@@ -1268,6 +1619,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V8025",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V8025",
+      "point": [
+        8.401023,
+        48.983546
+      ],
+      "closure": "full",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-05",
+      "municipality": "Karlsruhe",
+      "location": "Maria-Matheis-Straße zw. Dammerstockstraße und Bussardweg"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V8035",
       "announcedOn": "2026-12-15",
       "siteId": "2026V8035",
@@ -1376,6 +1742,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V8064",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V8064",
+      "point": [
+        8.370318,
+        49.047436
+      ],
+      "closure": "full",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "municipality": "Karlsruhe",
+      "location": "Am Schulberg 7 (Unterführung) // Neureuter Hauptstraße 71a"
+    },
+    {
+      "kind": "new",
       "signature": "new:30129",
       "announcedOn": "2026-12-10",
       "siteId": "30129",
@@ -1406,18 +1787,18 @@
     },
     {
       "kind": "new",
-      "signature": "new:30301",
-      "announcedOn": "2026-12-15",
-      "siteId": "30301",
+      "signature": "new:30282",
+      "announcedOn": "2026-12-16",
+      "siteId": "30282",
       "point": [
-        8.527538,
-        49.109204
+        8.644709,
+        49.102206
       ],
       "closure": "obstruction",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-23",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-17",
       "municipality": "Bruchsal",
-      "location": "Neutharder Straße 22"
+      "location": "Luthergasse 4"
     },
     {
       "kind": "new",
@@ -1559,6 +1940,21 @@
       "endDate": "2026-12-17",
       "municipality": "Baden-Baden",
       "location": "Michaelstunnel"
+    },
+    {
+      "kind": "new",
+      "signature": "new:40242",
+      "announcedOn": "2026-12-16",
+      "siteId": "40242",
+      "point": [
+        8.638782,
+        49.105698
+      ],
+      "closure": "obstruction",
+      "startDate": "2026-10-17",
+      "endDate": "2027-01-15",
+      "municipality": "Bruchsal",
+      "location": "Schillerstraße 12"
     },
     {
       "kind": "new",
