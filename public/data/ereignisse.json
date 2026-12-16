@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:58:14.077Z",
+  "generatedAt": "2026-12-16T07:32:04.005Z",
   "events": [
     {
       "kind": "changed",
@@ -1481,6 +1481,87 @@
     },
     {
       "kind": "new",
+      "signature": "new:40146",
+      "announcedOn": "2026-12-16",
+      "siteId": "40146",
+      "point": [
+        8.23205,
+        48.757588
+      ],
+      "extentPoints": [
+        [
+          8.22941,
+          48.7689
+        ],
+        [
+          8.23052,
+          48.76755
+        ],
+        [
+          8.23078,
+          48.76594
+        ],
+        [
+          8.23093,
+          48.76425
+        ],
+        [
+          8.23109,
+          48.76255
+        ],
+        [
+          8.23125,
+          48.76086
+        ],
+        [
+          8.23152,
+          48.75928
+        ],
+        [
+          8.23194,
+          48.7578
+        ],
+        [
+          8.23283,
+          48.75644
+        ],
+        [
+          8.23428,
+          48.75518
+        ],
+        [
+          8.23596,
+          48.75423
+        ],
+        [
+          8.23815,
+          48.75357
+        ],
+        [
+          8.24039,
+          48.75331
+        ],
+        [
+          8.24283,
+          48.75322
+        ],
+        [
+          8.24521,
+          48.75318
+        ],
+        [
+          8.24741,
+          48.75277
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "municipality": "Baden-Baden",
+      "location": "Michaelstunnel"
+    },
+    {
+      "kind": "new",
       "signature": "new:40345",
       "announcedOn": "2026-12-09",
       "siteId": "40345",
@@ -1493,6 +1574,21 @@
       "endDate": "2026-12-17",
       "municipality": "Rastatt",
       "location": "76437 Rastatt, Franz-Philipp-Straße"
+    },
+    {
+      "kind": "new",
+      "signature": "new:40347",
+      "announcedOn": "2026-12-16",
+      "siteId": "40347",
+      "point": [
+        8.213519,
+        48.870634
+      ],
+      "closure": "full",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "municipality": "Rastatt",
+      "location": "76437 Rastatt, Brucknerstraße"
     },
     {
       "kind": "starts-soon",

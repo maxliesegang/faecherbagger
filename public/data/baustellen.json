@@ -9456,52 +9456,6 @@
     "lastModified": "2026-04-01T07:20:07Z"
   },
   {
-    "id": "30041",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "full",
-    "siteType": "mobile",
-    "municipality": "Rheinstetten",
-    "location": "Kirchplatz 3",
-    "notes": null,
-    "cause": "Telekommunikation",
-    "startDate": "2026-04-20",
-    "endDate": "2026-12-15",
-    "point": [
-      8.307745,
-      48.973347
-    ],
-    "extentPoints": [
-      [
-        8.30592,
-        48.97493
-      ],
-      [
-        8.30568,
-        48.97335
-      ],
-      [
-        8.30763,
-        48.9727
-      ],
-      [
-        8.3089,
-        48.97157
-      ],
-      [
-        8.31035,
-        48.97307
-      ],
-      [
-        8.30819,
-        48.97404
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-04-15T07:39:29Z"
-  },
-  {
     "id": "30048",
     "phase": "active",
     "category": "power-telecom",
@@ -10534,26 +10488,6 @@
     "lastModified": "2026-09-16T12:26:24Z"
   },
   {
-    "id": "30284",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Fritz-Erler-Straße in Höhe SEW-Parkhaus",
-    "notes": "Die Straße wird für Versorgungsanschlüsse gesperrt.\nEs kann nötig werden, am Parkkaus nur das abfahren nach rechts zu gestatten.",
-    "cause": "Privat",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-15",
-    "point": [
-      8.575393,
-      49.121948
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-11-23T12:50:19Z"
-  },
-  {
     "id": "30289",
     "phase": "active",
     "category": "gas-water",
@@ -10582,26 +10516,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-11-27T07:14:18Z"
-  },
-  {
-    "id": "30292",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Eschenweg 33 - 35",
-    "notes": "Wasserrohrbruch. Die halbe Fahrbahn und einseitig der Gehweg müssen gesperrt werden.",
-    "cause": "Stadtwerke",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-15",
-    "point": [
-      8.566806,
-      49.11199
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-12-03T09:10:12Z"
   },
   {
     "id": "30301",
@@ -10712,26 +10626,6 @@
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2025-03-27T14:25:12Z"
-  },
-  {
-    "id": "40031",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Seilersbahn 2 und 4",
-    "notes": "Gehweg gesperrt, Umleitung des Fußverkehrs über den Kapuzinergarten",
-    "cause": "Privat",
-    "startDate": "2026-03-02",
-    "endDate": "2026-12-15",
-    "point": [
-      8.601544,
-      49.12336
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-02-27T08:18:12Z"
   },
   {
     "id": "40032",
@@ -11154,26 +11048,6 @@
     "lastModified": "2026-12-10T16:22:55Z"
   },
   {
-    "id": "40096",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Hohe Eich 21-23",
-    "notes": "Halbseitige Straßensperrung sowie Einrichtung einer Halteverbotszone vor und ggü. der Baustelle",
-    "cause": "Privat",
-    "startDate": "2026-06-15",
-    "endDate": "2026-12-15",
-    "point": [
-      8.468411,
-      49.056943
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-06-11T05:34:41Z"
-  },
-  {
     "id": "40103",
     "phase": "active",
     "category": "special-use",
@@ -11386,6 +11260,92 @@
     "lastModified": "2026-07-29T08:55:30Z"
   },
   {
+    "id": "40146",
+    "phase": "active",
+    "category": "tunnel",
+    "artRaw": "Tunnelbau",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Baden-Baden",
+    "location": "Michaelstunnel",
+    "notes": "Nachtsperrung Zwischenreinigung: nachts von Mittwoch Abend (16.12.) bis Donnerstag Morgen (17.12.) zwischen 22:00 Uhr und 04:00 Uhr",
+    "cause": "Tiefbau",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-17",
+    "point": [
+      8.23205,
+      48.757588
+    ],
+    "extentPoints": [
+      [
+        8.22941,
+        48.7689
+      ],
+      [
+        8.23052,
+        48.76755
+      ],
+      [
+        8.23078,
+        48.76594
+      ],
+      [
+        8.23093,
+        48.76425
+      ],
+      [
+        8.23109,
+        48.76255
+      ],
+      [
+        8.23125,
+        48.76086
+      ],
+      [
+        8.23152,
+        48.75928
+      ],
+      [
+        8.23194,
+        48.7578
+      ],
+      [
+        8.23283,
+        48.75644
+      ],
+      [
+        8.23428,
+        48.75518
+      ],
+      [
+        8.23596,
+        48.75423
+      ],
+      [
+        8.23815,
+        48.75357
+      ],
+      [
+        8.24039,
+        48.75331
+      ],
+      [
+        8.24283,
+        48.75322
+      ],
+      [
+        8.24521,
+        48.75318
+      ],
+      [
+        8.24741,
+        48.75277
+      ]
+    ],
+    "source": "Stadt Baden-Baden",
+    "lastModified": "2026-04-15T13:28:21Z"
+  },
+  {
     "id": "40149",
     "phase": "active",
     "category": "special-use",
@@ -11584,26 +11544,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-09-09T05:43:09Z"
-  },
-  {
-    "id": "40180",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Bruchstraße",
-    "notes": "Gehwegsperrung und Einrichtung einer Halteverbotszone",
-    "cause": "Privat",
-    "startDate": "2026-11-15",
-    "endDate": "2026-12-15",
-    "point": [
-      8.509111,
-      49.091226
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-10-28T09:55:05Z"
   },
   {
     "id": "40182",
@@ -12244,6 +12184,26 @@
     ],
     "source": "Stadt Rastatt",
     "lastModified": "2026-12-07T06:24:54Z"
+  },
+  {
+    "id": "40347",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Rastatt",
+    "location": "76437 Rastatt, Brucknerstraße",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "point": [
+      8.213519,
+      48.870634
+    ],
+    "source": "Stadt Rastatt",
+    "lastModified": "2026-12-07T07:40:50Z"
   },
   {
     "id": "40447",
