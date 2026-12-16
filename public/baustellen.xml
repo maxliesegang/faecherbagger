@@ -4,7 +4,7 @@
         <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
         <link>https://maxliesegang.github.io/faecherbagger/</link>
         <description>Aktuelle und geplante Straßenbaustellen in der Region Karlsruhe.</description>
-        <lastBuildDate>Wed, 16 Dec 2026 14:59:46 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 22:48:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Fächerbagger</generator>
         <language>de</language>
@@ -43,6 +43,18 @@ Hinweis: Griesbachstraße = Vollsperrung
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></description>
             <category>Straßenbau</category>
+        </item>
+        <item>
+            <title><![CDATA[Aktuell: Rheinhafenstraße Kreuzungsbereich Kirschstraße – Karlsruhe]]></title>
+            <link>https://maxliesegang.github.io/faecherbagger/?baustelle=2026V4769</link>
+            <guid isPermaLink="false">faecherbagger:2026V4769:2026-12-15T23:00:00Z</guid>
+            <pubDate>Tue, 15 Dec 2026 23:00:00 GMT</pubDate>
+            <description><![CDATA[Aktuell · Fernwärme · Sperrung (1 Richtung)
+Zeitraum: 09.11.2026 – 05.02.2027
+Hinweis: Rheinhafenstraße = Zufahrt Kirschstraße gesperrt, Kirschstraße Ausfahrt Rheinhafenstraße = offen, Pfalzstraße = Sackgasse bis Kirschstraße
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></description>
+            <category>Fernwärme</category>
         </item>
         <item>
             <title><![CDATA[Geplant: Edgar von Gierke Straße, Siegfried-Kühn-Straße – Karlsruhe]]></title>
@@ -126,18 +138,6 @@ Hinweis: Nothaltebucht auf der Albhäuslebrücke in Fahrtrichtung Landau = gespe
 Verantwortlich: Land Baden - Württemberg
 Quelle: Stadt Karlsruhe]]></description>
             <category>Grünpflege</category>
-        </item>
-        <item>
-            <title><![CDATA[Geplant: Flughafenstr., Alter Postweg, Salbeiweg – Karlsruhe]]></title>
-            <link>https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7915</link>
-            <guid isPermaLink="false">faecherbagger:2026V7915:2026-12-15T23:00:00Z</guid>
-            <pubDate>Tue, 15 Dec 2026 23:00:00 GMT</pubDate>
-            <description><![CDATA[Geplant · Gas/Wasser · Mit Behinderung
-Zeitraum: 03.05.2027 – 30.06.2029
-Hinweis: Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></description>
-            <category>Gas/Wasser</category>
         </item>
         <item>
             <title><![CDATA[Geplant: Maria-Matheis-Straße zw. Dammerstockstraße und Bussardweg – Karlsruhe]]></title>
@@ -463,17 +463,6 @@ Zeitraum: 05.04.2027 – 06.06.2027
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></description>
             <category>Haltestellenumbau</category>
-        </item>
-        <item>
-            <title><![CDATA[Aktuell: Pfalzstraße zw. Kirschstraße und Krämerstraße – Karlsruhe]]></title>
-            <link>https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8012</link>
-            <guid isPermaLink="false">faecherbagger:2026V8012:2026-12-13T23:00:00Z</guid>
-            <pubDate>Sun, 13 Dec 2026 23:00:00 GMT</pubDate>
-            <description><![CDATA[Aktuell · Fernwärme · Vollsperrung
-Zeitraum: 11.12.2026 – 23.12.2026
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></description>
-            <category>Fernwärme</category>
         </item>
         <item>
             <title><![CDATA[Geplant: Starckstraße zw. Lameystraße und Siemensallee, Rheinbrückenstraße zw. Borsigstraße und Starckstraße, Rheinstraße zw. Lameyplatz und Strackstraße – Karlsruhe]]></title>

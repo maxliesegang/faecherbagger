@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:59:46.676Z",
+  "generatedAt": "2026-12-16T22:48:31.070Z",
   "events": [
     {
       "kind": "changed",
@@ -888,6 +888,21 @@
     },
     {
       "kind": "new",
+      "signature": "new:2026V4769",
+      "announcedOn": "2026-12-16",
+      "siteId": "2026V4769",
+      "point": [
+        8.33631,
+        49.004633
+      ],
+      "closure": "one-direction",
+      "startDate": "2026-11-09",
+      "endDate": "2027-02-05",
+      "municipality": "Karlsruhe",
+      "location": "Rheinhafenstraße Kreuzungsbereich Kirschstraße"
+    },
+    {
+      "kind": "new",
       "signature": "new:2026V4822",
       "announcedOn": "2026-12-14",
       "siteId": "2026V4822",
@@ -1398,47 +1413,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7915",
-      "announcedOn": "2026-12-16",
-      "siteId": "2026V7915",
-      "point": [
-        8.383701,
-        49.034162
-      ],
-      "extentPoints": [
-        [
-          8.38094,
-          49.03565
-        ],
-        [
-          8.38239,
-          49.03452
-        ],
-        [
-          8.38407,
-          49.03371
-        ],
-        [
-          8.3855,
-          49.03272
-        ],
-        [
-          8.38186,
-          49.03689
-        ],
-        [
-          8.38697,
-          49.03177
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-05-03",
-      "endDate": "2029-06-30",
-      "municipality": "Karlsruhe",
-      "location": "Flughafenstr., Alter Postweg, Salbeiweg"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V7925",
       "announcedOn": "2026-12-08",
       "siteId": "2026V7925",
@@ -1511,21 +1485,6 @@
       "endDate": "2027-06-06",
       "municipality": "Karlsruhe",
       "location": "Neckarstraße zw. Dreisamstraße und Neckarplatz"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8012",
-      "announcedOn": "2026-12-14",
-      "siteId": "2026V8012",
-      "point": [
-        8.3357,
-        49.004645
-      ],
-      "closure": "full",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-23",
-      "municipality": "Karlsruhe",
-      "location": "Pfalzstraße zw. Kirschstraße und Krämerstraße"
     },
     {
       "kind": "new",

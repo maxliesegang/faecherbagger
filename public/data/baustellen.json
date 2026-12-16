@@ -5348,6 +5348,26 @@
     "lastModified": "2026-11-04T23:00:00Z"
   },
   {
+    "id": "2026V4769",
+    "phase": "active",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "one-direction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Rheinhafenstraße Kreuzungsbereich Kirschstraße",
+    "notes": "Rheinhafenstraße = Zufahrt Kirschstraße gesperrt, Kirschstraße Ausfahrt Rheinhafenstraße = offen, Pfalzstraße = Sackgasse bis Kirschstraße",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-11-09",
+    "endDate": "2027-02-05",
+    "point": [
+      8.33631,
+      49.004633
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
     "id": "2026V4770",
     "phase": "active",
     "category": "district-heating",
@@ -9208,52 +9228,6 @@
     "lastModified": "2026-12-08T23:00:00Z"
   },
   {
-    "id": "2026V7915",
-    "phase": "upcoming",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Flughafenstr., Alter Postweg, Salbeiweg",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-05-03",
-    "endDate": "2029-06-30",
-    "point": [
-      8.383701,
-      49.034162
-    ],
-    "extentPoints": [
-      [
-        8.38094,
-        49.03565
-      ],
-      [
-        8.38239,
-        49.03452
-      ],
-      [
-        8.38407,
-        49.03371
-      ],
-      [
-        8.3855,
-        49.03272
-      ],
-      [
-        8.38186,
-        49.03689
-      ],
-      [
-        8.38697,
-        49.03177
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-15T23:00:00Z"
-  },
-  {
     "id": "2026V7925",
     "phase": "upcoming",
     "category": "district-heating",
@@ -9386,26 +9360,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-14T23:00:00Z"
-  },
-  {
-    "id": "2026V8012",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Pfalzstraße zw. Kirschstraße und Krämerstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-23",
-    "point": [
-      8.3357,
-      49.004645
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
   },
   {
     "id": "2026V8013",
