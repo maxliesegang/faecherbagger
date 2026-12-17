@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:43:21.416Z",
+  "generatedAt": "2026-12-17T20:05:09.206Z",
   "events": [
     {
       "kind": "changed",
@@ -75,6 +75,23 @@
       "location": "Weiherfeld Gebietsausbau",
       "previousClosure": "obstruction",
       "previousStartDate": "2025-09-08"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2025V3508:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2025V3508",
+      "point": [
+        8.407163,
+        49.008861
+      ],
+      "closure": "obstruction",
+      "startDate": "2025-07-01",
+      "endDate": "2027-02-26",
+      "municipality": "Karlsruhe",
+      "location": "Zähringerstraße 78",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2025-07-01"
     },
     {
       "kind": "changed",
@@ -216,6 +233,40 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:2026V5282:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V5282",
+      "point": [
+        8.382266,
+        49.01378
+      ],
+      "closure": "full",
+      "startDate": "2026-11-09",
+      "endDate": "2027-01-29",
+      "municipality": "Karlsruhe",
+      "location": "Weberstraße zw. Haydnplatz und Maximilianstraße",
+      "previousClosure": "full",
+      "previousStartDate": "2026-11-09"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V5283:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V5283",
+      "point": [
+        8.383153,
+        49.014317
+      ],
+      "closure": "full",
+      "startDate": "2027-01-30",
+      "endDate": "2027-03-19",
+      "municipality": "Karlsruhe",
+      "location": "Weberstraße zw. Moltkestraße und Maximilianstraße",
+      "previousClosure": "full",
+      "previousStartDate": "2027-01-11"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:2026V5666:2026-12-14T23:00:00Z",
       "announcedOn": "2026-12-15",
       "siteId": "2026V5666",
@@ -250,6 +301,23 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:2026V6884:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V6884",
+      "point": [
+        8.383037,
+        49.013772
+      ],
+      "closure": "none",
+      "startDate": "2026-12-17",
+      "endDate": "2027-01-11",
+      "municipality": "Karlsruhe",
+      "location": "Weberstraße und Maximilianstraße",
+      "previousClosure": "none",
+      "previousStartDate": "2026-12-22"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:2026V7243:2026-12-13T23:00:00Z",
       "announcedOn": "2026-12-14",
       "siteId": "2026V7243",
@@ -281,6 +349,203 @@
       "location": "Hirschstraße zw. Vorholzstraße und Südendstraße",
       "previousClosure": "full",
       "previousStartDate": "2027-02-15"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7369:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V7369",
+      "point": [
+        8.389222,
+        48.990084
+      ],
+      "extentPoints": [
+        [
+          8.37711,
+          48.99272
+        ],
+        [
+          8.37885,
+          48.99199
+        ],
+        [
+          8.38068,
+          48.99133
+        ],
+        [
+          8.38325,
+          48.99159
+        ],
+        [
+          8.38139,
+          48.99338
+        ],
+        [
+          8.38533,
+          48.99126
+        ],
+        [
+          8.38727,
+          48.99059
+        ],
+        [
+          8.38934,
+          48.98992
+        ],
+        [
+          8.39154,
+          48.98942
+        ],
+        [
+          8.39691,
+          48.98919
+        ],
+        [
+          8.39921,
+          48.98924
+        ],
+        [
+          8.40124,
+          48.98948
+        ],
+        [
+          8.40359,
+          48.98993
+        ],
+        [
+          8.4034,
+          48.98854
+        ],
+        [
+          8.40502,
+          48.99108
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-05-30",
+      "endDate": "2027-07-24",
+      "municipality": "Karlsruhe",
+      "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)",
+      "previousClosure": "full",
+      "previousStartDate": "2027-05-31"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7485:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V7485",
+      "point": [
+        8.40422,
+        49.005484
+      ],
+      "extentPoints": [
+        [
+          8.39148,
+          49.00544
+        ],
+        [
+          8.39387,
+          49.0054
+        ],
+        [
+          8.39652,
+          49.00543
+        ],
+        [
+          8.39923,
+          49.00545
+        ],
+        [
+          8.40193,
+          49.00545
+        ],
+        [
+          8.40443,
+          49.00544
+        ],
+        [
+          8.40684,
+          49.00557
+        ],
+        [
+          8.40935,
+          49.00585
+        ],
+        [
+          8.41192,
+          49.00594
+        ],
+        [
+          8.41437,
+          49.00541
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-19",
+      "municipality": "Karlsruhe",
+      "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße",
+      "previousClosure": "full",
+      "previousStartDate": "2027-03-15"
+    },
+    {
+      "kind": "changed",
+      "signature": "changed:2026V7486:2026-12-16T23:00:00Z",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V7486",
+      "point": [
+        8.403394,
+        49.005516
+      ],
+      "extentPoints": [
+        [
+          8.41503,
+          49.00541
+        ],
+        [
+          8.41287,
+          49.00588
+        ],
+        [
+          8.41076,
+          49.00613
+        ],
+        [
+          8.40824,
+          49.00587
+        ],
+        [
+          8.40571,
+          49.0056
+        ],
+        [
+          8.40302,
+          49.00559
+        ],
+        [
+          8.40039,
+          49.00559
+        ],
+        [
+          8.39793,
+          49.00559
+        ],
+        [
+          8.39548,
+          49.00559
+        ],
+        [
+          8.39277,
+          49.00558
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-08",
+      "municipality": "Karlsruhe",
+      "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)",
+      "previousClosure": "full",
+      "previousStartDate": "2027-10-04"
     },
     {
       "kind": "changed",
@@ -869,194 +1134,18 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7369",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7369",
+      "signature": "new:2026V7157",
+      "announcedOn": "2026-12-17",
+      "siteId": "2026V7157",
       "point": [
-        8.389222,
-        48.990084
+        8.352138,
+        49.001147
       ],
-      "extentPoints": [
-        [
-          8.37711,
-          48.99272
-        ],
-        [
-          8.37885,
-          48.99199
-        ],
-        [
-          8.38068,
-          48.99133
-        ],
-        [
-          8.38325,
-          48.99159
-        ],
-        [
-          8.38139,
-          48.99338
-        ],
-        [
-          8.38533,
-          48.99126
-        ],
-        [
-          8.38727,
-          48.99059
-        ],
-        [
-          8.38934,
-          48.98992
-        ],
-        [
-          8.39154,
-          48.98942
-        ],
-        [
-          8.39691,
-          48.98919
-        ],
-        [
-          8.39921,
-          48.98924
-        ],
-        [
-          8.40124,
-          48.98948
-        ],
-        [
-          8.40359,
-          48.98993
-        ],
-        [
-          8.4034,
-          48.98854
-        ],
-        [
-          8.40502,
-          48.99108
-        ]
-      ],
-      "closure": "full",
-      "startDate": "2027-05-31",
-      "endDate": "2027-07-24",
+      "closure": "obstruction",
+      "startDate": "2027-02-15",
+      "endDate": "2027-03-31",
       "municipality": "Karlsruhe",
-      "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7485",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7485",
-      "point": [
-        8.40422,
-        49.005484
-      ],
-      "extentPoints": [
-        [
-          8.39148,
-          49.00544
-        ],
-        [
-          8.39387,
-          49.0054
-        ],
-        [
-          8.39652,
-          49.00543
-        ],
-        [
-          8.39923,
-          49.00545
-        ],
-        [
-          8.40193,
-          49.00545
-        ],
-        [
-          8.40443,
-          49.00544
-        ],
-        [
-          8.40684,
-          49.00557
-        ],
-        [
-          8.40935,
-          49.00585
-        ],
-        [
-          8.41192,
-          49.00594
-        ],
-        [
-          8.41437,
-          49.00541
-        ]
-      ],
-      "closure": "full",
-      "startDate": "2027-03-15",
-      "endDate": "2027-03-18",
-      "municipality": "Karlsruhe",
-      "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7486",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7486",
-      "point": [
-        8.403394,
-        49.005516
-      ],
-      "extentPoints": [
-        [
-          8.41503,
-          49.00541
-        ],
-        [
-          8.41287,
-          49.00588
-        ],
-        [
-          8.41076,
-          49.00613
-        ],
-        [
-          8.40824,
-          49.00587
-        ],
-        [
-          8.40571,
-          49.0056
-        ],
-        [
-          8.40302,
-          49.00559
-        ],
-        [
-          8.40039,
-          49.00559
-        ],
-        [
-          8.39793,
-          49.00559
-        ],
-        [
-          8.39548,
-          49.00559
-        ],
-        [
-          8.39277,
-          49.00558
-        ]
-      ],
-      "closure": "full",
-      "startDate": "2027-10-04",
-      "endDate": "2027-10-07",
-      "municipality": "Karlsruhe",
-      "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)"
+      "location": "Durmersheimer Straße zw. Pulverhausstraße und Hopfenstraße"
     },
     {
       "kind": "new",

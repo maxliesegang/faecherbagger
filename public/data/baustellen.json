@@ -1279,13 +1279,13 @@
     "notes": null,
     "cause": "Privat",
     "startDate": "2025-07-01",
-    "endDate": "2026-12-23",
+    "endDate": "2027-02-26",
     "point": [
       8.407163,
       49.008861
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-07T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2025V3649",
@@ -1554,26 +1554,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2025-08-28T22:00:00Z"
-  },
-  {
-    "id": "2025V5173",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Elisabeth-Großwendt-Straße zw. Philipp-Reis-Straße und Wielandstraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2025-09-22",
-    "endDate": "2027-01-31",
-    "point": [
-      8.412875,
-      49.003254
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-01T22:00:00Z"
   },
   {
     "id": "2025V5267",
@@ -3377,7 +3357,7 @@
       48.953272
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-08T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V1800",
@@ -3397,7 +3377,7 @@
       48.952791
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-09-01T22:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V1802",
@@ -5711,13 +5691,13 @@
     "notes": null,
     "cause": "Tiefbauamt",
     "startDate": "2026-11-09",
-    "endDate": "2026-12-22",
+    "endDate": "2027-01-29",
     "point": [
       8.382266,
       49.01378
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-08T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V5283",
@@ -5730,14 +5710,14 @@
     "location": "Weberstraße zw. Moltkestraße und Maximilianstraße",
     "notes": null,
     "cause": "Tiefbauamt",
-    "startDate": "2027-01-11",
+    "startDate": "2027-01-30",
     "endDate": "2027-03-19",
     "point": [
       8.383153,
       49.014317
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-28T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V5284",
@@ -6689,7 +6669,7 @@
   },
   {
     "id": "2026V6884",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "road-construction",
     "artRaw": "Straßenbau",
     "closure": "none",
@@ -6698,14 +6678,14 @@
     "location": "Weberstraße und Maximilianstraße",
     "notes": "Keine Bautätigkeiten",
     "cause": "Tiefbauamt",
-    "startDate": "2026-12-22",
-    "endDate": "2027-01-10",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-11",
     "point": [
       8.383037,
       49.013772
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-08T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V6921",
@@ -7138,6 +7118,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-09T23:00:00Z"
+  },
+  {
+    "id": "2026V7157",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Durmersheimer Straße zw. Pulverhausstraße und Hopfenstraße",
+    "notes": "Engestelle auf Sicht",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-02-15",
+    "endDate": "2027-03-31",
+    "point": [
+      8.352138,
+      49.001147
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V7169",
@@ -7580,7 +7580,7 @@
     "location": "K 9675 Südtangente zw. AS3 und AS4 (Edeltrudtunnel)",
     "notes": "vs. 1 Woche, Nächtliche Arbeitsstellen zw. 22.00 und 5.00 Uhr",
     "cause": "Tiefbauamt",
-    "startDate": "2027-05-31",
+    "startDate": "2027-05-30",
     "endDate": "2027-07-24",
     "point": [
       8.389222,
@@ -7649,7 +7649,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-16T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V7387",
@@ -7804,8 +7804,8 @@
     "location": "Kriegsstraße/Karoline-Luise-Tunnel zwischen Hirschstraße und Henriette-Obermüller-Straße",
     "notes": "Sperrungen täglich ab 9:00 Uhr - 18:00 Uhr",
     "cause": "Tiefbauamt",
-    "startDate": "2027-03-15",
-    "endDate": "2027-03-18",
+    "startDate": "2027-03-14",
+    "endDate": "2027-03-19",
     "point": [
       8.40422,
       49.005484
@@ -7853,7 +7853,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V7486",
@@ -7866,8 +7866,8 @@
     "location": "Kriegsstraße zw. Hirschstraße und Henriette-Obermüller-Straße (Karoline-Luise-Tunnel)",
     "notes": "Sperrungen täglich 9:00 bis 18:00 Uhr",
     "cause": "Tiefbauamt",
-    "startDate": "2027-10-04",
-    "endDate": "2027-10-07",
+    "startDate": "2027-10-03",
+    "endDate": "2027-10-08",
     "point": [
       8.403394,
       49.005516
@@ -7915,7 +7915,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "2026V7490",
@@ -10210,12 +10210,12 @@
     ],
     "extentPoints": [
       [
-        8.6083,
-        49.13443
-      ],
-      [
         8.60517,
         49.13523
+      ],
+      [
+        8.60728,
+        49.13452
       ]
     ],
     "source": "Stadt Bruchsal",
@@ -11811,7 +11811,7 @@
     "notes": "Fahrbahn verengt, Gehweg gesperrt.",
     "cause": "Privat",
     "startDate": "2025-10-21",
-    "endDate": "2026-12-31",
+    "endDate": "2027-01-31",
     "point": [
       8.555317,
       49.106485
