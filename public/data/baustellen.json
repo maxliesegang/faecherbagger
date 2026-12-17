@@ -7672,26 +7672,6 @@
     "lastModified": "2026-12-03T23:00:00Z"
   },
   {
-    "id": "2026V7403",
-    "phase": "active",
-    "category": "green-maintenance",
-    "artRaw": "Grünpflegearbeiten",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Karlsruhe",
-    "location": "K9657/ Südtangente zw. AS 5 und AS 6",
-    "notes": "lokale 1-streifige Verkehrsführung in Fahrtrichtung Landau",
-    "cause": "Gartenbauamt",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-16",
-    "point": [
-      8.371653,
-      48.998336
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-03T23:00:00Z"
-  },
-  {
     "id": "2026V7422",
     "phase": "upcoming",
     "category": "gas-water",
@@ -8643,7 +8623,7 @@
   },
   {
     "id": "2026V7841",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "traffic-reroute",
     "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
     "closure": "none",
@@ -8818,6 +8798,22 @@
     ],
     "extentPoints": [
       [
+        8.43756,
+        48.97724
+      ],
+      [
+        8.441,
+        48.97394
+      ],
+      [
+        8.44586,
+        48.97138
+      ],
+      [
+        8.44475,
+        48.96723
+      ],
+      [
         8.48931,
         49.0122
       ],
@@ -8848,22 +8844,6 @@
       [
         8.445,
         48.9878
-      ],
-      [
-        8.43756,
-        48.97724
-      ],
-      [
-        8.441,
-        48.97394
-      ],
-      [
-        8.44586,
-        48.97138
-      ],
-      [
-        8.44475,
-        48.96723
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -9463,7 +9443,7 @@
   },
   {
     "id": "2026V8021",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
@@ -9658,6 +9638,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-15T23:00:00Z"
+  },
+  {
+    "id": "2026V8115",
+    "phase": "upcoming",
+    "category": "crane",
+    "artRaw": "Kraneinsatz",
+    "closure": "obstruction",
+    "siteType": "stationary",
+    "municipality": "Karlsruhe",
+    "location": "Fichtestraße zw. Moltkestraße und Jahnstraße",
+    "notes": null,
+    "cause": "Privat",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-23",
+    "point": [
+      8.391581,
+      49.014325
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-16T23:00:00Z"
   },
   {
     "id": "30013",
@@ -11352,26 +11352,6 @@
     "lastModified": "2026-12-01T15:56:43Z"
   },
   {
-    "id": "40090",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Kreuzstraße 12",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-16",
-    "point": [
-      8.309113,
-      48.973169
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-12-09T10:25:45Z"
-  },
-  {
     "id": "40091",
     "phase": "active",
     "category": "special-use",
@@ -12548,26 +12528,6 @@
     ],
     "source": "Stadt Rastatt",
     "lastModified": "2026-12-07T06:24:54Z"
-  },
-  {
-    "id": "40347",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Rastatt",
-    "location": "76437 Rastatt, Brucknerstraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-16",
-    "point": [
-      8.213519,
-      48.870634
-    ],
-    "source": "Stadt Rastatt",
-    "lastModified": "2026-12-07T07:40:50Z"
   },
   {
     "id": "40447",

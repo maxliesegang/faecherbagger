@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-16T22:48:31.070Z</updated>
+    <updated>2026-12-17T10:43:21.416Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -21,6 +21,17 @@ Zeitraum: 12.01.2027 – 15.01.2027
 Verantwortlich: Deutsche Bahn AG
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Fichtestraße zw. Moltkestraße und Jahnstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V8115:2026-12-16T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8115"/>
+        <updated>2026-12-16T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Kraneinsatz · Mit Behinderung
+Zeitraum: 22.12.2026 – 23.12.2026
+Verantwortlich: Privat
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Kraneinsatz" term="crane"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße – Karlsruhe]]></title>
@@ -247,11 +258,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Böhmerwaldstr.12 – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: Böhmerwaldstr.12 – Karlsruhe]]></title>
         <id>faecherbagger:2026V8021:2026-12-14T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V8021"/>
         <updated>2026-12-14T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Bauliche Sondernutzung · Vollsperrung
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
 Zeitraum: 17.12.2026 – 17.12.2026
 Verantwortlich: Privat
 Quelle: Stadt Karlsruhe]]></summary>
@@ -410,11 +421,11 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Kraneinsatz" term="crane"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße – Karlsruhe]]></title>
+        <title type="html"><![CDATA[Aktuell: L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße – Karlsruhe]]></title>
         <id>faecherbagger:2026V7841:2026-12-13T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7841"/>
         <updated>2026-12-13T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Geänderte Verkehrsführung · Keine Behinderung
+        <summary type="html"><![CDATA[Aktuell · Geänderte Verkehrsführung · Keine Behinderung
 Zeitraum: 17.12.2026 – 14.01.2027
 Hinweis: Keine Bautätigkeit
 Verantwortlich: Gartenbauamt
@@ -595,17 +606,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Brückenbau" term="bridge"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aktuell: Kreuzstraße 12 – Rheinstetten]]></title>
-        <id>faecherbagger:40090:2026-12-09T10:25:45Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40090"/>
-        <updated>2026-12-09T10:25:45.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
-Zeitraum: 15.12.2026 – 16.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Rheinstetten]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße – Karlsruhe]]></title>
         <id>faecherbagger:2026V3654:2026-12-08T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3654"/>
@@ -770,17 +770,6 @@ Hinweis: Wender Höhe Haus Nr 16/23
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76437 Rastatt, Brucknerstraße – Rastatt]]></title>
-        <id>faecherbagger:40347:2026-12-07T07:40:50Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40347"/>
-        <updated>2026-12-07T07:40:50.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 16.12.2026 – 16.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Rastatt]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: 76437 Rastatt, Franz-Philipp-Straße – Rastatt]]></title>
@@ -971,18 +960,6 @@ Hinweis: Zeitweise 1-streigige Verkehrsführung mit Lichtsignal, zeitweise Sperr
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: K9657/ Südtangente zw. AS 5 und AS 6 – Karlsruhe]]></title>
-        <id>faecherbagger:2026V7403:2026-12-03T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V7403"/>
-        <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Grünpflege · Mit Behinderung
-Zeitraum: 16.12.2026 – 16.12.2026
-Hinweis: lokale 1-streifige Verkehrsführung in Fahrtrichtung Landau
-Verantwortlich: Gartenbauamt
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Grünpflege" term="green-maintenance"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Raiherwiesenstraße zw. Schinnrainstraße und Bleichstraße – Karlsruhe]]></title>
