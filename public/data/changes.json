@@ -1,85 +1,49 @@
 {
-  "since": "2026-12-17T10:43:21.416Z",
+  "since": "2026-12-17T20:05:09.206Z",
   "added": [
-    "2026V7157"
+    "30296",
+    "40262"
   ],
   "modified": [
-    "2025V3508",
-    "2026V1799",
-    "2026V1800",
-    "2026V5282",
-    "2026V5283",
-    "2026V6884",
-    "2026V7369",
-    "2026V7485",
-    "2026V7486"
+    "2024V5284",
+    "2026V2800",
+    "2026V2801"
   ],
   "removed": [
-    "2025V5173"
+    "2026V8017",
+    "2026V8021",
+    "30282",
+    "40146",
+    "40345",
+    "40484"
   ],
   "relevantModifications": [
     {
-      "id": "2025V3508",
+      "id": "2024V5284",
       "changedFields": [
         "period"
       ],
-      "previousClosure": "obstruction",
-      "previousStartDate": "2025-07-01",
-      "previousEndDate": "2026-12-23"
+      "previousClosure": "one-direction",
+      "previousStartDate": "2026-07-30",
+      "previousEndDate": "2026-12-18"
     },
     {
-      "id": "2026V5282",
+      "id": "2026V2800",
       "changedFields": [
         "period"
       ],
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-09",
-      "previousEndDate": "2026-12-22"
+      "previousClosure": "one-direction",
+      "previousStartDate": "2026-11-17",
+      "previousEndDate": "2027-02-28"
     },
     {
-      "id": "2026V5283",
+      "id": "2026V2801",
       "changedFields": [
         "period"
       ],
-      "previousClosure": "full",
-      "previousStartDate": "2027-01-11",
-      "previousEndDate": "2027-03-19"
-    },
-    {
-      "id": "2026V6884",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "none",
-      "previousStartDate": "2026-12-22",
-      "previousEndDate": "2027-01-10"
-    },
-    {
-      "id": "2026V7369",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "full",
-      "previousStartDate": "2027-05-31",
-      "previousEndDate": "2027-07-24"
-    },
-    {
-      "id": "2026V7485",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "full",
-      "previousStartDate": "2027-03-15",
-      "previousEndDate": "2027-03-18"
-    },
-    {
-      "id": "2026V7486",
-      "changedFields": [
-        "period"
-      ],
-      "previousClosure": "full",
-      "previousStartDate": "2027-10-04",
-      "previousEndDate": "2027-10-07"
+      "previousClosure": "one-direction",
+      "previousStartDate": "2027-03-01",
+      "previousEndDate": "2027-04-18"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:05:09.206Z",
+  "generatedAt": "2026-12-18T10:13:54.212Z",
   "events": [
     {
       "kind": "changed",
@@ -78,6 +78,23 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:2024V5284:2026-12-17T23:00:00Z",
+      "announcedOn": "2026-12-18",
+      "siteId": "2024V5284",
+      "point": [
+        8.387393,
+        49.009589
+      ],
+      "closure": "one-direction",
+      "startDate": "2026-07-30",
+      "endDate": "2026-12-22",
+      "municipality": "Karlsruhe",
+      "location": "Reinhold-Frank-Straße zwischen Belfortstraße und Kaiserallee",
+      "previousClosure": "one-direction",
+      "previousStartDate": "2026-07-30"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:2025V3508:2026-12-16T23:00:00Z",
       "announcedOn": "2026-12-17",
       "siteId": "2025V3508",
@@ -95,8 +112,8 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V2800:2026-12-15T23:00:00Z",
-      "announcedOn": "2026-12-16",
+      "signature": "changed:2026V2800:2026-12-17T23:00:00Z",
+      "announcedOn": "2026-12-18",
       "siteId": "2026V2800",
       "point": [
         8.368225,
@@ -104,7 +121,7 @@
       ],
       "closure": "one-direction",
       "startDate": "2026-11-17",
-      "endDate": "2027-02-28",
+      "endDate": "2027-03-10",
       "municipality": "Karlsruhe",
       "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
       "previousClosure": "one-direction",
@@ -112,20 +129,20 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V2801:2026-12-15T23:00:00Z",
-      "announcedOn": "2026-12-16",
+      "signature": "changed:2026V2801:2026-12-17T23:00:00Z",
+      "announcedOn": "2026-12-18",
       "siteId": "2026V2801",
       "point": [
         8.368115,
         49.000808
       ],
       "closure": "one-direction",
-      "startDate": "2027-03-01",
+      "startDate": "2027-03-11",
       "endDate": "2027-04-18",
       "municipality": "Karlsruhe",
       "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
       "previousClosure": "one-direction",
-      "previousStartDate": "2027-01-18"
+      "previousStartDate": "2027-03-01"
     },
     {
       "kind": "changed",
@@ -143,33 +160,6 @@
       "location": "Schlössleweg zw. Badener Straße und Lußstraße, Lußstraße zw. Lußsteige und Schlössleweg",
       "previousClosure": "obstruction",
       "previousStartDate": "2026-10-19"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V3654:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V3654",
-      "point": [
-        8.395979,
-        49.064597
-      ],
-      "extentPoints": [
-        [
-          8.39595,
-          49.06456
-        ],
-        [
-          8.39818,
-          49.06512
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-08-25",
-      "endDate": "2026-12-18",
-      "municipality": "Karlsruhe",
-      "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-08-25"
     },
     {
       "kind": "changed",
@@ -583,84 +573,6 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V7606:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7606",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-03-12",
-      "endDate": "2027-03-12",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-03-05"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V7607:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7607",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-05-21",
-      "endDate": "2027-05-21",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-05-07"
-    },
-    {
-      "kind": "changed",
       "signature": "changed:2026V7788:2026-12-09T23:00:00Z",
       "announcedOn": "2026-12-10",
       "siteId": "2026V7788",
@@ -726,123 +638,6 @@
       "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
       "previousClosure": "full",
       "previousStartDate": "2026-12-11"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V7908:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7908",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-07-16",
-      "endDate": "2027-07-16",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-07-09"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V7909:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7909",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-09-17",
-      "endDate": "2027-09-17",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-09-10"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V7910:2026-12-08T23:00:00Z",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7910",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-11-12",
-      "endDate": "2027-11-12",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-11-05"
     },
     {
       "kind": "changed",
@@ -1116,21 +911,6 @@
       "endDate": "2026-12-22",
       "municipality": "Karlsruhe",
       "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7029",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7029",
-      "point": [
-        8.384844,
-        48.998806
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-19",
-      "endDate": "2027-01-19",
-      "municipality": "Karlsruhe",
-      "location": "Südendstraße zw. Brauerstraße und Lorenzstraße"
     },
     {
       "kind": "new",
@@ -1408,21 +1188,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V7943",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V7943",
-      "point": [
-        8.395127,
-        49.063995
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-18",
-      "municipality": "Karlsruhe",
-      "location": "B36/ unterhalb Brücke L605"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V7976",
       "announcedOn": "2026-12-10",
       "siteId": "2026V7976",
@@ -1498,21 +1263,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V8017",
-      "announcedOn": "2026-12-14",
-      "siteId": "2026V8017",
-      "point": [
-        8.458497,
-        49.002912
-      ],
-      "closure": "full",
-      "startDate": "2026-09-23",
-      "endDate": "2026-12-17",
-      "municipality": "Karlsruhe",
-      "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V8018",
       "announcedOn": "2026-12-14",
       "siteId": "2026V8018",
@@ -1540,21 +1290,6 @@
       "endDate": "2027-01-29",
       "municipality": "Karlsruhe",
       "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8021",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V8021",
-      "point": [
-        8.474661,
-        48.953601
-      ],
-      "closure": "full",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "municipality": "Karlsruhe",
-      "location": "Böhmerwaldstr.12"
     },
     {
       "kind": "new",
@@ -1726,33 +1461,18 @@
     },
     {
       "kind": "new",
-      "signature": "new:30236",
-      "announcedOn": "2026-12-09",
-      "siteId": "30236",
+      "signature": "new:30296",
+      "announcedOn": "2026-12-18",
+      "siteId": "30296",
       "point": [
-        8.237029,
-        48.765017
+        8.594786,
+        49.12797
       ],
       "closure": "obstruction",
-      "startDate": "2026-08-10",
-      "endDate": "2027-01-11",
-      "municipality": "Baden-Baden",
-      "location": "Hindenburgplatz"
-    },
-    {
-      "kind": "new",
-      "signature": "new:30282",
-      "announcedOn": "2026-12-16",
-      "siteId": "30282",
-      "point": [
-        8.644709,
-        49.102206
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-11-19",
-      "endDate": "2026-12-17",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-24",
       "municipality": "Bruchsal",
-      "location": "Luthergasse 4"
+      "location": "Wilderichstraße 24"
     },
     {
       "kind": "new",
@@ -1801,87 +1521,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:40146",
-      "announcedOn": "2026-12-16",
-      "siteId": "40146",
-      "point": [
-        8.23205,
-        48.757588
-      ],
-      "extentPoints": [
-        [
-          8.22941,
-          48.7689
-        ],
-        [
-          8.23052,
-          48.76755
-        ],
-        [
-          8.23078,
-          48.76594
-        ],
-        [
-          8.23093,
-          48.76425
-        ],
-        [
-          8.23109,
-          48.76255
-        ],
-        [
-          8.23125,
-          48.76086
-        ],
-        [
-          8.23152,
-          48.75928
-        ],
-        [
-          8.23194,
-          48.7578
-        ],
-        [
-          8.23283,
-          48.75644
-        ],
-        [
-          8.23428,
-          48.75518
-        ],
-        [
-          8.23596,
-          48.75423
-        ],
-        [
-          8.23815,
-          48.75357
-        ],
-        [
-          8.24039,
-          48.75331
-        ],
-        [
-          8.24283,
-          48.75322
-        ],
-        [
-          8.24521,
-          48.75318
-        ],
-        [
-          8.24741,
-          48.75277
-        ]
-      ],
-      "closure": "full",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-17",
-      "municipality": "Baden-Baden",
-      "location": "Michaelstunnel"
-    },
-    {
-      "kind": "new",
       "signature": "new:40242",
       "announcedOn": "2026-12-16",
       "siteId": "40242",
@@ -1897,18 +1536,34 @@
     },
     {
       "kind": "new",
-      "signature": "new:40345",
-      "announcedOn": "2026-12-09",
-      "siteId": "40345",
+      "signature": "new:40262",
+      "announcedOn": "2026-12-18",
+      "siteId": "40262",
       "point": [
-        8.212098,
-        48.868589
+        8.60613,
+        49.127024
       ],
       "closure": "full",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-17",
-      "municipality": "Rastatt",
-      "location": "76437 Rastatt, Franz-Philipp-Straße"
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "municipality": "Bruchsal",
+      "location": "Lortzinstraße 9"
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2025V0250:2027-01-01:14",
+      "announcedOn": "2026-12-18",
+      "siteId": "2025V0250",
+      "point": [
+        8.398216,
+        49.009856
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-01",
+      "endDate": "2027-04-30",
+      "municipality": "Karlsruhe",
+      "location": "Kaiserstraße zw. Waldstraße und Herrenstraße",
+      "reminderLeadDays": 14
     },
     {
       "kind": "starts-soon",
@@ -1944,6 +1599,22 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V4696:2027-01-01:14",
+      "announcedOn": "2026-12-18",
+      "siteId": "2026V4696",
+      "point": [
+        8.323763,
+        49.042861
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "municipality": "Karlsruhe",
+      "location": "Essostraße",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V4770:2026-12-14:1",
       "announcedOn": "2026-12-13",
       "siteId": "2026V4770",
@@ -1960,18 +1631,32 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V6640:2026-12-10:1",
-      "announcedOn": "2026-12-09",
-      "siteId": "2026V6640",
+      "signature": "starts-soon:2026V6248:2026-12-19:1",
+      "announcedOn": "2026-12-18",
+      "siteId": "2026V6248",
       "point": [
-        8.481242,
-        48.99871
+        8.371637,
+        48.997317
+      ],
+      "extentPoints": [
+        [
+          8.36764,
+          49.00141
+        ],
+        [
+          8.36895,
+          49.00018
+        ],
+        [
+          8.37492,
+          48.99407
+        ]
       ],
       "closure": "obstruction",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-24",
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-17",
       "municipality": "Karlsruhe",
-      "location": "Bergbahnstraße zw. Turmbergstraße und Kastellstraße",
+      "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
       "reminderLeadDays": 1
     },
     {
@@ -2084,22 +1769,6 @@
       "endDate": "2027-01-11",
       "municipality": "Karlsruhe",
       "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V8021:2026-12-17:1",
-      "announcedOn": "2026-12-16",
-      "siteId": "2026V8021",
-      "point": [
-        8.474661,
-        48.953601
-      ],
-      "closure": "full",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "municipality": "Karlsruhe",
-      "location": "Böhmerwaldstr.12",
       "reminderLeadDays": 1
     }
   ]
