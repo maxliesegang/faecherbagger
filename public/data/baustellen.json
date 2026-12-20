@@ -558,36 +558,6 @@
     "lastModified": "2026-12-13T23:00:00Z"
   },
   {
-    "id": "2024V4910",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Tiroler Straße, Voralberger Straße, Wasgaustraße, Memeler Straße",
-    "notes": "Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale Engstelle wechselseitig, Abwicklung in mehreren Bauabschnitten",
-    "cause": "Telekommunikation",
-    "startDate": "2026-10-26",
-    "endDate": "2026-12-19",
-    "point": [
-      8.45462,
-      48.989214
-    ],
-    "extentPoints": [
-      [
-        8.45398,
-        48.98946
-      ],
-      [
-        8.45671,
-        48.9885
-      ]
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-25T23:00:00Z"
-  },
-  {
     "id": "2024V5135",
     "phase": "active",
     "category": "power-telecom",
@@ -3973,7 +3943,7 @@
   },
   {
     "id": "2026V3198",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
     "closure": "full",
@@ -4110,26 +4080,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-23T23:00:00Z"
-  },
-  {
-    "id": "2026V3363",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Sonnenstraße zw. Hardtstraße und Steubenstraße",
-    "notes": "Arbeiten im Gehweg bzw. in der Grünanlage, BE-Fläche auf Parkplätze Sonnenstraße",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-19",
-    "point": [
-      8.359125,
-      49.014924
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-11T22:00:00Z"
   },
   {
     "id": "2026V3411",
@@ -5480,26 +5430,6 @@
     "lastModified": "2026-12-06T23:00:00Z"
   },
   {
-    "id": "2026V5656",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "An der Roßweid 18",
-    "notes": "lokale 1-streifige Verkehrsführung",
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-19",
-    "point": [
-      8.47183,
-      49.03281
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-17T23:00:00Z"
-  },
-  {
     "id": "2026V5661",
     "phase": "active",
     "category": "special-use",
@@ -6154,26 +6084,6 @@
     "lastModified": "2026-10-26T23:00:00Z"
   },
   {
-    "id": "2026V6780",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Bürgerstraße zw. Blumenstraße und Erbprinzenstraße",
-    "notes": "Querung Leitungsverlegung in 2 Abschnitten",
-    "cause": "Telekommunikation",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-19",
-    "point": [
-      8.396633,
-      49.008561
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-22T23:00:00Z"
-  },
-  {
     "id": "2026V6791",
     "phase": "active",
     "category": "district-heating",
@@ -6681,26 +6591,6 @@
     "point": [
       8.392424,
       48.997232
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-09T23:00:00Z"
-  },
-  {
-    "id": "2026V7186",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Jagdstraße von Rintheimer Hauptstr. bis Hinterwiesenweg",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-10",
-    "endDate": "2026-12-19",
-    "point": [
-      8.448429,
-      49.015754
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-09T23:00:00Z"
@@ -7664,26 +7554,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-23T23:00:00Z"
-  },
-  {
-    "id": "2026V7544",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Wörthsraße zw. Bismarckstraße und Moltkestraße",
-    "notes": "Straßenquerung in 2 Abschnitten",
-    "cause": "Telekommunikation",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-19",
-    "point": [
-      8.395601,
-      49.013288
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-09T23:00:00Z"
   },
   {
     "id": "2026V7553",
@@ -9554,68 +9424,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-03-20T08:41:50Z"
-  },
-  {
-    "id": "30103",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Rheinstetten",
-    "location": "Bachstraße 5-29 und 8-18",
-    "notes": null,
-    "cause": "Telekommunikation",
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-19",
-    "point": [
-      8.289104,
-      48.959213
-    ],
-    "extentPoints": [
-      [
-        8.28974,
-        48.95829
-      ],
-      [
-        8.28758,
-        48.95875
-      ],
-      [
-        8.29426,
-        48.95851
-      ],
-      [
-        8.29207,
-        48.95895
-      ],
-      [
-        8.29639,
-        48.95853
-      ],
-      [
-        8.29804,
-        48.95938
-      ],
-      [
-        8.28784,
-        48.96193
-      ],
-      [
-        8.28759,
-        48.96057
-      ],
-      [
-        8.29031,
-        48.95966
-      ],
-      [
-        8.28529,
-        48.95872
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-08T08:37:53Z"
   },
   {
     "id": "30104",
