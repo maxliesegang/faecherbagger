@@ -2117,13 +2117,13 @@
     "notes": "Jollystraße mit Kopfwender, Zufahrt Tankstelle frei",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-11-23",
-    "endDate": "2027-04-18",
+    "endDate": "2027-04-17",
     "point": [
       8.387448,
       49.004326
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-17T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0128",
@@ -2156,14 +2156,14 @@
     "location": "Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße",
     "notes": "Rechtsabbieger von Brauerstraße in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-03-22",
-    "endDate": "2027-04-11",
+    "startDate": "2027-01-22",
+    "endDate": "2027-03-04",
     "point": [
       8.386766,
       49.004367
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0130",
@@ -2196,14 +2196,14 @@
     "location": "Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße",
     "notes": "Rechtsabbieger in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-04-12",
-    "endDate": "2027-04-25",
+    "startDate": "2027-03-01",
+    "endDate": "2027-04-05",
     "point": [
       8.387012,
       49.004309
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0152",
@@ -2406,14 +2406,14 @@
     "location": "Gartenstraße zw. Brauerstraße und Jollystraße",
     "notes": "Gartenstraße zw. Lessingstraße und Brauerstraße gesperrt",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-02-01",
-    "endDate": "2027-03-28",
+    "startDate": "2027-01-25",
+    "endDate": "2027-03-04",
     "point": [
       8.385585,
       49.004299
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0302",
@@ -3920,26 +3920,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-08-20T22:00:00Z"
-  },
-  {
-    "id": "2026V3197",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Karlsruhe",
-    "location": "Pastor-Felke-Straße Kreuzungsbereich Werthmannstraße",
-    "notes": "1-streifige Verkehrsführung",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-21",
-    "endDate": "2026-12-20",
-    "point": [
-      8.423974,
-      49.016201
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-20T22:00:00Z"
   },
   {
     "id": "2026V3198",
@@ -6469,8 +6449,8 @@
     "startDate": "2027-01-11",
     "endDate": "2027-02-24",
     "point": [
-      8.418993,
-      49.007454
+      8.418989,
+      49.007458
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-17T23:00:00Z"
@@ -6489,8 +6469,8 @@
     "startDate": "2027-02-25",
     "endDate": "2027-05-09",
     "point": [
-      8.419588,
-      49.007159
+      8.419571,
+      49.007169
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-17T23:00:00Z"
@@ -6509,8 +6489,8 @@
     "startDate": "2027-05-10",
     "endDate": "2027-06-26",
     "point": [
-      8.420184,
-      49.006884
+      8.420191,
+      49.006879
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-17T23:00:00Z"
@@ -9202,60 +9182,6 @@
     "lastModified": "2026-05-20T06:56:31Z"
   },
   {
-    "id": "30058",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "full",
-    "siteType": "mobile",
-    "municipality": "Rheinstetten",
-    "location": "Diverse Straßen",
-    "notes": null,
-    "cause": "Telekommunikation",
-    "startDate": "2026-07-01",
-    "endDate": "2026-12-20",
-    "point": [
-      8.293321,
-      48.961245
-    ],
-    "extentPoints": [
-      [
-        8.29028,
-        48.95964
-      ],
-      [
-        8.29237,
-        48.95887
-      ],
-      [
-        8.29616,
-        48.96018
-      ],
-      [
-        8.2946,
-        48.95885
-      ],
-      [
-        8.3029,
-        48.96693
-      ],
-      [
-        8.28573,
-        48.95973
-      ],
-      [
-        8.28394,
-        48.96043
-      ],
-      [
-        8.28251,
-        48.95944
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-05-27T07:53:23Z"
-  },
-  {
     "id": "30075",
     "phase": "active",
     "category": "special-use",
@@ -10520,28 +10446,18 @@
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
     "siteType": null,
-    "municipality": "Rastatt",
-    "location": "76437 Rastatt, Werderstr",
-    "notes": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Spechaastraße 40",
+    "notes": "Halbseitige Straßensperrung (Spechaastraße), Vollsperrung (Daißergässle)",
     "cause": "Privat",
-    "startDate": "2026-04-20",
-    "endDate": "2026-12-20",
+    "startDate": "2026-07-01",
+    "endDate": "2026-12-31",
     "point": [
-      8.353757,
-      48.985515
+      8.508728,
+      49.112817
     ],
-    "extentPoints": [
-      [
-        8.19857,
-        48.85815
-      ],
-      [
-        8.50863,
-        49.11283
-      ]
-    ],
-    "source": "Stadt Rastatt",
-    "lastModified": "2026-04-13T08:21:33Z"
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-07-03T09:34:57Z"
   },
   {
     "id": "40118",

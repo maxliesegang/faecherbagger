@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-20T19:40:10.168Z</updated>
+    <updated>2026-12-21T11:26:17.325Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -21,6 +21,54 @@ Zeitraum: 12.01.2027 – 15.01.2027
 Verantwortlich: Deutsche Bahn AG
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Knoten Brauerstraße / Reinhold-Frank-Straße / Kriegsstraße / Gartenstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V0127:2026-12-20T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0127"/>
+        <updated>2026-12-20T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Vollsperrung
+Zeitraum: 23.11.2026 – 17.04.2027
+Hinweis: Jollystraße mit Kopfwender, Zufahrt Tankstelle frei
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V0129:2026-12-20T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0129"/>
+        <updated>2026-12-20T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
+Zeitraum: 22.01.2027 – 04.03.2027
+Hinweis: Rechtsabbieger von Brauerstraße in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt
+Verantwortlich: Verkehrsbetriebe Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V0149:2026-12-20T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0149"/>
+        <updated>2026-12-20T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
+Zeitraum: 01.03.2027 – 05.04.2027
+Hinweis: Rechtsabbieger in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt
+Verantwortlich: Verkehrsbetriebe Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gleisbau" term="rail"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Gartenstraße zw. Brauerstraße und Jollystraße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V0282:2026-12-20T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0282"/>
+        <updated>2026-12-20T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
+Zeitraum: 25.01.2027 – 04.03.2027
+Hinweis: Gartenstraße zw. Lessingstraße und Brauerstraße gesperrt
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Reinhold-Frank-Straße zwischen Belfortstraße und Kaiserallee – Karlsruhe]]></title>
@@ -68,18 +116,6 @@ Hinweis: Reinhold-Frank-Straße zw. Viktoriastraße u.Kriegsstraße in südliche
 Verantwortlich: Tiefbauamt
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Straßenbau" term="road-construction"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Knoten Brauerstraße / Reinhold-Frank-Straße / Kriegsstraße / Gartenstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0127:2026-12-17T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0127"/>
-        <updated>2026-12-17T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Vollsperrung
-Zeitraum: 23.11.2026 – 18.04.2027
-Hinweis: Jollystraße mit Kopfwender, Zufahrt Tankstelle frei
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Brauerstraße zw. Roonstraße u. Kriegstraße – Karlsruhe]]></title>
@@ -2731,30 +2767,6 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0129:2026-11-11T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0129"/>
-        <updated>2026-11-11T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
-Zeitraum: 22.03.2027 – 11.04.2027
-Hinweis: Rechtsabbieger von Brauerstraße in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt
-Verantwortlich: Verkehrsbetriebe Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gleisbau" term="rail"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0149:2026-11-11T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0149"/>
-        <updated>2026-11-11T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gleisbau · Sperrung (1 Richtung)
-Zeitraum: 12.04.2027 – 25.04.2027
-Hinweis: Rechtsabbieger in Gartenstraße gesperrt, Gartenstraße in westlicher Richtung zw. Brauerstraße und Lessingstraße gesperrt
-Verantwortlich: Verkehrsbetriebe Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gleisbau" term="rail"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Geplant: Gartenstraße zw. Steinhäuserstraße u. Weinbrennerplatz – Karlsruhe]]></title>
         <id>faecherbagger:2026V0152:2026-11-11T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0152"/>
@@ -2812,18 +2824,6 @@ Hinweis: Gartenstraße in Östlicher Richtung zw. Steinhäuserstraße u. Lessing
 Verantwortlich: Verkehrsbetriebe Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gleisbau" term="rail"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geplant: Gartenstraße zw. Brauerstraße und Jollystraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V0282:2026-11-11T23:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V0282"/>
-        <updated>2026-11-11T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
-Zeitraum: 01.02.2027 – 28.03.2027
-Hinweis: Gartenstraße zw. Lessingstraße und Brauerstraße gesperrt
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Kropsburgweg, Madenburgweg, Binsenschlauchweg, Landauer Str., Bienwaldstr. – Karlsruhe]]></title>
@@ -3576,18 +3576,6 @@ Hinweis: Anschlussarbeiten für das Neubaugebiet (Kanal, Entwässerung etc.)
 Verantwortlich: Tiefbauamt Ettlingen
 Quelle: Stadt Ettlingen]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Pastor-Felke-Straße Kreuzungsbereich Werthmannstraße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V3197:2026-10-20T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3197"/>
-        <updated>2026-10-20T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Fernwärme · Mit Behinderung
-Zeitraum: 21.10.2026 – 20.12.2026
-Hinweis: 1-streifige Verkehrsführung
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Fernwärme" term="district-heating"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Aktuell: Pastor-Felke-Straße zw. Werthmannstraße und Sebastian-Kneipp-Straße – Karlsruhe]]></title>
@@ -4790,6 +4778,18 @@ Quelle: Stadt Stutensee]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Spechaastraße 40 – Stutensee]]></title>
+        <id>faecherbagger:40115:2026-07-03T09:34:57Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40115"/>
+        <updated>2026-07-03T09:34:57.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
+Zeitraum: 01.07.2026 – 31.12.2026
+Hinweis: Halbseitige Straßensperrung (Spechaastraße), Vollsperrung (Daißergässle)
+Verantwortlich: Privat
+Quelle: Stadt Stutensee]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Aktuell: 76297 Stutensee, Krokusweg & Narzissenweg – Stutensee]]></title>
         <id>faecherbagger:40113:2026-07-01T11:41:32Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40113"/>
@@ -4893,17 +4893,6 @@ Zeitraum: 01.02.2027 – 28.02.2027
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: Diverse Straßen – Rheinstetten]]></title>
-        <id>faecherbagger:30058:2026-05-27T07:53:23Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30058"/>
-        <updated>2026-05-27T07:53:23.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Vollsperrung
-Zeitraum: 01.07.2026 – 20.12.2026
-Verantwortlich: Telekommunikation
-Quelle: Stadt Rheinstetten]]></summary>
-        <category label="Strom/TK-Versorgung" term="power-telecom"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Bonner Straße zwischen Siemensallee und Karlsruher Weg – Karlsruhe]]></title>
@@ -5069,17 +5058,6 @@ Hinweis: Arbeitsstelle im Geh-, und Radwegbereich, Straßenquerungen = lokale En
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aktuell: 76437 Rastatt, Werderstr – Rastatt]]></title>
-        <id>faecherbagger:40115:2026-04-13T08:21:33Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40115"/>
-        <updated>2026-04-13T08:21:33.000Z</updated>
-        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Vollsperrung
-Zeitraum: 20.04.2026 – 20.12.2026
-Verantwortlich: Privat
-Quelle: Stadt Rastatt]]></summary>
-        <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: Killifeldstraße Anliegerfahrbahn zw. Lissenstraße u. Killidfeldstraße Hauptfahrbahn – Karlsruhe]]></title>
