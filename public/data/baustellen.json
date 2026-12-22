@@ -1588,6 +1588,26 @@
     "lastModified": "2026-11-29T23:00:00Z"
   },
   {
+    "id": "2025V6087",
+    "phase": "active",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Uhlandstraße zw. Sophienstraße und Draisstraße",
+    "notes": "Sophienstraße zw. Uhlandstraße und Gabelsbergstraße",
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-11-09",
+    "endDate": "2026-12-22",
+    "point": [
+      8.374335,
+      49.008237
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-21T23:00:00Z"
+  },
+  {
     "id": "2025V6088",
     "phase": "active",
     "category": "district-heating",
@@ -1599,13 +1619,13 @@
     "notes": "Bauzeit von Bauko geschätzt, Aufteilung nicht vorgenommen",
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-12-04",
-    "endDate": "2026-12-23",
+    "endDate": "2026-12-22",
     "point": [
       8.374023,
       49.008367
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-29T23:00:00Z"
+    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "2025V6344",
@@ -1983,13 +2003,13 @@
     "notes": null,
     "cause": "Stadtwerke Karlsruhe",
     "startDate": "2026-11-23",
-    "endDate": "2027-02-21",
+    "endDate": "2027-04-20",
     "point": [
       8.379891,
       49.005085
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-26T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0097",
@@ -2002,14 +2022,14 @@
     "location": "Gartenstraße zw. Steinhäuserstraße u. Weinbrennerplatz",
     "notes": null,
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-03-08",
-    "endDate": "2027-04-25",
+    "startDate": "2027-04-21",
+    "endDate": "2027-06-10",
     "point": [
       8.380352,
       49.004958
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0098",
@@ -2022,14 +2042,14 @@
     "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
     "notes": "Gartenstraße zw. Lessingstraße und Brauerstraße gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-03-08",
-    "endDate": "2027-04-25",
+    "startDate": "2027-04-21",
+    "endDate": "2027-06-10",
     "point": [
       8.385596,
       49.004304
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0100",
@@ -2043,7 +2063,7 @@
     "notes": "Jederzeit ein Fahrstreifen im Haupttunnel und in der Tiefspur (Höhe max. 2,00 m) oder im Wechsel beide Fahrstreifen im Haupttunnel frei, Parkhauszufahrten sind angebunden",
     "cause": "Tiefbauamt",
     "startDate": "2026-11-23",
-    "endDate": "2027-07-30",
+    "endDate": "2027-07-31",
     "point": [
       8.404175,
       49.010809
@@ -2063,7 +2083,7 @@
       ]
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-16T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0102",
@@ -2216,14 +2236,14 @@
     "location": "Gartenstraße zw. Steinhäuserstraße u. Weinbrennerplatz",
     "notes": "Keine Ausfahrt zur Kriegstraße möglich, Verkehrsführung mit Kopfwender",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-04-26",
-    "endDate": "2027-06-06",
+    "startDate": "2027-06-11",
+    "endDate": "2027-07-20",
     "point": [
       8.379961,
       49.005037
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0153",
@@ -2236,14 +2256,14 @@
     "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
     "notes": null,
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-04-26",
-    "endDate": "2027-06-06",
+    "startDate": "2027-06-11",
+    "endDate": "2027-07-20",
     "point": [
       8.386198,
       49.00402
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0156",
@@ -2276,14 +2296,14 @@
     "location": "Gartenstraße Kreuzung Steinhäuserstraße",
     "notes": "Steinhäuserstraße in südlicher Richtung gesperrt, Einfahrt Gartenstraße Richtung Westen gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-06-07",
-    "endDate": "2027-06-20",
+    "startDate": "2027-07-21",
+    "endDate": "2027-08-01",
     "point": [
       8.381811,
       49.004592
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0164",
@@ -2296,14 +2316,14 @@
     "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
     "notes": "Gartenstraße West zur Brauerstraße gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-06-07",
-    "endDate": "2027-07-11",
+    "startDate": "2027-07-21",
+    "endDate": "2027-08-21",
     "point": [
       8.386307,
       49.00403
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0167",
@@ -2316,14 +2336,14 @@
     "location": "Gartenstraße zw. Lessingstraße u. Kreuzung Steinhäuserstraße",
     "notes": "Gartenstraße in Östlicher Richtung zw. Steinhäuserstraße u. Lessingstraße gesperrt, Lessingstraße in südlicher Richtung gesperrt",
     "cause": "Verkehrsbetriebe Karlsruhe",
-    "startDate": "2027-06-21",
-    "endDate": "2027-07-11",
+    "startDate": "2027-08-02",
+    "endDate": "2027-08-21",
     "point": [
       8.381741,
       49.004573
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-11T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V0168",
@@ -4907,7 +4927,7 @@
   },
   {
     "id": "2026V4770",
-    "phase": "active",
+    "phase": "upcoming",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
     "closure": "obstruction",
@@ -4916,14 +4936,14 @@
     "location": "Kirschstraße zw. Turnerstraße und Rehinhafenstraße",
     "notes": null,
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-22",
+    "startDate": "2027-01-11",
+    "endDate": "2027-03-21",
     "point": [
       8.336448,
       49.004435
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-10T23:00:00Z"
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V4775",
@@ -5451,7 +5471,7 @@
   },
   {
     "id": "2026V5666",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
     "closure": "obstruction",
@@ -5802,6 +5822,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-02T23:00:00Z"
+  },
+  {
+    "id": "2026V6431",
+    "phase": "upcoming",
+    "category": "district-heating",
+    "artRaw": "Fernwärmeversorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Pfaffstraße zw. Raiherwiesenstraße und Schinnrainstraße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2027-01-25",
+    "endDate": "2027-02-26",
+    "point": [
+      8.457659,
+      48.998254
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-20T23:00:00Z"
   },
   {
     "id": "2026V6510",
@@ -8328,26 +8368,6 @@
     "lastModified": "2026-12-06T23:00:00Z"
   },
   {
-    "id": "2026V7907",
-    "phase": "active",
-    "category": "traffic-reroute",
-    "artRaw": "geänderte Verkehrsführung im Zuge von Baumaßnahmen",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Geh- und Radwegverbingung zw. Weiherfeldstraße und Schwarzwaldstraße",
-    "notes": null,
-    "cause": "Tiefbauamt",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-21",
-    "point": [
-      8.396955,
-      48.989821
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
-  },
-  {
     "id": "2026V7908",
     "phase": "upcoming",
     "category": "road-maintenance",
@@ -8472,6 +8492,48 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-08T23:00:00Z"
+  },
+  {
+    "id": "2026V7911",
+    "phase": "upcoming",
+    "category": "road-maintenance",
+    "artRaw": "Straßenunterhaltung",
+    "closure": "obstruction",
+    "siteType": "mobile",
+    "municipality": "Karlsruhe",
+    "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)",
+    "notes": "vs. 9:00 Uhr - 11:00 Uhr, 1-streifige Verkehrsführung, wechselseitig beide Fahrtrichtungen",
+    "cause": "Tiefbauamt",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
+    "point": [
+      8.388013,
+      48.990589
+    ],
+    "extentPoints": [
+      [
+        8.38398,
+        48.99192
+      ],
+      [
+        8.38584,
+        48.99109
+      ],
+      [
+        8.38773,
+        48.99043
+      ],
+      [
+        8.38991,
+        48.98975
+      ],
+      [
+        8.39208,
+        48.98931
+      ]
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "2026V7925",
@@ -8659,13 +8721,13 @@
     "notes": null,
     "cause": "Tiefbauamt",
     "startDate": "2027-01-12",
-    "endDate": "2027-01-29",
+    "endDate": "2027-02-28",
     "point": [
       8.458497,
       49.002912
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-13T23:00:00Z"
+    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "2026V8025",
@@ -8847,7 +8909,7 @@
   },
   {
     "id": "2026V8064",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "special-use",
     "artRaw": "Bauliche Sondernutzung",
     "closure": "full",
@@ -8867,7 +8929,7 @@
   },
   {
     "id": "2026V8115",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "crane",
     "artRaw": "Kraneinsatz",
     "closure": "obstruction",
@@ -8884,6 +8946,26 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-16T23:00:00Z"
+  },
+  {
+    "id": "2026V8147",
+    "phase": "active",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Am Heegwald zw. Auf der Breit und Wendehammer",
+    "notes": null,
+    "cause": "Telekommunikation",
+    "startDate": "2026-12-16",
+    "endDate": "2028-02-29",
+    "point": [
+      8.477561,
+      49.015475
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "30013",
@@ -9240,10 +9322,6 @@
     ],
     "extentPoints": [
       [
-        8.30685,
-        48.97495
-      ],
-      [
         8.31112,
         48.97353
       ],
@@ -9254,6 +9332,10 @@
       [
         8.30865,
         48.97109
+      ],
+      [
+        8.30685,
+        48.97495
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -9545,8 +9627,18 @@
     "startDate": "2026-11-30",
     "endDate": "2026-12-22",
     "point": [
-      8.327801,
-      48.984358
+      8.395486,
+      49.015461
+    ],
+    "extentPoints": [
+      [
+        8.32782,
+        48.98438
+      ],
+      [
+        8.46311,
+        49.04657
+      ]
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2026-11-10T09:36:48Z"
