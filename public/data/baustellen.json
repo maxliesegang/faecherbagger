@@ -3922,6 +3922,26 @@
     "lastModified": "2026-11-17T23:00:00Z"
   },
   {
+    "id": "2026V3029",
+    "phase": "active",
+    "category": "gas-water",
+    "artRaw": "Gas bzw. Wasserversorgung",
+    "closure": "full",
+    "siteType": null,
+    "municipality": "Karlsruhe",
+    "location": "Karl-Martin-Graff-Straße zw. Gustav-Hofmann-Straße und Winkler-Dentz-Straße",
+    "notes": null,
+    "cause": "Stadtwerke Karlsruhe",
+    "startDate": "2026-10-26",
+    "endDate": "2027-01-17",
+    "point": [
+      8.505439,
+      49.003775
+    ],
+    "source": "Stadt Karlsruhe",
+    "lastModified": "2026-12-21T23:00:00Z"
+  },
+  {
     "id": "2026V3030",
     "phase": "upcoming",
     "category": "gas-water",
@@ -3932,14 +3952,14 @@
     "location": "Karl-Martin-Graff-Straße zw. Ringelberghol und Gustav-Hofmann-Straße",
     "notes": "Krezungsbereich Winkler-Dentz-Straße = Sackgasse bis Baufeld",
     "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2027-01-12",
+    "startDate": "2027-01-18",
     "endDate": "2027-03-27",
     "point": [
       8.505393,
       49.003793
     ],
     "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-20T22:00:00Z"
+    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "2026V3198",
@@ -9205,7 +9225,7 @@
     "notes": null,
     "cause": "EnBW",
     "startDate": "2026-07-06",
-    "endDate": "2026-12-31",
+    "endDate": "2027-03-31",
     "point": [
       8.263702,
       48.966756
@@ -9322,6 +9342,10 @@
     ],
     "extentPoints": [
       [
+        8.30685,
+        48.97495
+      ],
+      [
         8.31112,
         48.97353
       ],
@@ -9332,10 +9356,6 @@
       [
         8.30865,
         48.97109
-      ],
-      [
-        8.30685,
-        48.97495
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -11096,6 +11116,26 @@
     ],
     "source": "Stadt Rastatt",
     "lastModified": "2026-09-17T05:12:51Z"
+  },
+  {
+    "id": "40240",
+    "phase": "active",
+    "category": "special-use",
+    "artRaw": "Bauliche Sondernutzung",
+    "closure": "obstruction",
+    "siteType": null,
+    "municipality": "Bruchsal",
+    "location": "Törlesstraße 9",
+    "notes": "Fahrbahn verengt.",
+    "cause": "Privat",
+    "startDate": "2026-10-30",
+    "endDate": "2027-01-31",
+    "point": [
+      8.644202,
+      49.103009
+    ],
+    "source": "Stadt Bruchsal",
+    "lastModified": "2026-10-26T07:44:31Z"
   },
   {
     "id": "40241",

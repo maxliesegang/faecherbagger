@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://maxliesegang.github.io/faecherbagger/</id>
     <title>Fächerbagger – Baustellen in der Region Karlsruhe</title>
-    <updated>2026-12-22T10:56:52.335Z</updated>
+    <updated>2026-12-22T21:07:49.912Z</updated>
     <generator>Fächerbagger</generator>
     <author>
         <name>TechnologieRegion Karlsruhe (TRK) – Mobilitätsportal</name>
@@ -45,6 +45,29 @@ Hinweis: Bauzeit von Bauko geschätzt, Aufteilung nicht vorgenommen
 Verantwortlich: Stadtwerke Karlsruhe
 Quelle: Stadt Karlsruhe]]></summary>
         <category label="Fernwärme" term="district-heating"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aktuell: Karl-Martin-Graff-Straße zw. Gustav-Hofmann-Straße und Winkler-Dentz-Straße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V3029:2026-12-21T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3029"/>
+        <updated>2026-12-21T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Gas/Wasser · Vollsperrung
+Zeitraum: 26.10.2026 – 17.01.2027
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geplant: Karl-Martin-Graff-Straße zw. Ringelberghol und Gustav-Hofmann-Straße – Karlsruhe]]></title>
+        <id>faecherbagger:2026V3030:2026-12-21T23:00:00Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3030"/>
+        <updated>2026-12-21T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
+Zeitraum: 18.01.2027 – 27.03.2027
+Hinweis: Krezungsbereich Winkler-Dentz-Straße = Sackgasse bis Baufeld
+Verantwortlich: Stadtwerke Karlsruhe
+Quelle: Stadt Karlsruhe]]></summary>
+        <category label="Gas/Wasser" term="gas-water"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Geplant: K 9675 zw. AS3 und AS4 (Edeltrudtunnel) – Karlsruhe]]></title>
@@ -3567,6 +3590,18 @@ Quelle: Stadt Karlsruhe]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Aktuell: Törlesstraße 9 – Bruchsal]]></title>
+        <id>faecherbagger:40240:2026-10-26T07:44:31Z</id>
+        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=40240"/>
+        <updated>2026-10-26T07:44:31.000Z</updated>
+        <summary type="html"><![CDATA[Aktuell · Bauliche Sondernutzung · Mit Behinderung
+Zeitraum: 30.10.2026 – 31.01.2027
+Hinweis: Fahrbahn verengt.
+Verantwortlich: Privat
+Quelle: Stadt Bruchsal]]></summary>
+        <category label="Bauliche Sondernutzung" term="special-use"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Aktuell: Finterstraße zwischen Baumeiserstraße und Ettlinger Straße – Karlsruhe]]></title>
         <id>faecherbagger:2025V1542:2026-10-25T23:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2025V1542"/>
@@ -4539,18 +4574,6 @@ Quelle: Stadt Bruchsal]]></summary>
         <category label="Bauliche Sondernutzung" term="special-use"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geplant: Karl-Martin-Graff-Straße zw. Ringelberghol und Gustav-Hofmann-Straße – Karlsruhe]]></title>
-        <id>faecherbagger:2026V3030:2026-08-20T22:00:00Z</id>
-        <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2026V3030"/>
-        <updated>2026-08-20T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Geplant · Gas/Wasser · Vollsperrung
-Zeitraum: 12.01.2027 – 27.03.2027
-Hinweis: Krezungsbereich Winkler-Dentz-Straße = Sackgasse bis Baufeld
-Verantwortlich: Stadtwerke Karlsruhe
-Quelle: Stadt Karlsruhe]]></summary>
-        <category label="Gas/Wasser" term="gas-water"/>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Aktuell: Rappenwörtstraße zw. Hammweg u. Pfalzstraße – Karlsruhe]]></title>
         <id>faecherbagger:2024V5526:2026-08-18T22:00:00Z</id>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=2024V5526"/>
@@ -4947,7 +4970,7 @@ Quelle: Stadt Karlsruhe]]></summary>
         <link href="https://maxliesegang.github.io/faecherbagger/?baustelle=30051"/>
         <updated>2026-05-20T06:56:31.000Z</updated>
         <summary type="html"><![CDATA[Aktuell · Strom/TK-Versorgung · Mit Behinderung
-Zeitraum: 06.07.2026 – 31.12.2026
+Zeitraum: 06.07.2026 – 31.03.2027
 Verantwortlich: EnBW
 Quelle: Stadt Rheinstetten]]></summary>
         <category label="Strom/TK-Versorgung" term="power-telecom"/>
