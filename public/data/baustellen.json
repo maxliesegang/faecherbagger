@@ -592,26 +592,6 @@
     "lastModified": "2026-11-16T23:00:00Z"
   },
   {
-    "id": "2024V5284",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Reinhold-Frank-Straße zwischen Belfortstraße und Kaiserallee",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-07-30",
-    "endDate": "2026-12-22",
-    "point": [
-      8.387393,
-      49.009589
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-17T23:00:00Z"
-  },
-  {
     "id": "2024V5526",
     "phase": "active",
     "category": "stop-rebuild",
@@ -1586,46 +1566,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-29T23:00:00Z"
-  },
-  {
-    "id": "2025V6087",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Uhlandstraße zw. Sophienstraße und Draisstraße",
-    "notes": "Sophienstraße zw. Uhlandstraße und Gabelsbergstraße",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-22",
-    "point": [
-      8.374335,
-      49.008237
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-21T23:00:00Z"
-  },
-  {
-    "id": "2025V6088",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Sophienstraße zw. Yorckstraße und Uhlandstraße",
-    "notes": "Bauzeit von Bauko geschätzt, Aufteilung nicht vorgenommen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-22",
-    "point": [
-      8.374023,
-      49.008367
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-21T23:00:00Z"
   },
   {
     "id": "2025V6344",
@@ -4826,26 +4766,6 @@
     "lastModified": "2026-11-10T23:00:00Z"
   },
   {
-    "id": "2026V4601",
-    "phase": "active",
-    "category": "road-construction",
-    "artRaw": "Straßenbau",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Maximilianstraße zw. Stabelstraße und Weberstraße",
-    "notes": null,
-    "cause": "Tiefbauamt",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-22",
-    "point": [
-      8.38262,
-      49.013783
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-08T23:00:00Z"
-  },
-  {
     "id": "2026V4632",
     "phase": "active",
     "category": "special-use",
@@ -5470,26 +5390,6 @@
     "lastModified": "2026-09-08T22:00:00Z"
   },
   {
-    "id": "2026V5665",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße",
-    "notes": "geänderte 1-streifige Verkehrsführung, Bauzeit vs. 4 Wochen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-22",
-    "point": [
-      8.403946,
-      49.003965
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-14T23:00:00Z"
-  },
-  {
     "id": "2026V5666",
     "phase": "active",
     "category": "gas-water",
@@ -5904,26 +5804,6 @@
     "lastModified": "2026-10-13T22:00:00Z"
   },
   {
-    "id": "2026V6529",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "L623/ Am Wetterbach zw. Bachgasse u. Busenbacher Straße",
-    "notes": "1-streifige Verkehrsführung mit Lichtsignal",
-    "cause": "Gartenbauamt",
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-22",
-    "point": [
-      8.468556,
-      48.956817
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-18T23:00:00Z"
-  },
-  {
     "id": "2026V6573",
     "phase": "upcoming",
     "category": "power-telecom",
@@ -6182,26 +6062,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-16T23:00:00Z"
-  },
-  {
-    "id": "2026V6921",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Graf-Rhena-Straße zw. Kolpingplatz/ Gebhardstraße und Sachsenstraße",
-    "notes": "Höhe Haus Nr 2a",
-    "cause": "Privat",
-    "startDate": "2026-11-16",
-    "endDate": "2026-12-22",
-    "point": [
-      8.392424,
-      48.997232
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-09T23:00:00Z"
   },
   {
     "id": "2026V6968",
@@ -8928,26 +8788,6 @@
     "lastModified": "2026-12-14T23:00:00Z"
   },
   {
-    "id": "2026V8064",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Am Schulberg 7 (Unterführung) // Neureuter Hauptstraße 71a",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-22",
-    "endDate": "2026-12-22",
-    "point": [
-      8.370318,
-      49.047436
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-15T23:00:00Z"
-  },
-  {
     "id": "2026V8115",
     "phase": "active",
     "category": "crane",
@@ -8986,56 +8826,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-21T23:00:00Z"
-  },
-  {
-    "id": "30013",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": "mobile",
-    "municipality": "Rheinstetten",
-    "location": "Rappenwörthstraße 39 bis 51",
-    "notes": null,
-    "cause": "Telekommunikation",
-    "startDate": "2026-01-30",
-    "endDate": "2026-12-22",
-    "point": [
-      8.302474,
-      48.968099
-    ],
-    "extentPoints": [
-      [
-        8.2981,
-        48.96548
-      ],
-      [
-        8.30016,
-        48.96598
-      ],
-      [
-        8.30131,
-        48.96726
-      ],
-      [
-        8.30297,
-        48.96808
-      ],
-      [
-        8.30511,
-        48.96779
-      ],
-      [
-        8.30442,
-        48.96914
-      ],
-      [
-        8.30224,
-        48.96977
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-02-03T10:46:13Z"
   },
   {
     "id": "30015",
@@ -9342,10 +9132,6 @@
     ],
     "extentPoints": [
       [
-        8.30685,
-        48.97495
-      ],
-      [
         8.31112,
         48.97353
       ],
@@ -9356,6 +9142,10 @@
       [
         8.30865,
         48.97109
+      ],
+      [
+        8.30685,
+        48.97495
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -9638,30 +9428,20 @@
     "phase": "active",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "full",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Großklamm 15",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe (Rheinstetten)",
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-22",
+    "closure": "none",
+    "siteType": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Kandelstraße 7",
+    "notes": "Gehwegsperrung mit Halteverbot wegen Rohrbruch",
+    "cause": "Versorgungsunternehmen",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-26",
     "point": [
-      8.395486,
-      49.015461
+      8.463172,
+      49.046564
     ],
-    "extentPoints": [
-      [
-        8.32782,
-        48.98438
-      ],
-      [
-        8.46311,
-        49.04657
-      ]
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-11-10T09:36:48Z"
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-12-16T09:25:49Z"
   },
   {
     "id": "30124",
@@ -10400,26 +10180,6 @@
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2026-11-16T09:21:29Z"
-  },
-  {
-    "id": "40084",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Weinbrennerstraße 4",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-22",
-    "point": [
-      8.321862,
-      48.982676
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-11-23T15:03:57Z"
   },
   {
     "id": "40086",
