@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:57:20.227Z",
+  "generatedAt": "2026-12-24T11:06:40.874Z",
   "events": [
     {
       "kind": "changed",
@@ -554,23 +554,6 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V3211:2026-12-14T23:00:00Z",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V3211",
-      "point": [
-        8.476246,
-        48.994484
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-10-19",
-      "endDate": "2027-02-26",
-      "municipality": "Karlsruhe",
-      "location": "Schlössleweg zw. Badener Straße und Lußstraße, Lußstraße zw. Lußsteige und Schlössleweg",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-10-19"
-    },
-    {
-      "kind": "changed",
       "signature": "changed:2026V4770:2026-12-20T23:00:00Z",
       "announcedOn": "2026-12-22",
       "siteId": "2026V4770",
@@ -679,40 +662,6 @@
       "location": "Weberstraße zw. Moltkestraße und Maximilianstraße",
       "previousClosure": "full",
       "previousStartDate": "2027-01-11"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V5666:2026-12-14T23:00:00Z",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V5666",
-      "point": [
-        8.404711,
-        49.003936
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-22",
-      "endDate": "2027-02-05",
-      "municipality": "Karlsruhe",
-      "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-14"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V5667:2026-12-14T23:00:00Z",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V5667",
-      "point": [
-        8.404419,
-        49.003883
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-12",
-      "municipality": "Karlsruhe",
-      "location": "Baumeisterstraße zw. Finterstraße und Ettlinger Straße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-02-01"
     },
     {
       "kind": "changed",
@@ -1012,6 +961,33 @@
     },
     {
       "kind": "changed",
+      "signature": "changed:40076:2026-05-20T05:32:48Z",
+      "announcedOn": "2026-12-24",
+      "siteId": "40076",
+      "point": [
+        8.397378,
+        49.024262
+      ],
+      "extentPoints": [
+        [
+          8.47682,
+          49.07055
+        ],
+        [
+          8.31846,
+          48.97909
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2026-05-25",
+      "endDate": "2027-04-02",
+      "municipality": "Stutensee",
+      "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
+      "previousClosure": "obstruction",
+      "previousStartDate": "2026-10-26"
+    },
+    {
+      "kind": "changed",
       "signature": "changed:40115:2026-07-03T09:34:57Z",
       "announcedOn": "2026-12-21",
       "siteId": "40115",
@@ -1071,21 +1047,6 @@
       "endDate": "2027-02-05",
       "municipality": "Karlsruhe",
       "location": "Rheinhafenstraße Kreuzungsbereich Kirschstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V4992",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V4992",
-      "point": [
-        8.403658,
-        48.979458
-      ],
-      "closure": "full",
-      "startDate": "2026-07-02",
-      "endDate": "2027-06-30",
-      "municipality": "Karlsruhe",
-      "location": "Parkplatz zw. Rastatterstraße Nr. 1 und Nr. 19"
     },
     {
       "kind": "new",
@@ -1430,66 +1391,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V8035",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V8035",
-      "point": [
-        8.431625,
-        49.011563
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-03-06",
-      "endDate": "2027-03-29",
-      "municipality": "Karlsruhe",
-      "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8036",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V8036",
-      "point": [
-        8.431737,
-        49.01157
-      ],
-      "closure": "full",
-      "startDate": "2027-03-29",
-      "endDate": "2027-04-25",
-      "municipality": "Karlsruhe",
-      "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8037",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V8037",
-      "point": [
-        8.432053,
-        49.011542
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-04-26",
-      "endDate": "2027-05-14",
-      "municipality": "Karlsruhe",
-      "location": "Tullastraße zw. Haid-und-Neu-Straße und Rintheimer Straße, Rintheimer Straße zw. Tullastraße und Berckmüllerstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8038",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V8038",
-      "point": [
-        8.431639,
-        49.01112
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-05-15",
-      "endDate": "2027-06-04",
-      "municipality": "Karlsruhe",
-      "location": "Rintheimer Straße zw. Humboldtstraße und Tullastraße, Tullastraße zw.Rintheimer Straße und Essenweinstraße"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V8039",
       "announcedOn": "2026-12-18",
       "siteId": "2026V8039",
@@ -1553,21 +1454,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:2026V8115",
-      "announcedOn": "2026-12-17",
-      "siteId": "2026V8115",
-      "point": [
-        8.391581,
-        49.014325
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-23",
-      "municipality": "Karlsruhe",
-      "location": "Fichtestraße zw. Moltkestraße und Jahnstraße"
-    },
-    {
-      "kind": "new",
       "signature": "new:2026V8147",
       "announcedOn": "2026-12-22",
       "siteId": "2026V8147",
@@ -1583,21 +1469,6 @@
     },
     {
       "kind": "new",
-      "signature": "new:30130",
-      "announcedOn": "2026-12-18",
-      "siteId": "30130",
-      "point": [
-        8.263836,
-        48.966416
-      ],
-      "closure": "full",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "municipality": "Rheinstetten",
-      "location": "Ebersteinstraße 59-67"
-    },
-    {
-      "kind": "new",
       "signature": "new:30296",
       "announcedOn": "2026-12-18",
       "siteId": "30296",
@@ -1610,36 +1481,6 @@
       "endDate": "2026-12-24",
       "municipality": "Bruchsal",
       "location": "Wilderichstraße 24"
-    },
-    {
-      "kind": "new",
-      "signature": "new:30302",
-      "announcedOn": "2026-12-15",
-      "siteId": "30302",
-      "point": [
-        8.601196,
-        49.131166
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-14",
-      "endDate": "2027-01-14",
-      "municipality": "Bruchsal",
-      "location": "Schönbornstraße 35"
-    },
-    {
-      "kind": "new",
-      "signature": "new:40091",
-      "announcedOn": "2026-12-15",
-      "siteId": "40091",
-      "point": [
-        8.284949,
-        48.961871
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-15",
-      "endDate": "2027-04-01",
-      "municipality": "Rheinstetten",
-      "location": "Am Rain 21"
     },
     {
       "kind": "new",
@@ -1783,22 +1624,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V3655:2026-12-16:1",
-      "announcedOn": "2026-12-15",
-      "siteId": "2026V3655",
-      "point": [
-        8.395483,
-        49.064309
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-16",
-      "endDate": "2027-03-31",
-      "municipality": "Karlsruhe",
-      "location": "Verbindungsbrücke zw. B 36 von Eggenstein kommend Richtung Linkenheimer Landstraße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2026V4696:2027-01-01:14",
       "announcedOn": "2026-12-18",
       "siteId": "2026V4696",
@@ -1858,6 +1683,22 @@
       "municipality": "Karlsruhe",
       "location": "Bannwaldallee zw. Junker-und-Ruh-Straße und Griesbachstraße",
       "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V6641:2027-01-07:14",
+      "announcedOn": "2026-12-24",
+      "siteId": "2026V6641",
+      "point": [
+        8.481127,
+        48.998777
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-18",
+      "municipality": "Karlsruhe",
+      "location": "Bergbahnstraße zw. Turmbergstraße und Am Steinbruch",
+      "reminderLeadDays": 14
     },
     {
       "kind": "starts-soon",
@@ -1937,22 +1778,6 @@
       "endDate": "2027-01-11",
       "municipality": "Karlsruhe",
       "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
-      "reminderLeadDays": 1
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V8115:2026-12-22:1",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V8115",
-      "point": [
-        8.391581,
-        49.014325
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-23",
-      "municipality": "Karlsruhe",
-      "location": "Fichtestraße zw. Moltkestraße und Jahnstraße",
       "reminderLeadDays": 1
     }
   ]

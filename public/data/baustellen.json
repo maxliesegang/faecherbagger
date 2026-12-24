@@ -632,26 +632,6 @@
     "lastModified": "2026-08-18T22:00:00Z"
   },
   {
-    "id": "2024V5789",
-    "phase": "active",
-    "category": "sewer",
-    "artRaw": "Kanalbau",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Brauerstraße zw. Putlitzstraße u. Kriegstraße",
-    "notes": "Arbeiten in Mittellage, Entfall von Richtungsfahrstreifen",
-    "cause": "Tiefbauamt",
-    "startDate": "2026-11-04",
-    "endDate": "2026-12-23",
-    "point": [
-      8.386921,
-      49.004906
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-07T22:00:00Z"
-  },
-  {
     "id": "2024V6422",
     "phase": "active",
     "category": "power-telecom",
@@ -2698,26 +2678,6 @@
     "lastModified": "2026-07-15T22:00:00Z"
   },
   {
-    "id": "2026V1012",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Thüringer Straße zw. Esslinger Straße und Böhmerwaldstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-23",
-    "point": [
-      8.476341,
-      48.953057
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-07-30T22:00:00Z"
-  },
-  {
     "id": "2026V1013",
     "phase": "upcoming",
     "category": "gas-water",
@@ -2904,26 +2864,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-06-04T22:00:00Z"
-  },
-  {
-    "id": "2026V1762",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Marie-Alexandra-Straße zw. Karlstraße und Karolinenstraße",
-    "notes": "Erneuerung Wasserversorgung und Hausanschlüsse in mehreren Bauabschnitten",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-09-21",
-    "endDate": "2026-12-23",
-    "point": [
-      8.392238,
-      48.99275
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-23T23:00:00Z"
   },
   {
     "id": "2026V1763",
@@ -3438,26 +3378,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-10-19T22:00:00Z"
-  },
-  {
-    "id": "2026V2489",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "St.-Florian-Straße zw. Litzenhardtstraße und Wendehammer",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-16",
-    "endDate": "2026-12-23",
-    "point": [
-      8.384846,
-      48.990353
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-15T23:00:00Z"
   },
   {
     "id": "2026V2504",
@@ -4083,7 +4003,7 @@
   },
   {
     "id": "2026V3480",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "district-heating",
     "artRaw": "Fernwärmeversorgung",
     "closure": "full",
@@ -4517,26 +4437,6 @@
     "point": [
       8.381546,
       49.009052
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-11-03T23:00:00Z"
-  },
-  {
-    "id": "2026V4323",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Scheffelstraße Höhe Goethestraße",
-    "notes": "Goethestraße = Sperrung in Fahrtrichtung Scheffelstraße",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-23",
-    "point": [
-      8.38171,
-      49.009018
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-03T23:00:00Z"
@@ -7293,7 +7193,7 @@
   },
   {
     "id": "2026V7506",
-    "phase": "upcoming",
+    "phase": "active",
     "category": "gas-water",
     "artRaw": "Gas bzw. Wasserversorgung",
     "closure": "none",
@@ -8788,26 +8688,6 @@
     "lastModified": "2026-12-14T23:00:00Z"
   },
   {
-    "id": "2026V8115",
-    "phase": "active",
-    "category": "crane",
-    "artRaw": "Kraneinsatz",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Karlsruhe",
-    "location": "Fichtestraße zw. Moltkestraße und Jahnstraße",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-12-22",
-    "endDate": "2026-12-23",
-    "point": [
-      8.391581,
-      49.014325
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-16T23:00:00Z"
-  },
-  {
     "id": "2026V8147",
     "phase": "active",
     "category": "power-telecom",
@@ -9132,6 +9012,10 @@
     ],
     "extentPoints": [
       [
+        8.30685,
+        48.97495
+      ],
+      [
         8.31112,
         48.97353
       ],
@@ -9142,10 +9026,6 @@
       [
         8.30865,
         48.97109
-      ],
-      [
-        8.30685,
-        48.97495
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -9170,20 +9050,32 @@
     ],
     "extentPoints": [
       [
-        8.28974,
-        48.95829
+        8.28784,
+        48.96193
       ],
       [
-        8.28758,
-        48.95875
+        8.28759,
+        48.96057
+      ],
+      [
+        8.28821,
+        48.95922
+      ],
+      [
+        8.29031,
+        48.95939
+      ],
+      [
+        8.28974,
+        48.95808
       ],
       [
         8.29426,
         48.95851
       ],
       [
-        8.29207,
-        48.95895
+        8.29203,
+        48.95815
       ],
       [
         8.29639,
@@ -9194,20 +9086,16 @@
         48.95938
       ],
       [
-        8.28784,
-        48.96193
+        8.28604,
+        48.95912
       ],
       [
-        8.28759,
-        48.96057
+        8.28471,
+        48.95808
       ],
       [
-        8.29031,
-        48.95966
-      ],
-      [
-        8.28529,
-        48.95872
+        8.28406,
+        48.95952
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -9464,26 +9352,6 @@
     "lastModified": "2025-03-18T13:27:33Z"
   },
   {
-    "id": "30130",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "full",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Ebersteinstraße 59-67",
-    "notes": null,
-    "cause": "EnBW",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-23",
-    "point": [
-      8.263836,
-      48.966416
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-12-17T10:30:44Z"
-  },
-  {
     "id": "30151",
     "phase": "active",
     "category": "road-construction",
@@ -9517,18 +9385,8 @@
     "startDate": "2026-06-22",
     "endDate": "2027-02-28",
     "point": [
-      8.240824,
-      48.762373
-    ],
-    "extentPoints": [
-      [
-        8.24948,
-        48.7276
-      ],
-      [
-        8.21423,
-        48.86606
-      ]
+      8.249654,
+      48.727776
     ],
     "source": "Stadt Baden-Baden",
     "lastModified": "2026-06-15T13:47:20Z"
@@ -10074,32 +9932,32 @@
   {
     "id": "40076",
     "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
+    "category": "retaining-wall",
+    "artRaw": "Stützwand",
+    "closure": "full",
     "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Karlsruher Straße 76, P+R-Parkplatz",
-    "notes": null,
+    "municipality": "Stutensee",
+    "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
+    "notes": "Vollsperrung",
     "cause": "Stadtwerke Karlsruhe (Rheinstetten)",
-    "startDate": "2026-10-26",
-    "endDate": "2027-03-12",
+    "startDate": "2026-05-25",
+    "endDate": "2027-04-02",
     "point": [
       8.397378,
       49.024262
     ],
     "extentPoints": [
       [
-        8.31846,
-        48.97909
-      ],
-      [
         8.47682,
         49.07055
+      ],
+      [
+        8.31846,
+        48.97909
       ]
     ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-10-08T15:00:41Z"
+    "source": "Stadt Stutensee",
+    "lastModified": "2026-05-20T05:32:48Z"
   },
   {
     "id": "40077",
@@ -10140,46 +9998,6 @@
     ],
     "source": "Stadt Rheinstetten",
     "lastModified": "2026-11-02T12:37:49Z"
-  },
-  {
-    "id": "40082",
-    "phase": "active",
-    "category": "bridge",
-    "artRaw": "Brückenbau",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "L 618 zwischen Bruchsal und Heidelsheim",
-    "notes": "Die Bahnbrücke muss erneuert werden. Aufgrund der Lage muss sie abgebrochen und vor Ort zusammengebaut werden, was eine lange Sperrdauer zur Folge hat.\n\nDie Sperrung betrifft Fußgänger, Radfahrer und den Kfz-Verkehr. Umleitungen sind ausgeschildert.\n\nDie Arbeiten sollten bis Weihnachten beendet werden, alls die Witterung dies zulässt.\n\nBauherr ist das Regierungspräsidium Karlsruhe",
-    "cause": "Land Baden - Württemberg",
-    "startDate": "2025-06-30",
-    "endDate": "2026-12-23",
-    "point": [
-      8.630818,
-      49.11261
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2025-06-13T15:57:57Z"
-  },
-  {
-    "id": "40083",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "obstruction",
-    "siteType": "stationary",
-    "municipality": "Rheinstetten",
-    "location": "Frankenstraße 8",
-    "notes": null,
-    "cause": "Privat",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-23",
-    "point": [
-      8.288188,
-      48.957893
-    ],
-    "source": "Stadt Rheinstetten",
-    "lastModified": "2026-11-16T09:21:29Z"
   },
   {
     "id": "40086",
@@ -10896,26 +10714,6 @@
     ],
     "source": "Stadt Bruchsal",
     "lastModified": "2026-10-26T07:44:31Z"
-  },
-  {
-    "id": "40241",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Lorenzrain 10",
-    "notes": "Vollsperrung der Fahrbahn. Durchgang für Fußgänger möglich.",
-    "cause": "Privat",
-    "startDate": "2026-10-30",
-    "endDate": "2026-12-23",
-    "point": [
-      8.651533,
-      49.103068
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-10-27T08:22:38Z"
   },
   {
     "id": "40242",
