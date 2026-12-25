@@ -730,26 +730,6 @@
     "lastModified": "2026-12-10T23:00:00Z"
   },
   {
-    "id": "2024V6753",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Werthmannstraße zw. Klosterweg und Pastor-Felke-Straße",
-    "notes": "Abwicklung in mehreren Bauabschnitten, Aufteilung nicht vorgenommen",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-08-18",
-    "endDate": "2026-12-24",
-    "point": [
-      8.423613,
-      49.017219
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-08-16T22:00:00Z"
-  },
-  {
     "id": "2024V6803",
     "phase": "upcoming",
     "category": "stop-rebuild",
@@ -2308,8 +2288,8 @@
         49.00659
       ],
       [
-        8.3873,
-        49.01019
+        8.38777,
+        49.01052
       ]
     ],
     "source": "Stadt Karlsruhe",
@@ -3280,26 +3260,6 @@
     "lastModified": "2026-11-18T23:00:00Z"
   },
   {
-    "id": "2026V2043",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Freydorfstraße zw. Moltke- u. Grenadierstraße",
-    "notes": "Ausführung in 2 Abschnitten, jeweils halbseitig gesperrt",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-24",
-    "point": [
-      8.379405,
-      49.015734
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-07T22:00:00Z"
-  },
-  {
     "id": "2026V2136",
     "phase": "upcoming",
     "category": "district-heating",
@@ -3820,26 +3780,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-12-21T23:00:00Z"
-  },
-  {
-    "id": "2026V3198",
-    "phase": "active",
-    "category": "district-heating",
-    "artRaw": "Fernwärmeversorgung",
-    "closure": "full",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Pastor-Felke-Straße zw. Werthmannstraße und Sebastian-Kneipp-Straße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-24",
-    "point": [
-      8.42408,
-      49.016155
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-20T22:00:00Z"
   },
   {
     "id": "2026V3205",
@@ -4826,46 +4766,6 @@
     "lastModified": "2026-12-13T23:00:00Z"
   },
   {
-    "id": "2026V4846",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Hermann-Billing-Straße zw. Ettlinger Straße u. Beiertheimer Allee (Zufahrt Landratsamt)",
-    "notes": "Arbeitsstelle im Gehweg, Notweg auf der Fahrbahn",
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-22",
-    "endDate": "2026-12-24",
-    "point": [
-      8.401678,
-      49.004005
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
-  },
-  {
-    "id": "2026V4848",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "one-direction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Hermann-Billing-Straße zw. Badenwerkstraße u.Ritterstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-10-23",
-    "endDate": "2026-12-24",
-    "point": [
-      8.39976,
-      49.00405
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-12-02T23:00:00Z"
-  },
-  {
     "id": "2026V4881",
     "phase": "upcoming",
     "category": "bridge",
@@ -5742,26 +5642,6 @@
     ],
     "source": "Stadt Karlsruhe",
     "lastModified": "2026-11-17T23:00:00Z"
-  },
-  {
-    "id": "2026V6640",
-    "phase": "active",
-    "category": "gas-water",
-    "artRaw": "Gas bzw. Wasserversorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Karlsruhe",
-    "location": "Bergbahnstraße zw. Turmbergstraße und Kastellstraße",
-    "notes": null,
-    "cause": "Stadtwerke Karlsruhe",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-24",
-    "point": [
-      8.481242,
-      48.99871
-    ],
-    "source": "Stadt Karlsruhe",
-    "lastModified": "2026-10-19T22:00:00Z"
   },
   {
     "id": "2026V6641",
@@ -9050,32 +8930,20 @@
     ],
     "extentPoints": [
       [
-        8.28784,
-        48.96193
-      ],
-      [
-        8.28759,
-        48.96057
-      ],
-      [
-        8.28821,
-        48.95922
-      ],
-      [
-        8.29031,
-        48.95939
-      ],
-      [
         8.28974,
-        48.95808
+        48.95829
+      ],
+      [
+        8.28758,
+        48.95875
       ],
       [
         8.29426,
         48.95851
       ],
       [
-        8.29203,
-        48.95815
+        8.29207,
+        48.95895
       ],
       [
         8.29639,
@@ -9086,16 +8954,20 @@
         48.95938
       ],
       [
-        8.28604,
-        48.95912
+        8.28784,
+        48.96193
       ],
       [
-        8.28471,
-        48.95808
+        8.28759,
+        48.96057
       ],
       [
-        8.28406,
-        48.95952
+        8.29031,
+        48.95966
+      ],
+      [
+        8.28529,
+        48.95872
       ]
     ],
     "source": "Stadt Rheinstetten",
@@ -9620,26 +9492,6 @@
     "lastModified": "2026-11-27T07:14:18Z"
   },
   {
-    "id": "30296",
-    "phase": "active",
-    "category": "power-telecom",
-    "artRaw": "Strom bzw. TK-Versorgung",
-    "closure": "obstruction",
-    "siteType": null,
-    "municipality": "Bruchsal",
-    "location": "Wilderichstraße 24",
-    "notes": "Gehweg verengt bzw. gesperrt mit Notweg auf der Fahrbahn, für einen Tag im Zeitraum",
-    "cause": "Telekommunikation",
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-24",
-    "point": [
-      8.594786,
-      49.12797
-    ],
-    "source": "Stadt Bruchsal",
-    "lastModified": "2026-12-10T08:19:18Z"
-  },
-  {
     "id": "30301",
     "phase": "active",
     "category": "bridge",
@@ -9932,32 +9784,32 @@
   {
     "id": "40076",
     "phase": "active",
-    "category": "retaining-wall",
-    "artRaw": "Stützwand",
-    "closure": "full",
+    "category": "power-telecom",
+    "artRaw": "Strom bzw. TK-Versorgung",
+    "closure": "obstruction",
     "siteType": "stationary",
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Wirtschaftsweg entlang L559",
-    "notes": "Vollsperrung",
+    "municipality": "Rheinstetten",
+    "location": "Karlsruher Straße 76, P+R-Parkplatz",
+    "notes": null,
     "cause": "Stadtwerke Karlsruhe (Rheinstetten)",
-    "startDate": "2026-05-25",
-    "endDate": "2027-04-02",
+    "startDate": "2026-10-26",
+    "endDate": "2027-03-12",
     "point": [
       8.397378,
       49.024262
     ],
     "extentPoints": [
       [
-        8.47682,
-        49.07055
-      ],
-      [
         8.31846,
         48.97909
+      ],
+      [
+        8.47682,
+        49.07055
       ]
     ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-05-20T05:32:48Z"
+    "source": "Stadt Rheinstetten",
+    "lastModified": "2026-10-08T15:00:41Z"
   },
   {
     "id": "40077",
@@ -10360,26 +10212,6 @@
     ],
     "source": "Stadt Stutensee",
     "lastModified": "2026-09-24T07:33:59Z"
-  },
-  {
-    "id": "40161",
-    "phase": "active",
-    "category": "special-use",
-    "artRaw": "Bauliche Sondernutzung",
-    "closure": "none",
-    "siteType": null,
-    "municipality": "Stutensee",
-    "location": "76297 Stutensee, Allmendstraße 14",
-    "notes": "Gehwegsperrung wegen Gerüstaufstellung",
-    "cause": "Privat",
-    "startDate": "2026-09-28",
-    "endDate": "2026-12-24",
-    "point": [
-      8.467989,
-      49.061353
-    ],
-    "source": "Stadt Stutensee",
-    "lastModified": "2026-09-25T08:21:42Z"
   },
   {
     "id": "40164",
