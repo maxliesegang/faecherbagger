@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:43:22.825Z",
+  "generatedAt": "2026-12-29T00:19:51.636Z",
   "events": [
     {
       "kind": "changed",
@@ -1155,6 +1155,38 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V7870:2027-01-12:14",
+      "announcedOn": "2026-12-29",
+      "siteId": "2026V7870",
+      "point": [
+        8.326886,
+        49.036627
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-16",
+      "municipality": "Karlsruhe",
+      "location": "B10 Albhäuslebrücke (Nothaltebucht) und Rheinbrückenstraße",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7976:2027-01-12:14",
+      "announcedOn": "2026-12-29",
+      "siteId": "2026V7976",
+      "point": [
+        8.448665,
+        49.011279
+      ],
+      "closure": "full",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-15",
+      "municipality": "Karlsruhe",
+      "location": "Koyweg zw. Hinterwiesenweg und Elfmorgenbruch",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V7997:2027-01-11:14",
       "announcedOn": "2026-12-28",
       "siteId": "2026V7997",
@@ -1181,6 +1213,22 @@
       "endDate": "2027-03-05",
       "municipality": "Karlsruhe",
       "location": "Georg-Friedrich-Straße zw. Haid-und-Neu-Straße und Durlacher Allee",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V8019:2027-01-12:14",
+      "announcedOn": "2026-12-29",
+      "siteId": "2026V8019",
+      "point": [
+        8.458497,
+        49.002912
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-12",
+      "endDate": "2027-02-28",
+      "municipality": "Karlsruhe",
+      "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
       "reminderLeadDays": 14
     },
     {
