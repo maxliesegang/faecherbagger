@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:57:09.728Z",
+  "generatedAt": "2026-12-30T11:28:56.962Z",
   "events": [
     {
       "kind": "changed",
@@ -85,57 +85,6 @@
     },
     {
       "kind": "changed",
-      "signature": "changed:2026V0127:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V0127",
-      "point": [
-        8.387448,
-        49.004326
-      ],
-      "closure": "full",
-      "startDate": "2026-11-23",
-      "endDate": "2027-04-17",
-      "municipality": "Karlsruhe",
-      "location": "Knoten Brauerstraße / Reinhold-Frank-Straße / Kriegsstraße / Gartenstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2026-11-23"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0129:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V0129",
-      "point": [
-        8.386766,
-        49.004367
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-01-22",
-      "endDate": "2027-03-04",
-      "municipality": "Karlsruhe",
-      "location": "Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2027-03-22"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0149:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V0149",
-      "point": [
-        8.387012,
-        49.004309
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-03-01",
-      "endDate": "2027-04-05",
-      "municipality": "Karlsruhe",
-      "location": "Brauerstraße zw. Haltestelle und Gartenstraße, Gartenstraße zw. Brauerstraße u. Lessingstraße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2027-04-12"
-    },
-    {
-      "kind": "changed",
       "signature": "changed:2026V0152:2026-12-20T23:00:00Z",
       "announcedOn": "2026-12-22",
       "siteId": "2026V0152",
@@ -218,23 +167,6 @@
       "location": "Gartenstraße zw. Lessingstraße u. Kreuzung Steinhäuserstraße",
       "previousClosure": "one-direction",
       "previousStartDate": "2027-06-21"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0282:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V0282",
-      "point": [
-        8.385585,
-        49.004299
-      ],
-      "closure": "full",
-      "startDate": "2027-01-25",
-      "endDate": "2027-03-04",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Brauerstraße und Jollystraße",
-      "previousClosure": "full",
-      "previousStartDate": "2027-02-01"
     },
     {
       "kind": "changed",
@@ -330,23 +262,6 @@
       "location": "Karlsruher Straße 76, P+R-Parkplatz",
       "previousClosure": "full",
       "previousStartDate": "2026-05-25"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:40115:2026-07-03T09:34:57Z",
-      "announcedOn": "2026-12-21",
-      "siteId": "40115",
-      "point": [
-        8.508728,
-        49.112817
-      ],
-      "closure": "full",
-      "startDate": "2026-07-01",
-      "endDate": "2026-12-31",
-      "municipality": "Stutensee",
-      "location": "76297 Stutensee, Spechaastraße 40",
-      "previousClosure": "full",
-      "previousStartDate": "2026-04-20"
     },
     {
       "kind": "new",
@@ -497,22 +412,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2025V6085:2027-01-04:14",
-      "announcedOn": "2026-12-21",
-      "siteId": "2025V6085",
-      "point": [
-        8.374461,
-        49.008479
-      ],
-      "closure": "full",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-31",
-      "municipality": "Karlsruhe",
-      "location": "Uhlandstraße Kreuzungsbereich Sophienstraße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2025V6344:2027-01-11:14",
       "announcedOn": "2026-12-28",
       "siteId": "2025V6344",
@@ -587,36 +486,6 @@
       "endDate": "2028-02-05",
       "municipality": "Karlsruhe",
       "location": "Mecklenburger Straße zw. Thüringer Straße und Böhmerwaldstraße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V1676:2027-01-04:14",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V1676",
-      "point": [
-        8.335507,
-        49.041067
-      ],
-      "extentPoints": [
-        [
-          8.33417,
-          49.03987
-        ],
-        [
-          8.33545,
-          49.04097
-        ],
-        [
-          8.33697,
-          49.04235
-        ]
-      ],
-      "closure": "full",
-      "startDate": "2027-01-04",
-      "endDate": "2027-12-31",
-      "municipality": "Karlsruhe",
-      "location": "Jakob-Dörr-Straße zw. Bruchweg und Max-Dortu-Straße",
       "reminderLeadDays": 14
     },
     {
@@ -775,6 +644,22 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V4775:2027-01-13:14",
+      "announcedOn": "2026-12-30",
+      "siteId": "2026V4775",
+      "point": [
+        8.379292,
+        49.001167
+      ],
+      "closure": "none",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-27",
+      "municipality": "Karlsruhe",
+      "location": "Edgar von Gierke Straße, Siegfried-Kühn-Straße",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V4822:2027-01-11:14",
       "announcedOn": "2026-12-28",
       "siteId": "2026V4822",
@@ -788,22 +673,6 @@
       "municipality": "Karlsruhe",
       "location": "Ortenbergstraße, Unterweingartenfeld zw. Ortenbergstraße und Schenkenburgstraße",
       "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V5666:2026-12-22:1",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V5666",
-      "point": [
-        8.404711,
-        49.003936
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-22",
-      "endDate": "2027-02-05",
-      "municipality": "Karlsruhe",
-      "location": "Baumeisterstraße zw. Finterstraße und Ettinger Straße",
-      "reminderLeadDays": 1
     },
     {
       "kind": "starts-soon",
@@ -855,38 +724,6 @@
     },
     {
       "kind": "starts-soon",
-      "signature": "starts-soon:2026V7184:2027-01-04:14",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V7184",
-      "point": [
-        8.392424,
-        48.997232
-      ],
-      "closure": "full",
-      "startDate": "2027-01-04",
-      "endDate": "2028-12-31",
-      "municipality": "Karlsruhe",
-      "location": "Graf-Rhena-Straße zw. Kolpingplatz/ Gebhardstraße und Sachsenstraße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
-      "signature": "starts-soon:2026V7250:2027-01-04:14",
-      "announcedOn": "2026-12-21",
-      "siteId": "2026V7250",
-      "point": [
-        8.467067,
-        48.999265
-      ],
-      "closure": "full",
-      "startDate": "2027-01-04",
-      "endDate": "2027-02-07",
-      "municipality": "Karlsruhe",
-      "location": "Amalienbadstraße zw. Pfinztalstraße und Kanzlerstraße",
-      "reminderLeadDays": 14
-    },
-    {
-      "kind": "starts-soon",
       "signature": "starts-soon:2026V7349:2027-01-11:14",
       "announcedOn": "2026-12-28",
       "siteId": "2026V7349",
@@ -926,6 +763,22 @@
       "municipality": "Karlsruhe",
       "location": "Marie-Alexandra-Straße zw. Karlstraße und Karolinenstraße",
       "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7593:2027-01-13:14",
+      "announcedOn": "2026-12-30",
+      "siteId": "2026V7593",
+      "point": [
+        8.459547,
+        48.999393
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-22",
+      "municipality": "Karlsruhe",
+      "location": "Raiherwiesenstraße zw. Schinnrainstraße und Bleichstraße",
+      "reminderLeadDays": 14
     },
     {
       "kind": "starts-soon",
