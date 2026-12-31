@@ -1,224 +1,6 @@
 {
-  "generatedAt": "2026-12-30T21:42:32.193Z",
+  "generatedAt": "2026-12-31T11:49:20.256Z",
   "events": [
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0096:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0096",
-      "point": [
-        8.379891,
-        49.005085
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-11-23",
-      "endDate": "2027-04-20",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Brauerstraße u. Kriegstraße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-11-23"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0097:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0097",
-      "point": [
-        8.380352,
-        49.004958
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-04-21",
-      "endDate": "2027-06-10",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Steinhäuserstraße u. Weinbrennerplatz",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-03-08"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0098:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0098",
-      "point": [
-        8.385596,
-        49.004304
-      ],
-      "closure": "full",
-      "startDate": "2027-04-21",
-      "endDate": "2027-06-10",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2027-03-08"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0100:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0100",
-      "point": [
-        8.404175,
-        49.010809
-      ],
-      "extentPoints": [
-        [
-          8.4017,
-          49.01132
-        ],
-        [
-          8.40371,
-          49.0108
-        ],
-        [
-          8.40589,
-          49.01091
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-11-23",
-      "endDate": "2027-07-31",
-      "municipality": "Karlsruhe",
-      "location": "Schlossplatz zw. Herrenstraße u. Zirkel",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-11-23"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0152:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0152",
-      "point": [
-        8.379961,
-        49.005037
-      ],
-      "closure": "full",
-      "startDate": "2027-06-11",
-      "endDate": "2027-07-20",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Steinhäuserstraße u. Weinbrennerplatz",
-      "previousClosure": "full",
-      "previousStartDate": "2027-04-26"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0153:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0153",
-      "point": [
-        8.386198,
-        49.00402
-      ],
-      "closure": "full",
-      "startDate": "2027-06-11",
-      "endDate": "2027-07-20",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2027-04-26"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0163:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0163",
-      "point": [
-        8.381811,
-        49.004592
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-07-21",
-      "endDate": "2027-08-01",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße Kreuzung Steinhäuserstraße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2027-06-07"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0164:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0164",
-      "point": [
-        8.386307,
-        49.00403
-      ],
-      "closure": "full",
-      "startDate": "2027-07-21",
-      "endDate": "2027-08-21",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Brauerstraße und Lessingstraße",
-      "previousClosure": "full",
-      "previousStartDate": "2027-06-07"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V0167:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V0167",
-      "point": [
-        8.381741,
-        49.004573
-      ],
-      "closure": "one-direction",
-      "startDate": "2027-08-02",
-      "endDate": "2027-08-21",
-      "municipality": "Karlsruhe",
-      "location": "Gartenstraße zw. Lessingstraße u. Kreuzung Steinhäuserstraße",
-      "previousClosure": "one-direction",
-      "previousStartDate": "2027-06-21"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V3030:2026-12-21T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V3030",
-      "point": [
-        8.505393,
-        49.003793
-      ],
-      "closure": "full",
-      "startDate": "2027-01-18",
-      "endDate": "2027-03-27",
-      "municipality": "Karlsruhe",
-      "location": "Karl-Martin-Graff-Straße zw. Ringelberghol und Gustav-Hofmann-Straße",
-      "previousClosure": "full",
-      "previousStartDate": "2027-01-12"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V4770:2026-12-20T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V4770",
-      "point": [
-        8.336448,
-        49.004435
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-11",
-      "endDate": "2027-03-21",
-      "municipality": "Karlsruhe",
-      "location": "Kirschstraße zw. Turnerstraße und Rehinhafenstraße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2026-12-14"
-    },
-    {
-      "kind": "changed",
-      "signature": "changed:2026V8019:2026-12-21T23:00:00Z",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V8019",
-      "point": [
-        8.458497,
-        49.002912
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-12",
-      "endDate": "2027-02-28",
-      "municipality": "Karlsruhe",
-      "location": "Pfarrer-Blink-Straße zw. Untermühlstraße und Alte Karlsruher Straße",
-      "previousClosure": "obstruction",
-      "previousStartDate": "2027-01-12"
-    },
     {
       "kind": "changed",
       "signature": "changed:30122:2026-12-16T09:25:49Z",
@@ -264,103 +46,6 @@
       "previousStartDate": "2026-05-25"
     },
     {
-      "kind": "new",
-      "signature": "new:2026V3029",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V3029",
-      "point": [
-        8.505439,
-        49.003775
-      ],
-      "closure": "full",
-      "startDate": "2026-10-26",
-      "endDate": "2027-01-17",
-      "municipality": "Karlsruhe",
-      "location": "Karl-Martin-Graff-Straße zw. Gustav-Hofmann-Straße und Winkler-Dentz-Straße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V6431",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V6431",
-      "point": [
-        8.457659,
-        48.998254
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-25",
-      "endDate": "2027-02-26",
-      "municipality": "Karlsruhe",
-      "location": "Pfaffstraße zw. Raiherwiesenstraße und Schinnrainstraße"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V7911",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V7911",
-      "point": [
-        8.388013,
-        48.990589
-      ],
-      "extentPoints": [
-        [
-          8.38398,
-          48.99192
-        ],
-        [
-          8.38584,
-          48.99109
-        ],
-        [
-          8.38773,
-          48.99043
-        ],
-        [
-          8.38991,
-          48.98975
-        ],
-        [
-          8.39208,
-          48.98931
-        ]
-      ],
-      "closure": "obstruction",
-      "startDate": "2027-01-15",
-      "endDate": "2027-01-15",
-      "municipality": "Karlsruhe",
-      "location": "K 9675 zw. AS3 und AS4 (Edeltrudtunnel)"
-    },
-    {
-      "kind": "new",
-      "signature": "new:2026V8147",
-      "announcedOn": "2026-12-22",
-      "siteId": "2026V8147",
-      "point": [
-        8.477561,
-        49.015475
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-12-16",
-      "endDate": "2028-02-29",
-      "municipality": "Karlsruhe",
-      "location": "Am Heegwald zw. Auf der Breit und Wendehammer"
-    },
-    {
-      "kind": "new",
-      "signature": "new:40240",
-      "announcedOn": "2026-12-22",
-      "siteId": "40240",
-      "point": [
-        8.644202,
-        49.103009
-      ],
-      "closure": "obstruction",
-      "startDate": "2026-10-30",
-      "endDate": "2027-01-31",
-      "municipality": "Bruchsal",
-      "location": "Törlesstraße 9"
-    },
-    {
       "kind": "starts-soon",
       "signature": "starts-soon:2025V0249:2027-01-11:14",
       "announcedOn": "2026-12-28",
@@ -375,6 +60,22 @@
       "municipality": "Karlsruhe",
       "location": "Herrenstraße zw. Kaiserstraße und Zirkel",
       "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2025V0250:2027-01-01:1",
+      "announcedOn": "2026-12-31",
+      "siteId": "2025V0250",
+      "point": [
+        8.398216,
+        49.009856
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-01",
+      "endDate": "2027-04-30",
+      "municipality": "Karlsruhe",
+      "location": "Kaiserstraße zw. Waldstraße und Herrenstraße",
+      "reminderLeadDays": 1
     },
     {
       "kind": "starts-soon",
@@ -522,6 +223,36 @@
     },
     {
       "kind": "starts-soon",
+      "signature": "starts-soon:2026V2505:2027-01-14:14",
+      "announcedOn": "2026-12-31",
+      "siteId": "2026V2505",
+      "point": [
+        8.356769,
+        49.023263
+      ],
+      "extentPoints": [
+        [
+          8.35595,
+          49.0243
+        ],
+        [
+          8.35665,
+          49.02297
+        ],
+        [
+          8.35889,
+          49.02272
+        ]
+      ],
+      "closure": "full",
+      "startDate": "2027-01-14",
+      "endDate": "2027-02-19",
+      "municipality": "Karlsruhe",
+      "location": "Siemensallee zw. B36/ Neureuter Straße und Feierabendweg",
+      "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
       "signature": "starts-soon:2026V3314:2027-01-11:14",
       "announcedOn": "2026-12-28",
       "siteId": "2026V3314",
@@ -625,6 +356,22 @@
       "municipality": "Karlsruhe",
       "location": "Scheffelstraße zw. Kaiserallee und Goethestraße",
       "reminderLeadDays": 14
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V4696:2027-01-01:1",
+      "announcedOn": "2026-12-31",
+      "siteId": "2026V4696",
+      "point": [
+        8.323763,
+        49.042861
+      ],
+      "closure": "obstruction",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "municipality": "Karlsruhe",
+      "location": "Essostraße",
+      "reminderLeadDays": 1
     },
     {
       "kind": "starts-soon",
@@ -763,6 +510,22 @@
       "municipality": "Karlsruhe",
       "location": "Marie-Alexandra-Straße zw. Karlstraße und Karolinenstraße",
       "reminderLeadDays": 1
+    },
+    {
+      "kind": "starts-soon",
+      "signature": "starts-soon:2026V7571:2027-01-14:14",
+      "announcedOn": "2026-12-31",
+      "siteId": "2026V7571",
+      "point": [
+        8.351015,
+        48.991339
+      ],
+      "closure": "full",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-15",
+      "municipality": "Karlsruhe",
+      "location": "Mahlbergstraße zw. Hellbergstraße und Mahlbergstraße",
+      "reminderLeadDays": 14
     },
     {
       "kind": "starts-soon",
